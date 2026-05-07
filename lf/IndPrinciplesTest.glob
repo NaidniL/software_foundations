@@ -1,0 +1,122 @@
+DIGEST 350fee922b42c5a3a033ec1b1075695b
+FLF.IndPrinciplesTest
+R73:78 Stdlib.Strings.String <> <> lib
+R104:116 LF.IndPrinciples <> <> lib
+ax 130:136 <> MISSING
+mod 153:157 <> Check
+R223:229 LF.IndPrinciplesTest <> MISSING defax
+R223:229 LF.IndPrinciplesTest <> MISSING defax
+R422:425 Corelib.Init.Datatypes <> Some constr
+R422:425 Corelib.Init.Datatypes <> Some constr
+R605:608 Corelib.Init.Datatypes <> None constr
+R605:608 Corelib.Init.Datatypes <> None constr
+R690:694 LF.IndPrinciplesTest Check <> mod
+R721:733 LF.IndPrinciples <> <> lib
+R743:747 LF.IndPrinciplesTest Check <> mod
+def 751:759 <> Unnamed_thm
+R756:759 Corelib.Init.Logic <> True ind
+R903:913 LF.IndPrinciples <> plus_one_r' thm
+R928:930 Corelib.Init.Datatypes <> nat ind
+binder 924:924 <> n:3
+R934:935 Corelib.Init.Logic <> eq ind
+R937:939 Corelib.Init.Datatypes <> nat ind
+R942:948 Corelib.Init.Nat <> add def
+R950:950 LF.IndPrinciplesTest <> n:3 var
+R956:956 Corelib.Init.Datatypes <> S constr
+R958:958 LF.IndPrinciplesTest <> n:3 var
+R903:913 LF.IndPrinciples <> plus_one_r' thm
+R928:930 Corelib.Init.Datatypes <> nat ind
+binder 924:924 <> n:4
+R934:935 Corelib.Init.Logic <> eq ind
+R937:939 Corelib.Init.Datatypes <> nat ind
+R942:948 Corelib.Init.Nat <> add def
+R950:950 LF.IndPrinciplesTest <> n:4 var
+R956:956 Corelib.Init.Datatypes <> S constr
+R958:958 LF.IndPrinciplesTest <> n:4 var
+R1011:1021 LF.IndPrinciples <> plus_one_r' thm
+def 1024:1032 <> Unnamed_thm
+R1029:1032 Corelib.Init.Logic <> True ind
+R1202:1226 LF.IndPrinciples <> booltree_ind_type_correct thm
+R1202:1226 LF.IndPrinciples <> booltree_ind_type_correct thm
+R1229:1245 LF.IndPrinciples <> booltree_ind_type def
+R1296:1320 LF.IndPrinciples <> booltree_ind_type_correct thm
+def 1323:1331 <> Unnamed_thm
+R1328:1331 Corelib.Init.Logic <> True ind
+R1482:1492 LF.IndPrinciples <> Toy_correct thm
+R1498:1499 Corelib.Init.Logic <> ex ind
+R1513:1516 LF.Basics <> bool ind
+R1519:1521 LF.IndPrinciples <> Toy ind
+R1547:1550 LF.Basics <> bool ind
+R1553:1555 LF.IndPrinciples <> Toy ind
+binder 1532:1532 <> f:5
+R1565:1566 Corelib.Init.Logic <> ex ind
+R1581:1583 Corelib.Init.Datatypes <> nat ind
+R1591:1593 LF.IndPrinciples <> Toy ind
+R1597:1599 LF.IndPrinciples <> Toy ind
+R1629:1631 Corelib.Init.Datatypes <> nat ind
+R1639:1641 LF.IndPrinciples <> Toy ind
+R1645:1647 LF.IndPrinciples <> Toy ind
+binder 1613:1613 <> g:6
+R1682:1684 LF.IndPrinciples <> Toy ind
+binder 1667:1667 <> P:7
+R1709:1712 LF.Basics <> bool ind
+binder 1705:1705 <> b:8
+R1715:1715 LF.IndPrinciplesTest <> P:7 var
+R1718:1718 LF.IndPrinciplesTest <> f:5 var
+R1720:1720 LF.IndPrinciplesTest <> b:8 var
+R1750:1752 Corelib.Init.Datatypes <> nat ind
+binder 1746:1746 <> n:9
+R1760:1762 LF.IndPrinciples <> Toy ind
+binder 1756:1756 <> t:10
+R1770:1770 LF.IndPrinciplesTest <> P:7 var
+R1772:1772 LF.IndPrinciplesTest <> t:10 var
+R1776:1776 LF.IndPrinciplesTest <> P:7 var
+R1779:1779 LF.IndPrinciplesTest <> g:6 var
+R1783:1783 LF.IndPrinciplesTest <> t:10 var
+R1781:1781 LF.IndPrinciplesTest <> n:9 var
+R1801:1803 LF.IndPrinciples <> Toy ind
+binder 1797:1797 <> t:11
+R1814:1814 LF.IndPrinciplesTest <> P:7 var
+R1816:1816 LF.IndPrinciplesTest <> t:11 var
+R1482:1492 LF.IndPrinciples <> Toy_correct thm
+R1498:1499 Corelib.Init.Logic <> ex ind
+R1513:1516 LF.Basics <> bool ind
+R1519:1521 LF.IndPrinciples <> Toy ind
+R1547:1550 LF.Basics <> bool ind
+R1553:1555 LF.IndPrinciples <> Toy ind
+binder 1532:1532 <> f:12
+R1565:1566 Corelib.Init.Logic <> ex ind
+R1581:1583 Corelib.Init.Datatypes <> nat ind
+R1591:1593 LF.IndPrinciples <> Toy ind
+R1597:1599 LF.IndPrinciples <> Toy ind
+R1629:1631 Corelib.Init.Datatypes <> nat ind
+R1639:1641 LF.IndPrinciples <> Toy ind
+R1645:1647 LF.IndPrinciples <> Toy ind
+binder 1613:1613 <> g:13
+R1682:1684 LF.IndPrinciples <> Toy ind
+binder 1667:1667 <> P:14
+R1709:1712 LF.Basics <> bool ind
+binder 1705:1705 <> b:15
+R1715:1715 LF.IndPrinciplesTest <> P:14 var
+R1718:1718 LF.IndPrinciplesTest <> f:12 var
+R1720:1720 LF.IndPrinciplesTest <> b:15 var
+R1750:1752 Corelib.Init.Datatypes <> nat ind
+binder 1746:1746 <> n:16
+R1760:1762 LF.IndPrinciples <> Toy ind
+binder 1756:1756 <> t:17
+R1770:1770 LF.IndPrinciplesTest <> P:14 var
+R1772:1772 LF.IndPrinciplesTest <> t:17 var
+R1776:1776 LF.IndPrinciplesTest <> P:14 var
+R1779:1779 LF.IndPrinciplesTest <> g:13 var
+R1783:1783 LF.IndPrinciplesTest <> t:17 var
+R1781:1781 LF.IndPrinciplesTest <> n:16 var
+R1801:1803 LF.IndPrinciples <> Toy ind
+binder 1797:1797 <> t:18
+R1814:1814 LF.IndPrinciplesTest <> P:14 var
+R1816:1816 LF.IndPrinciplesTest <> t:18 var
+R1870:1880 LF.IndPrinciples <> Toy_correct thm
+def 1883:1891 <> Unnamed_thm
+R1888:1891 Corelib.Init.Logic <> True ind
+R2861:2871 LF.IndPrinciples <> plus_one_r' thm
+R2948:2972 LF.IndPrinciples <> booltree_ind_type_correct thm
+R3035:3045 LF.IndPrinciples <> Toy_correct thm

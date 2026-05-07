@@ -1,0 +1,809 @@
+DIGEST 3fd469785a1c8b773ba5f8d5f27b52a4
+FLF.IndPrinciples
+R391:402 LF.ProofObjects <> <> lib
+R588:591 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R585:587 Corelib.Init.Datatypes <> nat ind
+binder 581:581 <> P:1
+R605:612 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R602:602 LF.IndPrinciples <> P:1 var
+R613:613 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R644:652 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R625:627 Corelib.Init.Datatypes <> nat ind
+binder 621:621 <> n:2
+R633:636 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R630:630 LF.IndPrinciples <> P:1 var
+R632:632 LF.IndPrinciples <> n:2 var
+R637:637 LF.IndPrinciples <> P:1 var
+R640:640 Corelib.Init.Datatypes <> S constr
+R642:642 LF.IndPrinciples <> n:2 var
+R664:666 Corelib.Init.Datatypes <> nat ind
+binder 660:660 <> n:3
+R669:669 LF.IndPrinciples <> P:1 var
+R671:671 LF.IndPrinciples <> n:3 var
+R562:568 Corelib.Init.Datatypes <> nat_ind scheme
+prf 1322:1329 <> mul_0_r'
+R1342:1344 Corelib.Init.Datatypes <> nat ind
+binder 1340:1340 <> n:4
+R1354:1356 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1350:1352 LF.Basics <> ::nat_scope:x_'*'_x not
+R1349:1349 LF.IndPrinciples <> n:4 var
+R1375:1381 Corelib.Init.Datatypes <> nat_ind scheme
+R1375:1381 Corelib.Init.Datatypes <> nat_ind scheme
+prf 2672:2682 <> plus_one_r'
+R2695:2697 Corelib.Init.Datatypes <> nat ind
+binder 2693:2693 <> n:5
+R2707:2709 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2703:2705 LF.Basics <> ::nat_scope:x_'+'_x not
+R2702:2702 LF.IndPrinciples <> n:5 var
+R2710:2710 Corelib.Init.Datatypes <> S constr
+R2712:2712 LF.IndPrinciples <> n:5 var
+R2730:2736 Corelib.Init.Datatypes <> nat_ind scheme
+R2730:2736 Corelib.Init.Datatypes <> nat_ind scheme
+ind 3846:3849 <> time
+constr 3865:3867 <> day
+constr 3873:3877 <> night
+scheme 3846:3849 <> time_rect
+scheme 3846:3849 <> time_ind
+scheme 3846:3849 <> time_rec
+scheme 3846:3849 <> time_sind
+R3915:3918 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3911:3914 LF.IndPrinciples <> time ind
+binder 3907:3907 <> P:8
+R3934:3941 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3929:3929 LF.IndPrinciples <> P:8 var
+R3931:3933 LF.IndPrinciples <> day constr
+R3949:3956 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3942:3942 LF.IndPrinciples <> P:8 var
+R3944:3948 LF.IndPrinciples <> night constr
+R3968:3971 LF.IndPrinciples <> time ind
+binder 3964:3964 <> t:9
+R3974:3974 LF.IndPrinciples <> P:8 var
+R3976:3976 LF.IndPrinciples <> t:9 var
+R3887:3894 LF.IndPrinciples <> time_ind scheme
+ind 4248:4250 <> rgb
+constr 4266:4268 <> red
+constr 4274:4278 <> green
+constr 4284:4287 <> blue
+scheme 4248:4250 <> rgb_rect
+scheme 4248:4250 <> rgb_ind
+scheme 4248:4250 <> rgb_rec
+scheme 4248:4250 <> rgb_sind
+R4296:4302 LF.IndPrinciples <> rgb_ind scheme
+ind 4424:4430 <> natlist
+constr 4446:4449 <> nnil
+constr 4455:4459 <> ncons
+R4466:4468 Corelib.Init.Datatypes <> nat ind
+binder 4462:4462 <> n:14
+R4476:4482 LF.IndPrinciples <> natlist:12 ind
+binder 4472:4472 <> l:15
+scheme 4424:4430 <> natlist_rect
+scheme 4424:4430 <> natlist_ind
+scheme 4424:4430 <> natlist_rec
+scheme 4424:4430 <> natlist_sind
+R4527:4530 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4520:4526 LF.IndPrinciples <> natlist ind
+binder 4516:4516 <> P:16
+R4547:4555 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4541:4541 LF.IndPrinciples <> P:16 var
+R4543:4546 LF.IndPrinciples <> nnil constr
+R4556:4556 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4617:4625 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4569:4571 Corelib.Init.Datatypes <> nat ind
+binder 4565:4565 <> n:17
+R4579:4585 LF.IndPrinciples <> natlist ind
+binder 4575:4575 <> l:18
+R4600:4603 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4597:4597 LF.IndPrinciples <> P:16 var
+R4599:4599 LF.IndPrinciples <> l:18 var
+R4604:4604 LF.IndPrinciples <> P:16 var
+R4607:4611 LF.IndPrinciples <> ncons constr
+R4613:4613 LF.IndPrinciples <> n:17 var
+R4615:4615 LF.IndPrinciples <> l:18 var
+R4637:4643 LF.IndPrinciples <> natlist ind
+binder 4633:4633 <> l:19
+R4646:4646 LF.IndPrinciples <> P:16 var
+R4648:4648 LF.IndPrinciples <> l:19 var
+R4493:4503 LF.IndPrinciples <> natlist_ind scheme
+ind 5391:5398 <> natlist'
+constr 5414:5418 <> nnil'
+constr 5424:5428 <> nsnoc
+R5435:5442 LF.IndPrinciples <> natlist':20 ind
+binder 5431:5431 <> l:22
+R5450:5452 Corelib.Init.Datatypes <> nat ind
+binder 5446:5446 <> n:23
+scheme 5391:5398 <> natlist'_rect
+scheme 5391:5398 <> natlist'_ind
+scheme 5391:5398 <> natlist'_rec
+scheme 5391:5398 <> natlist'_sind
+R5610:5613 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5602:5609 LF.IndPrinciples <> natlist' ind
+binder 5598:5598 <> P:24
+R5631:5638 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5624:5624 LF.IndPrinciples <> P:24 var
+R5626:5630 LF.IndPrinciples <> nnil' constr
+R5639:5639 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5697:5705 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5651:5658 LF.IndPrinciples <> natlist' ind
+binder 5647:5647 <> l:25
+R5664:5667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5661:5661 LF.IndPrinciples <> P:24 var
+R5663:5663 LF.IndPrinciples <> l:25 var
+R5679:5681 Corelib.Init.Datatypes <> nat ind
+binder 5675:5675 <> n:26
+R5684:5684 LF.IndPrinciples <> P:24 var
+R5687:5691 LF.IndPrinciples <> nsnoc constr
+R5693:5693 LF.IndPrinciples <> l:25 var
+R5695:5695 LF.IndPrinciples <> n:26 var
+R5717:5724 LF.IndPrinciples <> natlist' ind
+binder 5713:5713 <> n:27
+R5727:5727 LF.IndPrinciples <> P:24 var
+R5729:5729 LF.IndPrinciples <> n:27 var
+R5574:5585 LF.IndPrinciples <> natlist'_ind scheme
+ind 5887:5894 <> booltree
+constr 5910:5917 <> bt_empty
+constr 5923:5929 <> bt_leaf
+constr 5946:5954 <> bt_branch
+R5936:5939 LF.Basics <> bool ind
+binder 5932:5932 <> b:30
+R5961:5964 LF.Basics <> bool ind
+binder 5957:5957 <> b:31
+R5976:5983 LF.IndPrinciples <> booltree:28 ind
+binder 5968:5969 <> t1:32
+binder 5971:5972 <> t2:33
+scheme 5887:5894 <> booltree_rect
+scheme 5887:5894 <> booltree_ind
+scheme 5887:5894 <> booltree_rec
+scheme 5887:5894 <> booltree_sind
+def 6378:6399 <> booltree_property_type
+R6419:6422 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6411:6418 LF.IndPrinciples <> booltree ind
+def 6441:6449 <> base_case
+R6456:6477 LF.IndPrinciples <> booltree_property_type def
+binder 6452:6452 <> P:34
+R6492:6492 LF.IndPrinciples <> P:34 var
+R6494:6501 LF.IndPrinciples <> bt_empty constr
+def 6518:6526 <> leaf_case
+R6533:6554 LF.IndPrinciples <> booltree_property_type def
+binder 6529:6529 <> P:35
+R6579:6582 LF.Basics <> bool ind
+binder 6576:6576 <> b:36
+R6585:6585 LF.IndPrinciples <> P:35 var
+R6588:6594 LF.IndPrinciples <> bt_leaf constr
+R6596:6596 LF.IndPrinciples <> b:36 var
+def 6612:6622 <> branch_case
+R6629:6650 LF.IndPrinciples <> booltree_property_type def
+binder 6625:6625 <> P:37
+R6676:6679 LF.Basics <> bool ind
+binder 6673:6673 <> b:38
+R6687:6694 LF.IndPrinciples <> booltree ind
+binder 6682:6683 <> t1:39
+R6702:6707 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6698:6698 LF.IndPrinciples <> P:37 var
+R6700:6701 LF.IndPrinciples <> t1:39 var
+R6721:6728 LF.IndPrinciples <> booltree ind
+binder 6716:6717 <> t2:40
+R6736:6739 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6732:6732 LF.IndPrinciples <> P:37 var
+R6734:6735 LF.IndPrinciples <> t2:40 var
+R6740:6740 LF.IndPrinciples <> P:37 var
+R6743:6751 LF.IndPrinciples <> bt_branch constr
+R6753:6753 LF.IndPrinciples <> b:38 var
+R6755:6756 LF.IndPrinciples <> t1:39 var
+R6758:6759 LF.IndPrinciples <> t2:40 var
+def 6775:6791 <> booltree_ind_type
+R6810:6831 LF.IndPrinciples <> booltree_property_type def
+binder 6806:6806 <> P:41
+R6850:6857 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6839:6847 LF.IndPrinciples <> base_case def
+R6849:6849 LF.IndPrinciples <> P:41 var
+R6869:6876 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6858:6866 LF.IndPrinciples <> leaf_case def
+R6868:6868 LF.IndPrinciples <> P:41 var
+R6890:6897 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6877:6887 LF.IndPrinciples <> branch_case def
+R6889:6889 LF.IndPrinciples <> P:41 var
+R6910:6917 LF.IndPrinciples <> booltree ind
+binder 6906:6906 <> b:42
+R6921:6921 LF.IndPrinciples <> P:41 var
+R6923:6923 LF.IndPrinciples <> b:42 var
+prf 7260:7284 <> booltree_ind_type_correct
+R7288:7304 LF.IndPrinciples <> booltree_ind_type def
+R7323:7334 LF.IndPrinciples <> booltree_ind scheme
+R7323:7334 LF.IndPrinciples <> booltree_ind scheme
+ind 7732:7734 <> Toy
+constr 7750:7753 <> con1
+constr 7769:7772 <> con2
+R7759:7762 LF.Basics <> bool ind
+binder 7756:7756 <> b:45
+R7778:7780 Corelib.Init.Datatypes <> nat ind
+binder 7775:7775 <> n:46
+R7785:7787 LF.IndPrinciples <> Toy:43 ind
+binder 7783:7783 <> t:47
+scheme 7732:7734 <> Toy_rect
+scheme 7732:7734 <> Toy_ind
+scheme 7732:7734 <> Toy_rec
+scheme 7732:7734 <> Toy_sind
+prf 8161:8171 <> Toy_correct
+R8175:8181 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R8185:8188 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 8182:8182 <> f:48
+binder 8184:8184 <> g:49
+R8203:8206 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8200:8202 LF.IndPrinciples <> Toy ind
+binder 8196:8196 <> P:50
+R8217:8217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8242:8250 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8229:8232 LF.Basics <> bool ind
+binder 8225:8225 <> b:51
+R8235:8235 LF.IndPrinciples <> P:50 var
+R8238:8238 LF.IndPrinciples <> f:48 var
+R8240:8240 LF.IndPrinciples <> b:51 var
+R8251:8251 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8296:8304 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8264:8266 Corelib.Init.Datatypes <> nat ind
+binder 8260:8260 <> n:52
+R8274:8276 LF.IndPrinciples <> Toy ind
+binder 8270:8270 <> t:53
+R8283:8286 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8280:8280 LF.IndPrinciples <> P:50 var
+R8282:8282 LF.IndPrinciples <> t:53 var
+R8287:8287 LF.IndPrinciples <> P:50 var
+R8290:8290 LF.IndPrinciples <> g:49 var
+R8292:8292 LF.IndPrinciples <> n:52 var
+R8294:8294 LF.IndPrinciples <> t:53 var
+R8316:8318 LF.IndPrinciples <> Toy ind
+binder 8312:8312 <> t:54
+R8321:8321 LF.IndPrinciples <> P:50 var
+R8323:8323 LF.IndPrinciples <> t:54 var
+R8343:8346 LF.IndPrinciples <> con1 constr
+R8349:8352 LF.IndPrinciples <> con2 constr
+R8343:8346 LF.IndPrinciples <> con1 constr
+R8349:8352 LF.IndPrinciples <> con2 constr
+R8363:8369 LF.IndPrinciples <> Toy_ind scheme
+R8363:8369 LF.IndPrinciples <> Toy_ind scheme
+ind 9737:9740 <> tree
+constr 9765:9768 <> leaf
+constr 9782:9785 <> node
+binder 9743:9743 <> X:55
+R9775:9775 LF.IndPrinciples <> X:55 var
+binder 9771:9771 <> x:58
+R9796:9799 LF.IndPrinciples <> tree:56 ind
+R9801:9801 LF.IndPrinciples <> X:55 var
+binder 9788:9789 <> t1:59
+binder 9791:9792 <> t2:60
+scheme 9737:9740 <> tree_rect
+scheme 9737:9740 <> tree_ind
+scheme 9737:9740 <> tree_rec
+scheme 9737:9740 <> tree_sind
+R9811:9818 LF.IndPrinciples <> tree_ind scheme
+ind 10871:10874 <> foo'
+constr 10899:10900 <> C1
+constr 10932:10933 <> C2
+binder 10877:10877 <> X:61
+R10907:10910 LF.Poly <> list ind
+R10912:10912 LF.IndPrinciples <> X:61 var
+binder 10903:10903 <> l:64
+R10920:10923 LF.IndPrinciples <> foo':62 ind
+R10925:10925 LF.IndPrinciples <> X:61 var
+binder 10916:10916 <> f:65
+scheme 10871:10874 <> foo'_rect
+scheme 10871:10874 <> foo'_ind
+scheme 10871:10874 <> foo'_rec
+scheme 10871:10874 <> foo'_sind
+def 12291:12295 <> P_m0r
+R12300:12302 Corelib.Init.Datatypes <> nat ind
+binder 12298:12298 <> n:66
+R12322:12324 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12318:12320 LF.Basics <> ::nat_scope:x_'*'_x not
+R12317:12317 LF.IndPrinciples <> n:66 var
+def 12369:12374 <> P_m0r'
+R12381:12384 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12378:12380 Corelib.Init.Datatypes <> nat ind
+binder 12399:12399 <> n:67
+R12409:12411 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12405:12407 LF.Basics <> ::nat_scope:x_'*'_x not
+R12404:12404 LF.IndPrinciples <> n:67 var
+prf 12492:12500 <> mul_0_r''
+R12513:12515 Corelib.Init.Datatypes <> nat ind
+binder 12511:12511 <> n:68
+R12520:12524 LF.IndPrinciples <> P_m0r def
+R12526:12526 LF.IndPrinciples <> n:68 var
+R12544:12550 Corelib.Init.Datatypes <> nat_ind scheme
+R12544:12550 Corelib.Init.Datatypes <> nat_ind scheme
+R12676:12680 LF.IndPrinciples <> P_m0r def
+R12697:12701 LF.IndPrinciples <> P_m0r def
+prf 14609:14618 <> add_assoc'
+R14637:14639 Corelib.Init.Datatypes <> nat ind
+binder 14629:14629 <> n:69
+binder 14631:14631 <> m:70
+binder 14633:14633 <> p:71
+R14655:14657 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14645:14648 LF.Basics <> ::nat_scope:x_'+'_x not
+R14654:14654 LF.Basics <> ::nat_scope:x_'+'_x not
+R14644:14644 LF.IndPrinciples <> n:69 var
+R14650:14652 LF.Basics <> ::nat_scope:x_'+'_x not
+R14649:14649 LF.IndPrinciples <> m:70 var
+R14653:14653 LF.IndPrinciples <> p:71 var
+R14658:14658 LF.Basics <> ::nat_scope:x_'+'_x not
+R14664:14667 LF.Basics <> ::nat_scope:x_'+'_x not
+R14660:14662 LF.Basics <> ::nat_scope:x_'+'_x not
+R14659:14659 LF.IndPrinciples <> n:69 var
+R14663:14663 LF.IndPrinciples <> m:70 var
+R14668:14668 LF.IndPrinciples <> p:71 var
+prf 15264:15272 <> add_comm'
+R15289:15291 Corelib.Init.Datatypes <> nat ind
+binder 15283:15283 <> n:72
+binder 15285:15285 <> m:73
+R15301:15303 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15297:15299 LF.Basics <> ::nat_scope:x_'+'_x not
+R15296:15296 LF.IndPrinciples <> n:72 var
+R15300:15300 LF.IndPrinciples <> m:73 var
+R15305:15307 LF.Basics <> ::nat_scope:x_'+'_x not
+R15304:15304 LF.IndPrinciples <> m:73 var
+R15308:15308 LF.IndPrinciples <> n:72 var
+R15380:15386 LF.Induction <> add_0_r thm
+R15380:15386 LF.Induction <> add_0_r thm
+R15380:15386 LF.Induction <> add_0_r thm
+R15470:15478 LF.Induction <> plus_n_Sm thm
+R15470:15478 LF.Induction <> plus_n_Sm thm
+R15470:15478 LF.Induction <> plus_n_Sm thm
+prf 15893:15902 <> add_comm''
+R15919:15921 Corelib.Init.Datatypes <> nat ind
+binder 15913:15913 <> n:74
+binder 15915:15915 <> m:75
+R15931:15933 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15927:15929 LF.Basics <> ::nat_scope:x_'+'_x not
+R15926:15926 LF.IndPrinciples <> n:74 var
+R15930:15930 LF.IndPrinciples <> m:75 var
+R15935:15937 LF.Basics <> ::nat_scope:x_'+'_x not
+R15934:15934 LF.IndPrinciples <> m:75 var
+R15938:15938 LF.IndPrinciples <> n:74 var
+R16119:16125 LF.Induction <> add_0_r thm
+R16119:16125 LF.Induction <> add_0_r thm
+R16119:16125 LF.Induction <> add_0_r thm
+R16199:16207 LF.Induction <> plus_n_Sm thm
+R16199:16207 LF.Induction <> plus_n_Sm thm
+R16199:16207 LF.Induction <> plus_n_Sm thm
+R17062:17065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17059:17061 Corelib.Init.Datatypes <> nat ind
+binder 17055:17055 <> P:76
+R17079:17086 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17076:17076 LF.IndPrinciples <> P:76 var
+R17087:17087 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17130:17138 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17099:17101 Corelib.Init.Datatypes <> nat ind
+binder 17095:17095 <> n:77
+R17108:17111 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17104:17105 LF.ProofObjects <> ev ind
+R17107:17107 LF.IndPrinciples <> n:77 var
+R17115:17118 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17112:17112 LF.IndPrinciples <> P:76 var
+R17114:17114 LF.IndPrinciples <> n:77 var
+R17119:17119 LF.IndPrinciples <> P:76 var
+R17122:17122 Corelib.Init.Datatypes <> S constr
+R17125:17125 Corelib.Init.Datatypes <> S constr
+R17127:17127 LF.IndPrinciples <> n:77 var
+R17150:17152 Corelib.Init.Datatypes <> nat ind
+binder 17146:17146 <> n:78
+R17159:17162 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17155:17156 LF.ProofObjects <> ev ind
+R17158:17158 LF.IndPrinciples <> n:78 var
+R17163:17163 LF.IndPrinciples <> P:76 var
+R17165:17165 LF.IndPrinciples <> n:78 var
+R17037:17042 LF.ProofObjects <> ev_ind scheme
+ind 17772:17774 <> ev'
+constr 17797:17801 <> ev'_0
+constr 17815:17819 <> ev'_2
+constr 17833:17839 <> ev'_sum
+R17781:17784 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17778:17780 Corelib.Init.Datatypes <> nat ind
+R17805:17807 LF.IndPrinciples <> ev':79 ind
+R17823:17825 LF.IndPrinciples <> ev':79 ind
+binder 17841:17841 <> n:81
+binder 17843:17843 <> m:82
+R17851:17853 LF.IndPrinciples <> ev':79 ind
+R17855:17855 LF.IndPrinciples <> n:81 var
+binder 17846:17847 <> Hn:83
+R17864:17866 LF.IndPrinciples <> ev':79 ind
+R17868:17868 LF.IndPrinciples <> m:82 var
+binder 17859:17860 <> Hm:84
+R17873:17875 LF.IndPrinciples <> ev':79 ind
+R17879:17881 LF.Basics <> ::nat_scope:x_'+'_x not
+R17878:17878 LF.IndPrinciples <> n:81 var
+R17882:17882 LF.IndPrinciples <> m:82 var
+scheme 17772:17774 <> ev'_ind
+scheme 17772:17774 <> ev'_sind
+prf 17895:17900 <> ev_ev'
+binder 17911:17911 <> n:85
+R17918:17921 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17914:17915 LF.ProofObjects <> ev ind
+R17917:17917 LF.IndPrinciples <> n:85 var
+R17922:17924 LF.IndPrinciples <> ev' ind
+R17926:17926 LF.IndPrinciples <> n:85 var
+R17944:17949 LF.ProofObjects <> ev_ind scheme
+R17944:17949 LF.ProofObjects <> ev_ind scheme
+R17977:17981 LF.IndPrinciples <> ev'_0 constr
+R17977:17981 LF.IndPrinciples <> ev'_0 constr
+R18031:18037 LF.IndPrinciples <> ev'_sum constr
+R18031:18037 LF.IndPrinciples <> ev'_sum constr
+R18057:18061 LF.IndPrinciples <> ev'_2 constr
+R18057:18061 LF.IndPrinciples <> ev'_2 constr
+ind 18205:18207 <> le1
+constr 18237:18241 <> le1_n
+constr 18267:18271 <> le1_S
+R18214:18217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18211:18213 Corelib.Init.Datatypes <> nat ind
+R18221:18224 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18218:18220 Corelib.Init.Datatypes <> nat ind
+binder 18252:18252 <> n:88
+R18255:18257 LF.IndPrinciples <> le1:86 ind
+R18261:18261 LF.IndPrinciples <> n:88 var
+R18259:18259 LF.IndPrinciples <> n:88 var
+binder 18282:18282 <> n:89
+binder 18284:18284 <> m:90
+R18287:18287 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18295:18300 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18312:18312 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18288:18290 LF.IndPrinciples <> le1:86 ind
+R18294:18294 LF.IndPrinciples <> m:90 var
+R18292:18292 LF.IndPrinciples <> n:89 var
+R18301:18303 LF.IndPrinciples <> le1:86 ind
+R18308:18308 Corelib.Init.Datatypes <> S constr
+R18310:18310 LF.IndPrinciples <> m:90 var
+R18305:18305 LF.IndPrinciples <> n:89 var
+scheme 18205:18207 <> le1_ind
+scheme 18205:18207 <> le1_sind
+R18339:18341 LF.IndPrinciples <> le1 ind
+not 18325:18325 <> :::x_'<=1'_x
+ind 18644:18646 <> le2
+constr 18677:18681 <> le2_n
+constr 18697:18701 <> le2_S
+R18651:18653 Corelib.Init.Datatypes <> nat ind
+binder 18649:18649 <> n:91
+R18661:18664 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18658:18660 Corelib.Init.Datatypes <> nat ind
+R18685:18687 LF.IndPrinciples <> le2:92 ind
+R18691:18691 LF.IndPrinciples <> n:91 var
+R18689:18689 LF.IndPrinciples <> n:91 var
+binder 18703:18703 <> m:94
+R18710:18712 LF.IndPrinciples <> le2:92 ind
+R18716:18716 LF.IndPrinciples <> m:94 var
+R18714:18714 LF.IndPrinciples <> n:91 var
+binder 18706:18706 <> H:95
+R18721:18723 LF.IndPrinciples <> le2:92 ind
+R18728:18728 Corelib.Init.Datatypes <> S constr
+R18730:18730 LF.IndPrinciples <> m:94 var
+R18725:18725 LF.IndPrinciples <> n:91 var
+scheme 18644:18646 <> le2_ind
+scheme 18644:18646 <> le2_sind
+R18758:18760 LF.IndPrinciples <> le2 ind
+not 18744:18744 <> :::x_'<=2'_x
+R18947:18950 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18944:18946 Corelib.Init.Datatypes <> nat ind
+R18954:18957 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18951:18953 Corelib.Init.Datatypes <> nat ind
+binder 18940:18940 <> P:96
+R18968:18968 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18990:18998 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18980:18982 Corelib.Init.Datatypes <> nat ind
+binder 18976:18976 <> n:97
+R18985:18985 LF.IndPrinciples <> P:96 var
+R18989:18989 LF.IndPrinciples <> n:97 var
+R18987:18987 LF.IndPrinciples <> n:97 var
+R18999:18999 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19047:19055 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19013:19015 Corelib.Init.Datatypes <> nat ind
+binder 19007:19007 <> n:98
+binder 19009:19009 <> m:99
+R19025:19028 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19019:19023 LF.IndPrinciples <> :::x_'<=1'_x not
+R19018:19018 LF.IndPrinciples <> n:98 var
+R19024:19024 LF.IndPrinciples <> m:99 var
+R19034:19037 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19029:19029 LF.IndPrinciples <> P:96 var
+R19033:19033 LF.IndPrinciples <> m:99 var
+R19031:19031 LF.IndPrinciples <> n:98 var
+R19038:19038 LF.IndPrinciples <> P:96 var
+R19043:19043 Corelib.Init.Datatypes <> S constr
+R19045:19045 LF.IndPrinciples <> m:99 var
+R19040:19040 LF.IndPrinciples <> n:98 var
+R19070:19072 Corelib.Init.Datatypes <> nat ind
+binder 19063:19063 <> n:100
+binder 19065:19066 <> n0:101
+R19083:19086 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19076:19080 LF.IndPrinciples <> :::x_'<=1'_x not
+R19075:19075 LF.IndPrinciples <> n:100 var
+R19081:19082 LF.IndPrinciples <> n0:101 var
+R19087:19087 LF.IndPrinciples <> P:96 var
+R19091:19092 LF.IndPrinciples <> n0:101 var
+R19089:19089 LF.IndPrinciples <> n:100 var
+R18921:18927 LF.IndPrinciples <> le1_ind scheme
+R19126:19128 Corelib.Init.Datatypes <> nat ind
+binder 19122:19122 <> n:102
+R19139:19142 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19136:19138 Corelib.Init.Datatypes <> nat ind
+binder 19132:19132 <> P:103
+R19157:19164 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19154:19154 LF.IndPrinciples <> P:103 var
+R19156:19156 LF.IndPrinciples <> n:102 var
+R19165:19165 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19207:19215 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19177:19179 Corelib.Init.Datatypes <> nat ind
+binder 19173:19173 <> m:104
+R19189:19192 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19183:19187 LF.IndPrinciples <> :::x_'<=2'_x not
+R19182:19182 LF.IndPrinciples <> n:102 var
+R19188:19188 LF.IndPrinciples <> m:104 var
+R19196:19199 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19193:19193 LF.IndPrinciples <> P:103 var
+R19195:19195 LF.IndPrinciples <> m:104 var
+R19200:19200 LF.IndPrinciples <> P:103 var
+R19203:19203 Corelib.Init.Datatypes <> S constr
+R19205:19205 LF.IndPrinciples <> m:104 var
+R19228:19230 Corelib.Init.Datatypes <> nat ind
+binder 19223:19224 <> n0:105
+R19241:19244 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19234:19238 LF.IndPrinciples <> :::x_'<=2'_x not
+R19233:19233 LF.IndPrinciples <> n:102 var
+R19239:19240 LF.IndPrinciples <> n0:105 var
+R19245:19245 LF.IndPrinciples <> P:103 var
+R19247:19248 LF.IndPrinciples <> n0:105 var
+R19102:19108 LF.IndPrinciples <> le2_ind scheme
+R28378:28381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28375:28377 Corelib.Init.Datatypes <> nat ind
+binder 28371:28371 <> P:106
+R28395:28402 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28392:28392 LF.IndPrinciples <> P:106 var
+R28403:28403 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28434:28442 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28415:28417 Corelib.Init.Datatypes <> nat ind
+binder 28411:28411 <> n:107
+R28423:28426 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28420:28420 LF.IndPrinciples <> P:106 var
+R28422:28422 LF.IndPrinciples <> n:107 var
+R28427:28427 LF.IndPrinciples <> P:106 var
+R28430:28430 Corelib.Init.Datatypes <> S constr
+R28432:28432 LF.IndPrinciples <> n:107 var
+R28454:28456 Corelib.Init.Datatypes <> nat ind
+binder 28450:28450 <> n:108
+R28459:28459 LF.IndPrinciples <> P:106 var
+R28461:28461 LF.IndPrinciples <> n:108 var
+R28352:28358 Corelib.Init.Datatypes <> nat_ind scheme
+def 28705:28715 <> build_proof
+R28734:28737 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28731:28733 Corelib.Init.Datatypes <> nat ind
+binder 28727:28727 <> P:109
+R28761:28761 LF.IndPrinciples <> P:109 var
+binder 28754:28757 <> evPO:110
+R28794:28796 Corelib.Init.Datatypes <> nat ind
+binder 28790:28790 <> n:111
+R28802:28805 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28799:28799 LF.IndPrinciples <> P:109 var
+R28801:28801 LF.IndPrinciples <> n:111 var
+R28806:28806 LF.IndPrinciples <> P:109 var
+R28809:28809 Corelib.Init.Datatypes <> S constr
+R28811:28811 LF.IndPrinciples <> n:111 var
+binder 28776:28779 <> evPS:112
+R28829:28831 Corelib.Init.Datatypes <> nat ind
+binder 28825:28825 <> n:113
+R28836:28836 LF.IndPrinciples <> P:109 var
+R28838:28838 LF.IndPrinciples <> n:113 var
+R28851:28851 LF.IndPrinciples <> n:113 var
+R28867:28870 LF.IndPrinciples <> evPO:110 var
+R28876:28876 Corelib.Init.Datatypes <> S constr
+R28883:28886 LF.IndPrinciples <> evPS:112 var
+R28891:28901 LF.IndPrinciples <> build_proof:114 def
+R28910:28913 LF.IndPrinciples <> evPS:112 var
+R28905:28908 LF.IndPrinciples <> evPO:110 var
+R28903:28903 LF.IndPrinciples <> P:109 var
+def 28937:28948 <> nat_ind_tidy
+R28953:28963 LF.IndPrinciples <> build_proof def
+prf 30144:30150 <> even_ev
+R30164:30166 Corelib.Init.Datatypes <> nat ind
+binder 30161:30161 <> n:116
+R30182:30185 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30175:30177 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30169:30172 LF.Basics <> even def
+R30174:30174 LF.IndPrinciples <> n:116 var
+R30178:30181 LF.Basics <> true constr
+R30186:30187 LF.ProofObjects <> ev ind
+R30189:30189 LF.IndPrinciples <> n:116 var
+R30232:30235 LF.ProofObjects <> ev_0 constr
+R30232:30235 LF.ProofObjects <> ev_0 constr
+R30315:30319 LF.ProofObjects <> ev_SS constr
+R30315:30319 LF.ProofObjects <> ev_SS constr
+def 30893:30900 <> nat_ind2
+R30921:30924 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30918:30920 Corelib.Init.Datatypes <> nat ind
+binder 30914:30914 <> P:117
+R30937:30942 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30934:30934 LF.IndPrinciples <> P:117 var
+R30946:30951 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30943:30943 LF.IndPrinciples <> P:117 var
+R30952:30952 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30986:30992 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30964:30966 Corelib.Init.Datatypes <> nat ind
+binder 30960:30960 <> n:118
+R30972:30975 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30969:30969 LF.IndPrinciples <> P:117 var
+R30971:30971 LF.IndPrinciples <> n:118 var
+R30976:30976 LF.IndPrinciples <> P:117 var
+R30979:30979 Corelib.Init.Datatypes <> S constr
+R30981:30981 Corelib.Init.Datatypes <> S constr
+R30983:30983 LF.IndPrinciples <> n:118 var
+R31004:31006 Corelib.Init.Datatypes <> nat ind
+binder 31000:31000 <> n:119
+R31010:31010 LF.IndPrinciples <> P:117 var
+R31012:31012 LF.IndPrinciples <> n:119 var
+binder 31025:31025 <> P:120
+binder 31034:31035 <> P0:121
+binder 31044:31045 <> P1:122
+binder 31054:31056 <> PSS:123
+R31076:31078 Corelib.Init.Datatypes <> nat ind
+binder 31074:31074 <> n:124
+R31090:31090 LF.IndPrinciples <> n:124 var
+R31127:31128 LF.IndPrinciples <> P0:121 var
+R31160:31161 LF.IndPrinciples <> P1:122 var
+R31188:31188 Corelib.Init.Datatypes <> S constr
+R31191:31191 Corelib.Init.Datatypes <> S constr
+R31200:31202 LF.IndPrinciples <> PSS:123 var
+R31208:31208 LF.IndPrinciples <> f:125 var
+prf 31589:31595 <> even_ev
+binder 31606:31606 <> n:127
+R31622:31625 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31615:31617 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31609:31612 LF.Basics <> even def
+R31614:31614 LF.IndPrinciples <> n:127 var
+R31618:31621 LF.Basics <> true constr
+R31626:31627 LF.ProofObjects <> ev ind
+R31629:31629 LF.IndPrinciples <> n:127 var
+R31681:31688 LF.IndPrinciples <> nat_ind2 def
+R31681:31688 LF.IndPrinciples <> nat_ind2 def
+R31701:31704 LF.ProofObjects <> ev_0 constr
+R31701:31704 LF.ProofObjects <> ev_0 constr
+R31766:31770 LF.ProofObjects <> ev_SS constr
+R31766:31770 LF.ProofObjects <> ev_SS constr
+R32050:32053 LF.Poly <> pair constr
+R32059:32062 LF.Poly <> pair constr
+not 32025:32025 <> ::core_scope:'('_x_','_x_','_'..'_','_x_')'
+ind 32100:32105 <> t_tree
+constr 32130:32135 <> t_leaf
+constr 32139:32146 <> t_branch
+binder 32108:32108 <> X:128
+R32150:32150 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32174:32178 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32163:32165 LF.Poly <> ::type_scope:x_'*'_x not
+R32159:32161 LF.Poly <> ::type_scope:x_'*'_x not
+R32151:32156 LF.IndPrinciples <> t_tree:129 ind
+R32158:32158 LF.IndPrinciples <> X:128 var
+R32162:32162 LF.IndPrinciples <> X:128 var
+R32166:32171 LF.IndPrinciples <> t_tree:129 ind
+R32173:32173 LF.IndPrinciples <> X:128 var
+R32179:32184 LF.IndPrinciples <> t_tree:129 ind
+R32186:32186 LF.IndPrinciples <> X:128 var
+scheme 32100:32105 <> t_tree_rect
+scheme 32100:32105 <> t_tree_ind
+scheme 32100:32105 <> t_tree_rec
+scheme 32100:32105 <> t_tree_sind
+R32200:32205 LF.IndPrinciples <> t_leaf constr
+R32200:32205 LF.IndPrinciples <> t_leaf constr
+R32222:32229 LF.IndPrinciples <> t_branch constr
+R32222:32229 LF.IndPrinciples <> t_branch constr
+R32411:32420 LF.IndPrinciples <> t_tree_ind scheme
+def 32558:32564 <> reflect
+binder 32567:32567 <> X:131
+R32582:32587 LF.IndPrinciples <> t_tree ind
+R32589:32589 LF.IndPrinciples <> X:131 var
+binder 32578:32578 <> t:132
+R32594:32599 LF.IndPrinciples <> t_tree ind
+R32601:32601 LF.IndPrinciples <> X:131 var
+R32614:32614 LF.IndPrinciples <> t:132 var
+R32625:32630 LF.IndPrinciples <> t_leaf constr
+R32635:32640 LF.IndPrinciples <> t_leaf constr
+R32646:32653 LF.IndPrinciples <> t_branch constr
+R32655:32655 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32657:32658 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32660:32661 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32663:32663 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32668:32675 LF.IndPrinciples <> t_branch constr
+R32677:32677 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32687:32688 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32690:32691 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32701:32701 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R32678:32684 LF.IndPrinciples <> reflect:133 def
+R32692:32698 LF.IndPrinciples <> reflect:133 def
+prf 32719:32736 <> reflect_involution
+binder 32748:32748 <> X:135
+R32763:32768 LF.IndPrinciples <> t_tree ind
+R32770:32770 LF.IndPrinciples <> X:135 var
+binder 32759:32759 <> t:136
+R32797:32799 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32778:32784 LF.IndPrinciples <> reflect def
+R32787:32793 LF.IndPrinciples <> reflect def
+R32795:32795 LF.IndPrinciples <> t:136 var
+R32800:32800 LF.IndPrinciples <> t:136 var
+def 33264:33285 <> better_t_tree_ind_type
+binder 33307:33307 <> X:137
+R33330:33333 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33322:33327 LF.IndPrinciples <> t_tree ind
+R33329:33329 LF.IndPrinciples <> X:137 var
+binder 33318:33318 <> P:138
+R33353:33360 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33345:33345 LF.IndPrinciples <> P:138 var
+R33347:33352 LF.IndPrinciples <> t_leaf constr
+R33361:33361 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33452:33460 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33374:33379 LF.IndPrinciples <> t_tree ind
+R33381:33381 LF.IndPrinciples <> X:137 var
+binder 33370:33370 <> l:139
+R33389:33389 LF.IndPrinciples <> X:137 var
+binder 33385:33385 <> v:140
+R33397:33402 LF.IndPrinciples <> t_tree ind
+R33404:33404 LF.IndPrinciples <> X:137 var
+binder 33393:33393 <> r:141
+R33419:33422 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33416:33416 LF.IndPrinciples <> P:138 var
+R33418:33418 LF.IndPrinciples <> l:139 var
+R33426:33429 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33423:33423 LF.IndPrinciples <> P:138 var
+R33425:33425 LF.IndPrinciples <> r:141 var
+R33430:33430 LF.IndPrinciples <> P:138 var
+R33433:33440 LF.IndPrinciples <> t_branch constr
+R33442:33442 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33444:33445 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33447:33448 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33450:33450 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33443:33443 LF.IndPrinciples <> l:139 var
+R33446:33446 LF.IndPrinciples <> v:140 var
+R33449:33449 LF.IndPrinciples <> r:141 var
+R33472:33477 LF.IndPrinciples <> t_tree ind
+R33479:33479 LF.IndPrinciples <> X:137 var
+binder 33468:33468 <> t:142
+R33482:33482 LF.IndPrinciples <> P:138 var
+R33484:33484 LF.IndPrinciples <> t:142 var
+def 33629:33645 <> better_t_tree_ind
+R33649:33670 LF.IndPrinciples <> better_t_tree_ind_type def
+binder 33681:33681 <> X:143
+binder 33683:33683 <> P:144
+binder 33685:33690 <> H_leaf:145
+binder 33692:33699 <> H_branch:146
+R33719:33724 LF.IndPrinciples <> t_tree ind
+R33726:33726 LF.IndPrinciples <> X:143 var
+binder 33715:33715 <> t:147
+R33731:33731 LF.IndPrinciples <> P:144 var
+R33733:33733 LF.IndPrinciples <> t:147 var
+R33750:33750 LF.IndPrinciples <> t:147 var
+R33765:33770 LF.IndPrinciples <> t_leaf constr
+R33775:33780 LF.IndPrinciples <> H_leaf:145 var
+R33790:33797 LF.IndPrinciples <> t_branch constr
+R33799:33799 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33801:33802 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33804:33805 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33807:33807 LF.IndPrinciples <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R33812:33819 LF.IndPrinciples <> H_branch:146 var
+R33828:33828 LF.IndPrinciples <> F:148 var
+R33834:33834 LF.IndPrinciples <> F:148 var
+prf 34257:34274 <> reflect_involution
+binder 34286:34286 <> X:150
+R34301:34306 LF.IndPrinciples <> t_tree ind
+R34308:34308 LF.IndPrinciples <> X:150 var
+binder 34297:34297 <> t:151
+R34335:34337 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34316:34322 LF.IndPrinciples <> reflect def
+R34325:34331 LF.IndPrinciples <> reflect def
+R34333:34333 LF.IndPrinciples <> t:151 var
+R34338:34338 LF.IndPrinciples <> t:151 var
+R34371:34387 LF.IndPrinciples <> better_t_tree_ind def
+binder 34396:34396 <> t:152
+R34420:34422 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34401:34407 LF.IndPrinciples <> reflect def
+R34410:34416 LF.IndPrinciples <> reflect def
+R34418:34418 LF.IndPrinciples <> t:152 var
+R34423:34423 LF.IndPrinciples <> t:152 var
+R34371:34387 LF.IndPrinciples <> better_t_tree_ind def
+binder 34396:34396 <> t:153
+R34420:34422 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34401:34407 LF.IndPrinciples <> reflect def
+R34410:34416 LF.IndPrinciples <> reflect def
+R34418:34418 LF.IndPrinciples <> t:153 var
+R34423:34423 LF.IndPrinciples <> t:153 var

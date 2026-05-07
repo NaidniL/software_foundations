@@ -1,0 +1,1483 @@
+DIGEST e05ed2648bdd44a9573db88ec85f22e5
+FLF.Basics
+ind 5885:5887 <> day
+constr 5903:5908 <> monday
+constr 5914:5920 <> tuesday
+constr 5926:5934 <> wednesday
+constr 5940:5947 <> thursday
+constr 5953:5958 <> friday
+constr 5964:5971 <> saturday
+constr 5977:5982 <> sunday
+scheme 5885:5887 <> day_rect
+scheme 5885:5887 <> day_ind
+scheme 5885:5887 <> day_rec
+scheme 5885:5887 <> day_sind
+def 6161:6176 <> next_working_day
+R6181:6183 LF.Basics <> day ind
+binder 6179:6179 <> d:3
+R6188:6190 LF.Basics <> day ind
+R6203:6203 LF.Basics <> d:3 var
+R6214:6219 LF.Basics <> monday constr
+R6227:6233 LF.Basics <> tuesday constr
+R6239:6245 LF.Basics <> tuesday constr
+R6252:6260 LF.Basics <> wednesday constr
+R6266:6274 LF.Basics <> wednesday constr
+R6279:6286 LF.Basics <> thursday constr
+R6292:6299 LF.Basics <> thursday constr
+R6305:6310 LF.Basics <> friday constr
+R6316:6321 LF.Basics <> friday constr
+R6329:6334 LF.Basics <> monday constr
+R6340:6347 LF.Basics <> saturday constr
+R6353:6358 LF.Basics <> monday constr
+R6364:6369 LF.Basics <> sunday constr
+R6377:6382 LF.Basics <> monday constr
+R7016:7031 LF.Basics <> next_working_day def
+R7033:7038 LF.Basics <> friday constr
+R7075:7090 LF.Basics <> next_working_day def
+R7093:7108 LF.Basics <> next_working_day def
+R7110:7117 LF.Basics <> saturday constr
+def 7645:7665 <> test_next_working_day
+R7670:7670 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7715:7718 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7671:7686 LF.Basics <> next_working_day def
+R7689:7704 LF.Basics <> next_working_day def
+R7706:7713 LF.Basics <> saturday constr
+R7719:7725 LF.Basics <> tuesday constr
+R9280:9285 Stdlib.Strings.String <> <> lib
+ind 9545:9548 <> bool
+constr 9564:9567 <> true
+constr 9573:9577 <> false
+scheme 9545:9548 <> bool_rect
+scheme 9545:9548 <> bool_ind
+scheme 9545:9548 <> bool_rec
+scheme 9545:9548 <> bool_sind
+def 9669:9672 <> negb
+R9677:9680 LF.Basics <> bool ind
+binder 9675:9675 <> b:7
+R9685:9688 LF.Basics <> bool ind
+R9701:9701 LF.Basics <> b:7 var
+R9712:9715 LF.Basics <> true constr
+R9720:9724 LF.Basics <> false constr
+R9730:9734 LF.Basics <> false constr
+R9739:9742 LF.Basics <> true constr
+def 9763:9766 <> andb
+R9772:9775 LF.Basics <> bool ind
+binder 9769:9770 <> b1:9
+R9782:9785 LF.Basics <> bool ind
+binder 9779:9780 <> b2:10
+R9790:9793 LF.Basics <> bool ind
+R9806:9807 LF.Basics <> b1:9 var
+R9818:9821 LF.Basics <> true constr
+R9826:9827 LF.Basics <> b2:10 var
+R9833:9837 LF.Basics <> false constr
+R9842:9846 LF.Basics <> false constr
+def 9867:9869 <> orb
+R9875:9878 LF.Basics <> bool ind
+binder 9872:9873 <> b1:12
+R9885:9888 LF.Basics <> bool ind
+binder 9882:9883 <> b2:13
+R9893:9896 LF.Basics <> bool ind
+R9909:9910 LF.Basics <> b1:12 var
+R9921:9924 LF.Basics <> true constr
+R9929:9932 LF.Basics <> true constr
+R9938:9942 LF.Basics <> false constr
+R9947:9948 LF.Basics <> b2:13 var
+def 10632:10640 <> test_orb1
+R10644:10644 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10660:10663 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10645:10647 LF.Basics <> orb def
+R10649:10652 LF.Basics <> true constr
+R10655:10659 LF.Basics <> false constr
+R10664:10667 LF.Basics <> true constr
+def 10711:10719 <> test_orb2
+R10723:10723 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10739:10742 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10724:10726 LF.Basics <> orb def
+R10728:10732 LF.Basics <> false constr
+R10734:10738 LF.Basics <> false constr
+R10743:10747 LF.Basics <> false constr
+def 10791:10799 <> test_orb3
+R10803:10803 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10818:10822 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10804:10806 LF.Basics <> orb def
+R10808:10812 LF.Basics <> false constr
+R10814:10817 LF.Basics <> true constr
+R10823:10826 LF.Basics <> true constr
+def 10870:10878 <> test_orb4
+R10882:10882 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10897:10901 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10883:10885 LF.Basics <> orb def
+R10887:10890 LF.Basics <> true constr
+R10893:10896 LF.Basics <> true constr
+R10902:10905 LF.Basics <> true constr
+R11178:11181 LF.Basics <> andb def
+not 11165:11165 <> :::x_'&&'_x
+R11211:11213 LF.Basics <> orb def
+not 11198:11198 <> :::x_'||'_x
+def 11230:11238 <> test_orb5
+R11264:11266 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11256:11259 LF.Basics <> :::x_'||'_x not
+R11247:11250 LF.Basics <> :::x_'||'_x not
+R11242:11246 LF.Basics <> false constr
+R11251:11255 LF.Basics <> false constr
+R11260:11263 LF.Basics <> true constr
+R11267:11270 LF.Basics <> true constr
+def 11828:11832 <> negb'
+R11837:11840 LF.Basics <> bool ind
+binder 11835:11835 <> b:15
+R11845:11848 LF.Basics <> bool ind
+R11858:11858 LF.Basics <> b:15 var
+R11878:11881 LF.Basics <> true constr
+R11865:11869 LF.Basics <> false constr
+def 11896:11900 <> andb'
+R11906:11909 LF.Basics <> bool ind
+binder 11903:11904 <> b1:16
+R11916:11919 LF.Basics <> bool ind
+binder 11913:11914 <> b2:17
+R11924:11927 LF.Basics <> bool ind
+R11937:11938 LF.Basics <> b1:16 var
+R11955:11959 LF.Basics <> false constr
+R11945:11946 LF.Basics <> b2:17 var
+def 11974:11977 <> orb'
+R11983:11986 LF.Basics <> bool ind
+binder 11980:11981 <> b1:18
+R11993:11996 LF.Basics <> bool ind
+binder 11990:11991 <> b2:19
+R12001:12004 LF.Basics <> bool ind
+R12014:12015 LF.Basics <> b1:18 var
+R12034:12035 LF.Basics <> b2:19 var
+R12022:12025 LF.Basics <> true constr
+ind 12785:12786 <> bw
+constr 12802:12809 <> bw_black
+constr 12815:12822 <> bw_white
+scheme 12785:12786 <> bw_rect
+scheme 12785:12786 <> bw_ind
+scheme 12785:12786 <> bw_rec
+scheme 12785:12786 <> bw_sind
+def 12837:12842 <> invert
+R12848:12849 LF.Basics <> bw ind
+binder 12845:12845 <> x:22
+R12854:12855 LF.Basics <> bw ind
+R12865:12865 LF.Basics <> x:22 var
+R12888:12895 LF.Basics <> bw_black constr
+R12872:12879 LF.Basics <> bw_white constr
+R12908:12913 LF.Basics <> invert def
+R12915:12922 LF.Basics <> bw_black constr
+R12960:12965 LF.Basics <> invert def
+R12967:12974 LF.Basics <> bw_white constr
+def 13974:13978 <> nandb
+R13984:13987 LF.Basics <> bool ind
+binder 13981:13982 <> b1:23
+R13994:13997 LF.Basics <> bool ind
+binder 13991:13992 <> b2:24
+R14002:14005 LF.Basics <> bool ind
+R14015:14016 LF.Basics <> b1:23 var
+R14041:14044 LF.Basics <> true constr
+R14024:14027 LF.Basics <> negb def
+R14029:14030 LF.Basics <> b2:24 var
+def 14057:14067 <> test_nandb1
+R14084:14084 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14101:14104 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14085:14089 LF.Basics <> nandb def
+R14091:14094 LF.Basics <> true constr
+R14096:14100 LF.Basics <> false constr
+R14105:14108 LF.Basics <> true constr
+def 14151:14161 <> test_nandb2
+R14178:14178 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14196:14199 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14179:14183 LF.Basics <> nandb def
+R14185:14189 LF.Basics <> false constr
+R14191:14195 LF.Basics <> false constr
+R14200:14203 LF.Basics <> true constr
+def 14246:14256 <> test_nandb3
+R14273:14273 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14290:14293 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14274:14278 LF.Basics <> nandb def
+R14280:14284 LF.Basics <> false constr
+R14286:14289 LF.Basics <> true constr
+R14294:14297 LF.Basics <> true constr
+def 14340:14350 <> test_nandb4
+R14367:14367 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14383:14386 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14368:14372 LF.Basics <> nandb def
+R14374:14377 LF.Basics <> true constr
+R14379:14382 LF.Basics <> true constr
+R14387:14391 LF.Basics <> false constr
+def 14646:14650 <> andb3
+R14656:14659 LF.Basics <> bool ind
+binder 14653:14654 <> b1:25
+R14666:14669 LF.Basics <> bool ind
+binder 14663:14664 <> b2:26
+R14676:14679 LF.Basics <> bool ind
+binder 14673:14674 <> b3:27
+R14684:14687 LF.Basics <> bool ind
+R14705:14708 LF.Basics <> :::x_'&&'_x not
+R14699:14702 LF.Basics <> :::x_'&&'_x not
+R14697:14698 LF.Basics <> b1:25 var
+R14703:14704 LF.Basics <> b2:26 var
+R14709:14710 LF.Basics <> b3:27 var
+R14729:14733 LF.Basics <> false constr
+R14718:14721 LF.Basics <> true constr
+def 14745:14755 <> test_andb31
+R14774:14774 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14795:14798 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14775:14779 LF.Basics <> andb3 def
+R14781:14784 LF.Basics <> true constr
+R14786:14789 LF.Basics <> true constr
+R14791:14794 LF.Basics <> true constr
+R14799:14802 LF.Basics <> true constr
+def 14845:14855 <> test_andb32
+R14874:14874 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14896:14899 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14875:14879 LF.Basics <> andb3 def
+R14881:14885 LF.Basics <> false constr
+R14887:14890 LF.Basics <> true constr
+R14892:14895 LF.Basics <> true constr
+R14900:14904 LF.Basics <> false constr
+def 14947:14957 <> test_andb33
+R14976:14976 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14998:15001 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14977:14981 LF.Basics <> andb3 def
+R14983:14986 LF.Basics <> true constr
+R14988:14992 LF.Basics <> false constr
+R14994:14997 LF.Basics <> true constr
+R15002:15006 LF.Basics <> false constr
+def 15049:15059 <> test_andb34
+R15078:15078 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15100:15103 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15079:15083 LF.Basics <> andb3 def
+R15085:15088 LF.Basics <> true constr
+R15090:15093 LF.Basics <> true constr
+R15095:15099 LF.Basics <> false constr
+R15104:15108 LF.Basics <> false constr
+R15410:15413 LF.Basics <> true constr
+R15645:15648 LF.Basics <> bool ind
+R15636:15639 LF.Basics <> true constr
+R15673:15676 LF.Basics <> bool ind
+R15658:15661 LF.Basics <> negb def
+R15663:15666 LF.Basics <> true constr
+R15872:15875 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15868:15871 LF.Basics <> bool ind
+R15876:15879 LF.Basics <> bool ind
+R15859:15862 LF.Basics <> negb def
+ind 16656:16658 <> rgb
+constr 16674:16676 <> red
+constr 16682:16686 <> green
+constr 16692:16695 <> blue
+scheme 16656:16658 <> rgb_rect
+scheme 16656:16658 <> rgb_ind
+scheme 16656:16658 <> rgb_rec
+scheme 16656:16658 <> rgb_sind
+ind 16709:16713 <> color
+constr 16729:16733 <> black
+constr 16739:16743 <> white
+constr 16749:16755 <> primary
+R16762:16764 LF.Basics <> rgb ind
+binder 16758:16758 <> p:32
+scheme 16709:16713 <> color_rect
+scheme 16709:16713 <> color_ind
+scheme 16709:16713 <> color_rec
+scheme 16709:16713 <> color_sind
+def 18245:18254 <> monochrome
+R18261:18265 LF.Basics <> color ind
+binder 18257:18257 <> c:33
+R18270:18273 LF.Basics <> bool ind
+R18286:18286 LF.Basics <> c:33 var
+R18297:18301 LF.Basics <> black constr
+R18306:18309 LF.Basics <> true constr
+R18315:18319 LF.Basics <> white constr
+R18324:18327 LF.Basics <> true constr
+R18333:18339 LF.Basics <> primary constr
+R18346:18350 LF.Basics <> false constr
+def 18609:18613 <> isred
+R18620:18624 LF.Basics <> color ind
+binder 18616:18616 <> c:35
+R18629:18632 LF.Basics <> bool ind
+R18645:18645 LF.Basics <> c:35 var
+R18656:18660 LF.Basics <> black constr
+R18665:18669 LF.Basics <> false constr
+R18675:18679 LF.Basics <> white constr
+R18684:18688 LF.Basics <> false constr
+R18694:18700 LF.Basics <> primary constr
+R18702:18704 LF.Basics <> red constr
+R18709:18712 LF.Basics <> true constr
+R18718:18724 LF.Basics <> primary constr
+R18731:18735 LF.Basics <> false constr
+mod 19583:19592 <> Playground
+def 19608:19610 Playground foo
+R19614:19616 LF.Basics <> rgb ind
+R19621:19624 LF.Basics <> blue constr
+R19631:19640 LF.Basics Playground <> mod
+def 19655:19657 <> foo
+R19661:19664 LF.Basics <> bool ind
+R19669:19672 LF.Basics <> true constr
+R19699:19701 LF.Basics <> rgb ind
+R19682:19695 LF.Basics <> foo def
+R19716:19719 LF.Basics <> bool ind
+R19710:19712 LF.Basics <> foo def
+mod 19820:19834 <> TuplePlayground
+ind 20248:20250 TuplePlayground bit
+constr 20266:20267 TuplePlayground B1
+constr 20273:20274 TuplePlayground B0
+scheme 20248:20250 TuplePlayground bit_rect
+scheme 20248:20250 TuplePlayground bit_ind
+scheme 20248:20250 TuplePlayground bit_rec
+scheme 20248:20250 TuplePlayground bit_sind
+ind 20288:20293 TuplePlayground nybble
+constr 20309:20312 TuplePlayground bits
+R20329:20331 LF.Basics TuplePlayground bit ind
+binder 20315:20316 <> b0:41
+binder 20318:20319 <> b1:42
+binder 20321:20322 <> b2:43
+binder 20324:20325 <> b3:44
+scheme 20288:20293 TuplePlayground nybble_rect
+scheme 20288:20293 TuplePlayground nybble_ind
+scheme 20288:20293 TuplePlayground nybble_rec
+scheme 20288:20293 TuplePlayground nybble_sind
+R20365:20370 LF.Basics TuplePlayground nybble ind
+R20343:20346 LF.Basics TuplePlayground bits constr
+R20348:20349 LF.Basics TuplePlayground B1 constr
+R20351:20352 LF.Basics TuplePlayground B0 constr
+R20354:20355 LF.Basics TuplePlayground B1 constr
+R20357:20358 LF.Basics TuplePlayground B0 constr
+def 20599:20606 TuplePlayground all_zero
+R20614:20619 LF.Basics TuplePlayground nybble ind
+binder 20609:20610 <> nb:45
+R20624:20627 LF.Basics <> bool ind
+R20640:20641 LF.Basics <> nb:45 var
+R20653:20656 LF.Basics TuplePlayground bits constr
+R20667:20668 LF.Basics TuplePlayground B0 constr
+R20664:20665 LF.Basics TuplePlayground B0 constr
+R20661:20662 LF.Basics TuplePlayground B0 constr
+R20658:20659 LF.Basics TuplePlayground B0 constr
+R20674:20677 LF.Basics <> true constr
+R20684:20687 LF.Basics TuplePlayground bits constr
+R20701:20705 LF.Basics <> false constr
+R20848:20855 LF.Basics TuplePlayground all_zero def
+R20858:20861 LF.Basics TuplePlayground bits constr
+R20863:20864 LF.Basics TuplePlayground B1 constr
+R20866:20867 LF.Basics TuplePlayground B0 constr
+R20869:20870 LF.Basics TuplePlayground B1 constr
+R20872:20873 LF.Basics TuplePlayground B0 constr
+R20911:20918 LF.Basics TuplePlayground all_zero def
+R20921:20924 LF.Basics TuplePlayground bits constr
+R20926:20927 LF.Basics TuplePlayground B0 constr
+R20929:20930 LF.Basics TuplePlayground B0 constr
+R20932:20933 LF.Basics TuplePlayground B0 constr
+R20935:20936 LF.Basics TuplePlayground B0 constr
+R20969:20983 LF.Basics TuplePlayground <> mod
+mod 21310:21322 <> NatPlayground
+ind 23160:23162 NatPlayground nat
+constr 23178:23178 NatPlayground O
+constr 23184:23184 NatPlayground S
+R23191:23193 LF.Basics <> nat:47 ind
+binder 23187:23187 <> n:49
+scheme 23160:23162 NatPlayground nat_rect
+scheme 23160:23162 NatPlayground nat_ind
+scheme 23160:23162 NatPlayground nat_rec
+scheme 23160:23162 NatPlayground nat_sind
+ind 25000:25007 NatPlayground otherNat
+constr 25023:25026 NatPlayground stop
+constr 25032:25035 NatPlayground tick
+R25044:25051 LF.Basics <> otherNat:50 ind
+binder 25038:25040 <> foo:52
+scheme 25000:25007 NatPlayground otherNat_rect
+scheme 25000:25007 NatPlayground otherNat_ind
+scheme 25000:25007 NatPlayground otherNat_rec
+scheme 25000:25007 NatPlayground otherNat_sind
+def 25362:25365 NatPlayground pred
+R25372:25374 LF.Basics NatPlayground nat ind
+binder 25368:25368 <> n:53
+R25379:25381 LF.Basics NatPlayground nat ind
+R25394:25394 LF.Basics <> n:53 var
+R25405:25405 LF.Basics NatPlayground O constr
+R25410:25410 LF.Basics NatPlayground O constr
+R25416:25416 LF.Basics NatPlayground S constr
+R25676:25688 LF.Basics NatPlayground <> mod
+R26030:26030 Corelib.Init.Datatypes <> S constr
+R26033:26033 Corelib.Init.Datatypes <> S constr
+R26036:26036 Corelib.Init.Datatypes <> S constr
+R26039:26039 Corelib.Init.Datatypes <> S constr
+R26041:26041 Corelib.Init.Datatypes <> O constr
+def 26079:26086 <> minustwo
+R26093:26095 Corelib.Init.Datatypes <> nat ind
+binder 26089:26089 <> n:55
+R26100:26102 Corelib.Init.Datatypes <> nat ind
+R26115:26115 LF.Basics <> n:55 var
+R26126:26126 Corelib.Init.Datatypes <> O constr
+R26131:26131 Corelib.Init.Datatypes <> O constr
+R26137:26137 Corelib.Init.Datatypes <> S constr
+R26139:26139 Corelib.Init.Datatypes <> O constr
+R26144:26144 Corelib.Init.Datatypes <> O constr
+R26150:26150 Corelib.Init.Datatypes <> S constr
+R26153:26153 Corelib.Init.Datatypes <> S constr
+R26182:26189 LF.Basics <> minustwo def
+R26345:26348 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26342:26344 Corelib.Init.Datatypes <> nat ind
+R26349:26351 Corelib.Init.Datatypes <> nat ind
+R26331:26331 Corelib.Init.Datatypes <> S constr
+R26374:26377 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26371:26373 Corelib.Init.Datatypes <> nat ind
+R26378:26380 Corelib.Init.Datatypes <> nat ind
+R26360:26363 Corelib.Init.Peano <> pred abbrev
+R26403:26406 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26400:26402 Corelib.Init.Datatypes <> nat ind
+R26407:26409 Corelib.Init.Datatypes <> nat ind
+R26389:26396 LF.Basics <> minustwo def
+def 27644:27647 <> even
+R27652:27654 Corelib.Init.Datatypes <> nat ind
+binder 27650:27650 <> n:57
+R27659:27662 LF.Basics <> bool ind
+R27675:27675 LF.Basics <> n:57 var
+R27686:27686 Corelib.Init.Datatypes <> O constr
+R27698:27701 LF.Basics <> true constr
+R27707:27707 Corelib.Init.Datatypes <> S constr
+R27709:27709 Corelib.Init.Datatypes <> O constr
+R27719:27723 LF.Basics <> false constr
+R27729:27729 Corelib.Init.Datatypes <> S constr
+R27732:27732 Corelib.Init.Datatypes <> S constr
+R27741:27744 LF.Basics <> even:58 def
+def 27866:27868 <> odd
+R27873:27875 Corelib.Init.Datatypes <> nat ind
+binder 27871:27871 <> n:60
+R27880:27883 LF.Basics <> bool ind
+R27890:27893 LF.Basics <> negb def
+R27896:27899 LF.Basics <> even def
+R27901:27901 LF.Basics <> n:60 var
+def 27914:27922 <> test_odd1
+R27933:27935 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27928:27930 LF.Basics <> odd def
+R27936:27939 LF.Basics <> true constr
+def 27983:27991 <> test_odd2
+R28002:28004 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27997:27999 LF.Basics <> odd def
+R28005:28009 LF.Basics <> false constr
+mod 28319:28332 <> NatPlayground2
+def 28345:28348 NatPlayground2 plus
+R28355:28357 Corelib.Init.Datatypes <> nat ind
+binder 28351:28351 <> n:61
+R28365:28367 Corelib.Init.Datatypes <> nat ind
+binder 28361:28361 <> m:62
+R28372:28374 Corelib.Init.Datatypes <> nat ind
+R28387:28387 LF.Basics <> n:61 var
+R28398:28398 Corelib.Init.Datatypes <> O constr
+R28403:28403 LF.Basics <> m:62 var
+R28409:28409 Corelib.Init.Datatypes <> S constr
+R28417:28417 Corelib.Init.Datatypes <> S constr
+R28420:28423 LF.Basics <> plus:63 def
+R28428:28428 LF.Basics <> m:62 var
+R28499:28502 LF.Basics NatPlayground2 plus def
+def 29270:29273 NatPlayground2 mult
+R29282:29284 Corelib.Init.Datatypes <> nat ind
+binder 29276:29276 <> n:65
+binder 29278:29278 <> m:66
+R29289:29291 Corelib.Init.Datatypes <> nat ind
+R29304:29304 LF.Basics <> n:65 var
+R29315:29315 Corelib.Init.Datatypes <> O constr
+R29320:29320 Corelib.Init.Datatypes <> O constr
+R29326:29326 Corelib.Init.Datatypes <> S constr
+R29334:29337 LF.Basics NatPlayground2 plus def
+R29339:29339 LF.Basics <> m:66 var
+R29342:29345 LF.Basics <> mult:67 def
+R29350:29350 LF.Basics <> m:66 var
+def 29369:29378 NatPlayground2 test_mult1
+R29381:29381 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29390:29393 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29382:29385 LF.Basics NatPlayground2 mult def
+def 29522:29526 NatPlayground2 minus
+R29533:29535 Corelib.Init.Datatypes <> nat ind
+binder 29529:29529 <> n:69
+binder 29531:29531 <> m:70
+R29540:29542 Corelib.Init.Datatypes <> nat ind
+R29558:29558 LF.Basics <> m:70 var
+R29555:29555 LF.Basics <> n:69 var
+R29569:29569 Corelib.Init.Datatypes <> O constr
+R29583:29583 Corelib.Init.Datatypes <> O constr
+R29589:29589 Corelib.Init.Datatypes <> S constr
+R29595:29595 Corelib.Init.Datatypes <> O constr
+R29603:29603 LF.Basics <> n:69 var
+R29609:29609 Corelib.Init.Datatypes <> S constr
+R29615:29615 Corelib.Init.Datatypes <> S constr
+R29623:29627 LF.Basics <> minus:71 def
+R29647:29660 LF.Basics NatPlayground2 <> mod
+def 29673:29675 <> exp
+R29691:29693 Corelib.Init.Datatypes <> nat ind
+binder 29678:29681 <> base:74
+binder 29683:29687 <> power:75
+R29698:29700 Corelib.Init.Datatypes <> nat ind
+R29713:29717 LF.Basics <> power:75 var
+R29728:29728 Corelib.Init.Datatypes <> O constr
+R29733:29733 Corelib.Init.Datatypes <> S constr
+R29735:29735 Corelib.Init.Datatypes <> O constr
+R29741:29741 Corelib.Init.Datatypes <> S constr
+R29748:29751 Corelib.Init.Peano <> mult abbrev
+R29753:29756 LF.Basics <> base:74 var
+R29759:29761 LF.Basics <> exp:76 def
+R29763:29766 LF.Basics <> base:74 var
+def 30245:30253 <> factorial
+R30258:30260 Corelib.Init.Datatypes <> nat ind
+binder 30256:30256 <> n:78
+R30265:30267 Corelib.Init.Datatypes <> nat ind
+R30280:30280 LF.Basics <> n:78 var
+R30296:30296 Corelib.Init.Datatypes <> S constr
+R30304:30304 Corelib.Init.Datatypes <> S constr
+R30312:30315 Corelib.Init.Peano <> mult abbrev
+R30317:30317 LF.Basics <> n:78 var
+R30320:30328 LF.Basics <> factorial:79 def
+def 30350:30364 <> test_factorial1
+R30376:30376 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30388:30391 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30377:30385 LF.Basics <> factorial def
+def 30436:30450 <> test_factorial2
+R30462:30462 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30474:30478 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30489:30489 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30463:30471 LF.Basics <> factorial def
+R30479:30482 Corelib.Init.Peano <> mult abbrev
+R30711:30714 Corelib.Init.Peano <> plus abbrev
+not 30699:30699 <> ::nat_scope:x_'+'_x
+R30835:30839 Corelib.Init.Peano <> minus abbrev
+not 30823:30823 <> ::nat_scope:x_'-'_x
+R30960:30963 Corelib.Init.Peano <> mult abbrev
+not 30948:30948 <> ::nat_scope:x_'*'_x
+R31086:31088 Corelib.Init.Datatypes <> nat ind
+R31071:31071 LF.Basics <> ::nat_scope:x_'+'_x not
+R31077:31080 LF.Basics <> ::nat_scope:x_'+'_x not
+R31073:31075 LF.Basics <> ::nat_scope:x_'+'_x not
+def 31992:31994 <> eqb
+R32003:32005 Corelib.Init.Datatypes <> nat ind
+binder 31997:31997 <> n:81
+binder 31999:31999 <> m:82
+R32010:32013 LF.Basics <> bool ind
+R32026:32026 LF.Basics <> n:81 var
+R32037:32037 Corelib.Init.Datatypes <> O constr
+R32048:32048 LF.Basics <> m:82 var
+R32066:32066 Corelib.Init.Datatypes <> O constr
+R32071:32074 LF.Basics <> true constr
+R32087:32087 Corelib.Init.Datatypes <> S constr
+R32095:32099 LF.Basics <> false constr
+R32118:32118 Corelib.Init.Datatypes <> S constr
+R32132:32132 LF.Basics <> m:82 var
+R32153:32153 Corelib.Init.Datatypes <> O constr
+R32158:32162 LF.Basics <> false constr
+R32178:32178 Corelib.Init.Datatypes <> S constr
+R32186:32188 LF.Basics <> eqb:83 def
+def 32370:32372 <> leb
+R32381:32383 Corelib.Init.Datatypes <> nat ind
+binder 32375:32375 <> n:87
+binder 32377:32377 <> m:88
+R32388:32391 LF.Basics <> bool ind
+R32404:32404 LF.Basics <> n:87 var
+R32415:32415 Corelib.Init.Datatypes <> O constr
+R32420:32423 LF.Basics <> true constr
+R32429:32429 Corelib.Init.Datatypes <> S constr
+R32449:32449 LF.Basics <> m:88 var
+R32464:32464 Corelib.Init.Datatypes <> O constr
+R32469:32473 LF.Basics <> false constr
+R32483:32483 Corelib.Init.Datatypes <> S constr
+R32491:32493 LF.Basics <> leb:89 def
+def 32527:32535 <> test_leb1
+R32560:32562 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32553:32555 LF.Basics <> leb def
+R32563:32566 LF.Basics <> true constr
+def 32610:32618 <> test_leb2
+R32643:32645 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32636:32638 LF.Basics <> leb def
+R32646:32649 LF.Basics <> true constr
+def 32693:32701 <> test_leb3
+R32726:32728 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32719:32721 LF.Basics <> leb def
+R32729:32733 LF.Basics <> false constr
+R32887:32889 LF.Basics <> eqb def
+not 32874:32874 <> ::nat_scope:x_'=?'_x
+R32946:32948 LF.Basics <> leb def
+not 32932:32932 <> ::nat_scope:x_'<=?'_x
+def 32991:33000 <> test_leb3'
+R33003:33003 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33011:33014 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33005:33009 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33015:33019 LF.Basics <> false constr
+def 33842:33844 <> ltb
+R33853:33855 Corelib.Init.Datatypes <> nat ind
+binder 33847:33847 <> n:92
+binder 33849:33849 <> m:93
+R33860:33863 LF.Basics <> bool ind
+R33875:33879 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R33874:33874 LF.Basics <> n:92 var
+R33880:33880 LF.Basics <> m:93 var
+R33908:33912 LF.Basics <> false constr
+R33888:33891 LF.Basics <> negb def
+R33894:33897 LF.Basics <> ::nat_scope:x_'=?'_x not
+R33893:33893 LF.Basics <> n:92 var
+R33898:33898 LF.Basics <> m:93 var
+R33938:33940 LF.Basics <> ltb def
+not 33925:33925 <> ::nat_scope:x_'<?'_x
+def 33983:33991 <> test_ltb1
+R34006:34006 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34014:34017 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34007:34009 LF.Basics <> ltb def
+R34018:34022 LF.Basics <> false constr
+def 34066:34074 <> test_ltb2
+R34089:34089 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34097:34100 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34090:34092 LF.Basics <> ltb def
+R34101:34104 LF.Basics <> true constr
+def 34148:34156 <> test_ltb3
+R34171:34171 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34179:34182 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34172:34174 LF.Basics <> ltb def
+R34183:34187 LF.Basics <> false constr
+def 34849:34856 <> plus_1_1
+R34865:34867 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34861:34863 LF.Basics <> ::nat_scope:x_'+'_x not
+prf 35272:35279 <> plus_O_n
+R35294:35296 Corelib.Init.Datatypes <> nat ind
+binder 35290:35290 <> n:94
+R35304:35306 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35300:35302 LF.Basics <> ::nat_scope:x_'+'_x not
+R35303:35303 LF.Basics <> n:94 var
+R35307:35307 LF.Basics <> n:94 var
+prf 36212:36220 <> plus_O_n'
+R36235:36237 Corelib.Init.Datatypes <> nat ind
+binder 36231:36231 <> n:95
+R36245:36247 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36241:36243 LF.Basics <> ::nat_scope:x_'+'_x not
+R36244:36244 LF.Basics <> n:95 var
+R36248:36248 LF.Basics <> n:95 var
+prf 37958:37967 <> plus_O_n''
+R37982:37984 Corelib.Init.Datatypes <> nat ind
+binder 37978:37978 <> n:96
+R37992:37994 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R37988:37990 LF.Basics <> ::nat_scope:x_'+'_x not
+R37991:37991 LF.Basics <> n:96 var
+R37995:37995 LF.Basics <> n:96 var
+prf 38430:38437 <> plus_1_l
+R38450:38452 Corelib.Init.Datatypes <> nat ind
+binder 38448:38448 <> n:97
+R38460:38462 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R38456:38458 LF.Basics <> ::nat_scope:x_'+'_x not
+R38459:38459 LF.Basics <> n:97 var
+R38463:38463 Corelib.Init.Datatypes <> S constr
+R38465:38465 LF.Basics <> n:97 var
+prf 38515:38522 <> mult_0_l
+R38535:38537 Corelib.Init.Datatypes <> nat ind
+binder 38533:38533 <> n:98
+R38545:38547 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R38541:38543 LF.Basics <> ::nat_scope:x_'*'_x not
+R38544:38544 LF.Basics <> n:98 var
+prf 39138:39152 <> plus_id_example
+R39167:39169 Corelib.Init.Datatypes <> nat ind
+binder 39163:39163 <> n:99
+binder 39165:39165 <> m:100
+R39179:39184 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R39175:39177 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R39174:39174 LF.Basics <> n:99 var
+R39178:39178 LF.Basics <> m:100 var
+R39190:39192 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R39186:39188 LF.Basics <> ::nat_scope:x_'+'_x not
+R39185:39185 LF.Basics <> n:99 var
+R39189:39189 LF.Basics <> n:99 var
+R39194:39196 LF.Basics <> ::nat_scope:x_'+'_x not
+R39193:39193 LF.Basics <> m:100 var
+R39197:39197 LF.Basics <> m:100 var
+prf 41207:41222 <> plus_id_exercise
+R41241:41243 Corelib.Init.Datatypes <> nat ind
+binder 41233:41233 <> n:101
+binder 41235:41235 <> m:102
+binder 41237:41237 <> o:103
+R41253:41256 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R41249:41251 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R41248:41248 LF.Basics <> n:101 var
+R41252:41252 LF.Basics <> m:102 var
+R41262:41265 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R41258:41260 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R41257:41257 LF.Basics <> m:102 var
+R41261:41261 LF.Basics <> o:103 var
+R41271:41273 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R41267:41269 LF.Basics <> ::nat_scope:x_'+'_x not
+R41266:41266 LF.Basics <> n:101 var
+R41270:41270 LF.Basics <> m:102 var
+R41275:41277 LF.Basics <> ::nat_scope:x_'+'_x not
+R41274:41274 LF.Basics <> m:102 var
+R41278:41278 LF.Basics <> o:103 var
+R42326:42333 Corelib.Init.Peano <> mult_n_O thm
+R42380:42388 Corelib.Init.Peano <> mult_n_Sm thm
+prf 42824:42835 <> mult_n_0_m_0
+R42852:42854 Corelib.Init.Datatypes <> nat ind
+binder 42846:42846 <> p:104
+binder 42848:42848 <> q:105
+R42876:42878 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R42859:42859 LF.Basics <> ::nat_scope:x_'+'_x not
+R42865:42869 LF.Basics <> ::nat_scope:x_'+'_x not
+R42875:42875 LF.Basics <> ::nat_scope:x_'+'_x not
+R42861:42863 LF.Basics <> ::nat_scope:x_'*'_x not
+R42860:42860 LF.Basics <> p:104 var
+R42871:42873 LF.Basics <> ::nat_scope:x_'*'_x not
+R42870:42870 LF.Basics <> q:105 var
+R42916:42923 Corelib.Init.Peano <> mult_n_O thm
+R42916:42923 Corelib.Init.Peano <> mult_n_O thm
+R42916:42923 Corelib.Init.Peano <> mult_n_O thm
+R42939:42946 Corelib.Init.Peano <> mult_n_O thm
+R42939:42946 Corelib.Init.Peano <> mult_n_O thm
+R42939:42946 Corelib.Init.Peano <> mult_n_O thm
+prf 43130:43137 <> mult_n_1
+R43152:43154 Corelib.Init.Datatypes <> nat ind
+binder 43148:43148 <> p:106
+R43164:43166 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R43160:43162 LF.Basics <> ::nat_scope:x_'*'_x not
+R43159:43159 LF.Basics <> p:106 var
+R43167:43167 LF.Basics <> p:106 var
+R43202:43210 Corelib.Init.Peano <> mult_n_Sm thm
+R43202:43210 Corelib.Init.Peano <> mult_n_Sm thm
+R43202:43210 Corelib.Init.Peano <> mult_n_Sm thm
+R43226:43233 Corelib.Init.Peano <> mult_n_O thm
+R43226:43233 Corelib.Init.Peano <> mult_n_O thm
+R43226:43233 Corelib.Init.Peano <> mult_n_O thm
+prf 43764:43784 <> plus_1_neq_0_firsttry
+R43799:43801 Corelib.Init.Datatypes <> nat ind
+binder 43795:43795 <> n:107
+R43818:43820 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R43806:43806 LF.Basics <> ::nat_scope:x_'=?'_x not
+R43812:43816 LF.Basics <> ::nat_scope:x_'=?'_x not
+R43808:43810 LF.Basics <> ::nat_scope:x_'+'_x not
+R43807:43807 LF.Basics <> n:107 var
+R43821:43825 LF.Basics <> false constr
+prf 44772:44783 <> plus_1_neq_0
+R44798:44800 Corelib.Init.Datatypes <> nat ind
+binder 44794:44794 <> n:108
+R44817:44819 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R44805:44805 LF.Basics <> ::nat_scope:x_'=?'_x not
+R44811:44815 LF.Basics <> ::nat_scope:x_'=?'_x not
+R44807:44809 LF.Basics <> ::nat_scope:x_'+'_x not
+R44806:44806 LF.Basics <> n:108 var
+R44820:44824 LF.Basics <> false constr
+prf 48383:48397 <> negb_involutive
+R48412:48415 LF.Basics <> bool ind
+binder 48408:48408 <> b:109
+R48433:48435 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R48420:48423 LF.Basics <> negb def
+R48426:48429 LF.Basics <> negb def
+R48431:48431 LF.Basics <> b:109 var
+R48436:48436 LF.Basics <> b:109 var
+prf 49172:49187 <> andb_commutative
+binder 49198:49198 <> b:110
+binder 49200:49200 <> c:111
+R49211:49213 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R49203:49206 LF.Basics <> andb def
+R49208:49208 LF.Basics <> b:110 var
+R49210:49210 LF.Basics <> c:111 var
+R49214:49217 LF.Basics <> andb def
+R49219:49219 LF.Basics <> c:111 var
+R49221:49221 LF.Basics <> b:110 var
+prf 49769:49785 <> andb_commutative'
+binder 49796:49796 <> b:112
+binder 49798:49798 <> c:113
+R49809:49811 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R49801:49804 LF.Basics <> andb def
+R49806:49806 LF.Basics <> b:112 var
+R49808:49808 LF.Basics <> c:113 var
+R49812:49815 LF.Basics <> andb def
+R49817:49817 LF.Basics <> c:113 var
+R49819:49819 LF.Basics <> b:112 var
+prf 50361:50374 <> andb3_exchange
+binder 50387:50387 <> b:114
+binder 50389:50389 <> c:115
+binder 50391:50391 <> d:116
+R50411:50413 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R50394:50397 LF.Basics <> andb def
+R50400:50403 LF.Basics <> andb def
+R50405:50405 LF.Basics <> b:114 var
+R50407:50407 LF.Basics <> c:115 var
+R50410:50410 LF.Basics <> d:116 var
+R50414:50417 LF.Basics <> andb def
+R50420:50423 LF.Basics <> andb def
+R50425:50425 LF.Basics <> b:114 var
+R50427:50427 LF.Basics <> d:116 var
+R50430:50430 LF.Basics <> c:115 var
+prf 51523:51537 <> andb_true_elim2
+R51554:51557 LF.Basics <> bool ind
+binder 51548:51548 <> b:117
+binder 51550:51550 <> c:118
+R51577:51580 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R51570:51572 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R51562:51565 LF.Basics <> andb def
+R51567:51567 LF.Basics <> b:117 var
+R51569:51569 LF.Basics <> c:118 var
+R51573:51576 LF.Basics <> true constr
+R51582:51584 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R51581:51581 LF.Basics <> c:118 var
+R51585:51588 LF.Basics <> true constr
+prf 52544:52556 <> plus_1_neq_0'
+R52571:52573 Corelib.Init.Datatypes <> nat ind
+binder 52567:52567 <> n:119
+R52590:52592 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R52578:52578 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52584:52588 LF.Basics <> ::nat_scope:x_'=?'_x not
+R52580:52582 LF.Basics <> ::nat_scope:x_'+'_x not
+R52579:52579 LF.Basics <> n:119 var
+R52593:52597 LF.Basics <> false constr
+prf 52787:52804 <> andb_commutative''
+binder 52817:52817 <> b:120
+binder 52819:52819 <> c:121
+R52830:52832 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R52822:52825 LF.Basics <> andb def
+R52827:52827 LF.Basics <> b:120 var
+R52829:52829 LF.Basics <> c:121 var
+R52833:52836 LF.Basics <> andb def
+R52838:52838 LF.Basics <> c:121 var
+R52840:52840 LF.Basics <> b:120 var
+prf 53006:53021 <> zero_nbeq_plus_1
+R53036:53038 Corelib.Init.Datatypes <> nat ind
+binder 53032:53032 <> n:122
+R53055:53057 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R53044:53048 LF.Basics <> ::nat_scope:x_'=?'_x not
+R53054:53054 LF.Basics <> ::nat_scope:x_'=?'_x not
+R53050:53052 LF.Basics <> ::nat_scope:x_'+'_x not
+R53049:53049 LF.Basics <> n:122 var
+R53058:53062 LF.Basics <> false constr
+R53593:53596 Corelib.Init.Peano <> plus abbrev
+not 53581:53581 <> ::nat_scope:x_'+'_x
+R53717:53720 Corelib.Init.Peano <> mult abbrev
+not 53705:53705 <> ::nat_scope:x_'*'_x
+def 55562:55566 <> plus'
+R55573:55575 Corelib.Init.Datatypes <> nat ind
+binder 55569:55569 <> n:123
+R55583:55585 Corelib.Init.Datatypes <> nat ind
+binder 55579:55579 <> m:124
+R55590:55592 Corelib.Init.Datatypes <> nat ind
+R55605:55605 LF.Basics <> n:123 var
+R55616:55616 Corelib.Init.Datatypes <> O constr
+R55621:55621 LF.Basics <> m:124 var
+R55627:55627 Corelib.Init.Datatypes <> S constr
+R55635:55635 Corelib.Init.Datatypes <> S constr
+R55638:55642 LF.Basics <> plus':125 def
+R55647:55647 LF.Basics <> m:124 var
+prf 57320:57344 <> identity_fn_applied_twice
+R57366:57369 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57362:57365 LF.Basics <> bool ind
+R57370:57373 LF.Basics <> bool ind
+binder 57358:57358 <> f:127
+R57379:57379 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57406:57412 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57392:57395 LF.Basics <> bool ind
+binder 57388:57388 <> x:128
+R57402:57404 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R57399:57399 LF.Basics <> f:127 var
+R57401:57401 LF.Basics <> x:128 var
+R57405:57405 LF.Basics <> x:128 var
+R57425:57428 LF.Basics <> bool ind
+binder 57421:57421 <> b:129
+R57439:57441 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R57432:57432 LF.Basics <> f:127 var
+R57435:57435 LF.Basics <> f:127 var
+R57437:57437 LF.Basics <> b:129 var
+R57442:57442 LF.Basics <> b:129 var
+prf 57856:57885 <> identity_negb_fn_applied_twice
+R57907:57910 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57903:57906 LF.Basics <> bool ind
+R57911:57914 LF.Basics <> bool ind
+binder 57899:57899 <> f:130
+R57920:57920 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57952:57958 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R57933:57936 LF.Basics <> bool ind
+binder 57929:57929 <> x:131
+R57943:57945 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R57940:57940 LF.Basics <> f:130 var
+R57942:57942 LF.Basics <> x:131 var
+R57946:57949 LF.Basics <> negb def
+R57951:57951 LF.Basics <> x:131 var
+R57971:57974 LF.Basics <> bool ind
+binder 57967:57967 <> b:132
+R57985:57987 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R57978:57978 LF.Basics <> f:130 var
+R57981:57981 LF.Basics <> f:130 var
+R57983:57983 LF.Basics <> b:132 var
+R57988:57988 LF.Basics <> b:132 var
+def 58174:58215 <> manual_grade_for_negation_fn_applied_twice
+R58219:58224 Corelib.Init.Datatypes <> option ind
+R58230:58230 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R58227:58229 Corelib.Init.Datatypes <> nat ind
+R58231:58236 Stdlib.Strings.String <> string ind
+R58242:58245 Corelib.Init.Datatypes <> None constr
+prf 58613:58623 <> andb_eq_orb
+R58643:58646 LF.Basics <> bool ind
+binder 58637:58637 <> b:133
+binder 58639:58639 <> c:134
+R58652:58652 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R58671:58677 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R58661:58663 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R58653:58656 LF.Basics <> andb def
+R58658:58658 LF.Basics <> b:133 var
+R58660:58660 LF.Basics <> c:134 var
+R58664:58666 LF.Basics <> orb def
+R58668:58668 LF.Basics <> b:133 var
+R58670:58670 LF.Basics <> c:134 var
+R58679:58681 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R58678:58678 LF.Basics <> b:133 var
+R58682:58682 LF.Basics <> c:134 var
+mod 59427:59434 <> LateDays
+ind 59537:59542 LateDays letter
+constr 59558:59558 LateDays A
+constr 59562:59562 LateDays B
+constr 59566:59566 LateDays C
+constr 59570:59570 LateDays D
+constr 59574:59574 LateDays F
+scheme 59537:59542 LateDays letter_rect
+scheme 59537:59542 LateDays letter_ind
+scheme 59537:59542 LateDays letter_rec
+scheme 59537:59542 LateDays letter_sind
+ind 59679:59686 LateDays modifier
+constr 59702:59705 LateDays Plus
+constr 59709:59715 LateDays Natural
+constr 59719:59723 LateDays Minus
+scheme 59679:59686 LateDays modifier_rect
+scheme 59679:59686 LateDays modifier_ind
+scheme 59679:59686 LateDays modifier_rec
+scheme 59679:59686 LateDays modifier_sind
+ind 59937:59941 LateDays grade
+constr 59955:59959 LateDays Grade
+R59964:59969 LF.Basics LateDays letter ind
+binder 59962:59962 <> l:141
+R59975:59982 LF.Basics LateDays modifier ind
+binder 59973:59973 <> m:142
+scheme 59937:59941 LateDays grade_rect
+scheme 59937:59941 LateDays grade_ind
+scheme 59937:59941 LateDays grade_rec
+scheme 59937:59941 LateDays grade_sind
+ind 60594:60603 LateDays comparison
+constr 60619:60620 LateDays Eq
+constr 60648:60649 LateDays Lt
+constr 60681:60682 LateDays Gt
+scheme 60594:60603 LateDays comparison_rect
+scheme 60594:60603 LateDays comparison_ind
+scheme 60594:60603 LateDays comparison_rec
+scheme 60594:60603 LateDays comparison_sind
+def 61727:61743 LateDays letter_comparison
+R61754:61759 LF.Basics LateDays letter ind
+binder 61746:61747 <> l1:145
+binder 61749:61750 <> l2:146
+R61764:61773 LF.Basics LateDays comparison ind
+R61790:61791 LF.Basics <> l2:146 var
+R61786:61787 LF.Basics <> l1:145 var
+R61802:61802 LF.Basics LateDays A constr
+R61805:61805 LF.Basics LateDays A constr
+R61810:61811 LF.Basics LateDays Eq constr
+R61817:61817 LF.Basics LateDays A constr
+R61825:61826 LF.Basics LateDays Gt constr
+R61832:61832 LF.Basics LateDays B constr
+R61835:61835 LF.Basics LateDays A constr
+R61840:61841 LF.Basics LateDays Lt constr
+R61847:61847 LF.Basics LateDays B constr
+R61850:61850 LF.Basics LateDays B constr
+R61855:61856 LF.Basics LateDays Eq constr
+R61862:61862 LF.Basics LateDays B constr
+R61870:61871 LF.Basics LateDays Gt constr
+R61877:61877 LF.Basics LateDays C constr
+R61881:61881 LF.Basics LateDays A constr
+R61885:61885 LF.Basics LateDays B constr
+R61891:61892 LF.Basics LateDays Lt constr
+R61891:61892 LF.Basics LateDays Lt constr
+R61898:61898 LF.Basics LateDays C constr
+R61901:61901 LF.Basics LateDays C constr
+R61906:61907 LF.Basics LateDays Eq constr
+R61913:61913 LF.Basics LateDays C constr
+R61921:61922 LF.Basics LateDays Gt constr
+R61928:61928 LF.Basics LateDays D constr
+R61932:61932 LF.Basics LateDays A constr
+R61936:61936 LF.Basics LateDays B constr
+R61940:61940 LF.Basics LateDays C constr
+R61946:61947 LF.Basics LateDays Lt constr
+R61946:61947 LF.Basics LateDays Lt constr
+R61946:61947 LF.Basics LateDays Lt constr
+R61953:61953 LF.Basics LateDays D constr
+R61956:61956 LF.Basics LateDays D constr
+R61961:61962 LF.Basics LateDays Eq constr
+R61968:61968 LF.Basics LateDays D constr
+R61976:61977 LF.Basics LateDays Gt constr
+R61983:61983 LF.Basics LateDays F constr
+R61987:61987 LF.Basics LateDays A constr
+R61991:61991 LF.Basics LateDays B constr
+R61995:61995 LF.Basics LateDays C constr
+R61999:61999 LF.Basics LateDays D constr
+R62005:62006 LF.Basics LateDays Lt constr
+R62005:62006 LF.Basics LateDays Lt constr
+R62005:62006 LF.Basics LateDays Lt constr
+R62005:62006 LF.Basics LateDays Lt constr
+R62012:62012 LF.Basics LateDays F constr
+R62015:62015 LF.Basics LateDays F constr
+R62020:62021 LF.Basics LateDays Eq constr
+R62132:62148 LF.Basics LateDays letter_comparison def
+R62150:62150 LF.Basics LateDays B constr
+R62152:62152 LF.Basics LateDays A constr
+R62177:62193 LF.Basics LateDays letter_comparison def
+R62195:62195 LF.Basics LateDays D constr
+R62197:62197 LF.Basics LateDays D constr
+R62222:62238 LF.Basics LateDays letter_comparison def
+R62240:62240 LF.Basics LateDays B constr
+R62242:62242 LF.Basics LateDays F constr
+prf 62498:62517 LateDays letter_comparison_Eq
+binder 62530:62530 <> l:149
+R62554:62556 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R62533:62549 LF.Basics LateDays letter_comparison def
+R62551:62551 LF.Basics <> l:149 var
+R62553:62553 LF.Basics <> l:149 var
+R62557:62558 LF.Basics LateDays Eq constr
+def 62882:62900 LateDays modifier_comparison
+R62911:62918 LF.Basics LateDays modifier ind
+binder 62903:62904 <> m1:150
+binder 62906:62907 <> m2:151
+R62923:62932 LF.Basics LateDays comparison ind
+R62949:62950 LF.Basics <> m2:151 var
+R62945:62946 LF.Basics <> m1:150 var
+R62961:62964 LF.Basics LateDays Plus constr
+R62967:62970 LF.Basics LateDays Plus constr
+R62975:62976 LF.Basics LateDays Eq constr
+R62982:62985 LF.Basics LateDays Plus constr
+R62993:62994 LF.Basics LateDays Gt constr
+R63000:63006 LF.Basics LateDays Natural constr
+R63009:63012 LF.Basics LateDays Plus constr
+R63017:63018 LF.Basics LateDays Lt constr
+R63024:63030 LF.Basics LateDays Natural constr
+R63033:63039 LF.Basics LateDays Natural constr
+R63044:63045 LF.Basics LateDays Eq constr
+R63051:63057 LF.Basics LateDays Natural constr
+R63065:63066 LF.Basics LateDays Gt constr
+R63072:63076 LF.Basics LateDays Minus constr
+R63080:63083 LF.Basics LateDays Plus constr
+R63087:63093 LF.Basics LateDays Natural constr
+R63099:63100 LF.Basics LateDays Lt constr
+R63099:63100 LF.Basics LateDays Lt constr
+R63106:63110 LF.Basics LateDays Minus constr
+R63113:63117 LF.Basics LateDays Minus constr
+R63122:63123 LF.Basics LateDays Eq constr
+def 63768:63783 LateDays grade_comparison
+R63794:63798 LF.Basics LateDays grade ind
+binder 63786:63787 <> g1:154
+binder 63789:63790 <> g2:155
+R63803:63812 LF.Basics LateDays comparison ind
+R63828:63829 LF.Basics <> g2:155 var
+R63825:63826 LF.Basics <> g1:154 var
+R63840:63844 LF.Basics LateDays Grade constr
+R63869:63873 LF.Basics LateDays Grade constr
+R63910:63926 LF.Basics LateDays letter_comparison def
+R63961:63962 LF.Basics LateDays Eq constr
+R63967:63985 LF.Basics LateDays modifier_comparison def
+R64022:64038 LF.Basics LateDays letter_comparison def
+def 64207:64228 LateDays test_grade_comparison1
+R64234:64234 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64282:64285 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64235:64250 LF.Basics LateDays grade_comparison def
+R64253:64257 LF.Basics LateDays Grade constr
+R64259:64259 LF.Basics LateDays A constr
+R64261:64265 LF.Basics LateDays Minus constr
+R64269:64273 LF.Basics LateDays Grade constr
+R64275:64275 LF.Basics LateDays B constr
+R64277:64280 LF.Basics LateDays Plus constr
+R64286:64287 LF.Basics LateDays Gt constr
+def 64331:64352 LateDays test_grade_comparison2
+R64358:64358 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64406:64409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64359:64374 LF.Basics LateDays grade_comparison def
+R64377:64381 LF.Basics LateDays Grade constr
+R64383:64383 LF.Basics LateDays A constr
+R64385:64389 LF.Basics LateDays Minus constr
+R64393:64397 LF.Basics LateDays Grade constr
+R64399:64399 LF.Basics LateDays A constr
+R64401:64404 LF.Basics LateDays Plus constr
+R64410:64411 LF.Basics LateDays Lt constr
+def 64455:64476 LateDays test_grade_comparison3
+R64482:64482 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64529:64532 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64483:64498 LF.Basics LateDays grade_comparison def
+R64501:64505 LF.Basics LateDays Grade constr
+R64507:64507 LF.Basics LateDays F constr
+R64509:64512 LF.Basics LateDays Plus constr
+R64516:64520 LF.Basics LateDays Grade constr
+R64522:64522 LF.Basics LateDays F constr
+R64524:64527 LF.Basics LateDays Plus constr
+R64533:64534 LF.Basics LateDays Eq constr
+def 64578:64599 LateDays test_grade_comparison4
+R64605:64605 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64653:64656 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R64606:64621 LF.Basics LateDays grade_comparison def
+R64624:64628 LF.Basics LateDays Grade constr
+R64630:64630 LF.Basics LateDays B constr
+R64632:64636 LF.Basics LateDays Minus constr
+R64640:64644 LF.Basics LateDays Grade constr
+R64646:64646 LF.Basics LateDays C constr
+R64648:64651 LF.Basics LateDays Plus constr
+R64657:64658 LF.Basics LateDays Gt constr
+def 65010:65021 LateDays lower_letter
+R65028:65033 LF.Basics LateDays letter ind
+binder 65024:65024 <> l:158
+R65038:65043 LF.Basics LateDays letter ind
+R65056:65056 LF.Basics <> l:158 var
+R65067:65067 LF.Basics LateDays A constr
+R65072:65072 LF.Basics LateDays B constr
+R65078:65078 LF.Basics LateDays B constr
+R65083:65083 LF.Basics LateDays C constr
+R65089:65089 LF.Basics LateDays C constr
+R65094:65094 LF.Basics LateDays D constr
+R65100:65100 LF.Basics LateDays D constr
+R65105:65105 LF.Basics LateDays F constr
+R65111:65111 LF.Basics LateDays F constr
+R65116:65116 LF.Basics LateDays F constr
+prf 65478:65496 LateDays lower_letter_lowers
+R65511:65516 LF.Basics LateDays letter ind
+binder 65507:65507 <> l:160
+R65558:65560 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R65522:65538 LF.Basics LateDays letter_comparison def
+R65541:65552 LF.Basics LateDays lower_letter def
+R65554:65554 LF.Basics <> l:160 var
+R65557:65557 LF.Basics <> l:160 var
+R65561:65562 LF.Basics LateDays Lt constr
+prf 65854:65872 LateDays lower_letter_F_is_F
+R65891:65893 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R65877:65888 LF.Basics LateDays lower_letter def
+R65890:65890 LF.Basics LateDays F constr
+R65894:65894 LF.Basics LateDays F constr
+prf 66366:66384 LateDays lower_letter_lowers
+R66401:66406 LF.Basics LateDays letter ind
+binder 66397:66397 <> l:161
+R66440:66447 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R66435:66437 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R66414:66430 LF.Basics LateDays letter_comparison def
+R66432:66432 LF.Basics LateDays F constr
+R66434:66434 LF.Basics <> l:161 var
+R66438:66439 LF.Basics LateDays Lt constr
+R66484:66486 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R66448:66464 LF.Basics LateDays letter_comparison def
+R66467:66478 LF.Basics LateDays lower_letter def
+R66480:66480 LF.Basics <> l:161 var
+R66483:66483 LF.Basics <> l:161 var
+R66487:66488 LF.Basics LateDays Lt constr
+R66647:66665 LF.Basics LateDays lower_letter_F_is_F thm
+R66647:66665 LF.Basics LateDays lower_letter_F_is_F thm
+R66647:66665 LF.Basics LateDays lower_letter_F_is_F thm
+def 67555:67565 LateDays lower_grade
+R67572:67576 LF.Basics LateDays grade ind
+binder 67568:67568 <> g:162
+R67581:67585 LF.Basics LateDays grade ind
+R67598:67598 LF.Basics <> g:162 var
+R67609:67613 LF.Basics LateDays Grade constr
+R67671:67674 LF.Basics LateDays Plus constr
+R67679:67683 LF.Basics LateDays Grade constr
+R67694:67700 LF.Basics LateDays Natural constr
+R67708:67714 LF.Basics LateDays Natural constr
+R67719:67723 LF.Basics LateDays Grade constr
+R67734:67738 LF.Basics LateDays Minus constr
+R67746:67750 LF.Basics LateDays Minus constr
+R67790:67790 LF.Basics LateDays F constr
+R67795:67799 LF.Basics LateDays Grade constr
+R67801:67801 LF.Basics LateDays F constr
+R67803:67807 LF.Basics LateDays Minus constr
+R67822:67826 LF.Basics LateDays Grade constr
+R67829:67840 LF.Basics LateDays lower_letter def
+R67852:67855 LF.Basics LateDays Plus constr
+def 67892:67909 LateDays lower_grade_A_Plus
+R67941:67944 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R67960:67960 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R67915:67925 LF.Basics LateDays lower_grade def
+R67928:67932 LF.Basics LateDays Grade constr
+R67934:67934 LF.Basics LateDays A constr
+R67936:67939 LF.Basics LateDays Plus constr
+R67945:67949 LF.Basics LateDays Grade constr
+R67951:67951 LF.Basics LateDays A constr
+R67953:67959 LF.Basics LateDays Natural constr
+def 68006:68026 LateDays lower_grade_A_Natural
+R68061:68064 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68078:68078 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68032:68042 LF.Basics LateDays lower_grade def
+R68045:68049 LF.Basics LateDays Grade constr
+R68051:68051 LF.Basics LateDays A constr
+R68053:68059 LF.Basics LateDays Natural constr
+R68065:68069 LF.Basics LateDays Grade constr
+R68071:68071 LF.Basics LateDays A constr
+R68073:68077 LF.Basics LateDays Minus constr
+def 68124:68142 LateDays lower_grade_A_Minus
+R68175:68178 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68191:68191 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68148:68158 LF.Basics LateDays lower_grade def
+R68161:68165 LF.Basics LateDays Grade constr
+R68167:68167 LF.Basics LateDays A constr
+R68169:68173 LF.Basics LateDays Minus constr
+R68179:68183 LF.Basics LateDays Grade constr
+R68185:68185 LF.Basics LateDays B constr
+R68187:68190 LF.Basics LateDays Plus constr
+def 68237:68254 LateDays lower_grade_B_Plus
+R68286:68289 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68305:68305 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68260:68270 LF.Basics LateDays lower_grade def
+R68273:68277 LF.Basics LateDays Grade constr
+R68279:68279 LF.Basics LateDays B constr
+R68281:68284 LF.Basics LateDays Plus constr
+R68290:68294 LF.Basics LateDays Grade constr
+R68296:68296 LF.Basics LateDays B constr
+R68298:68304 LF.Basics LateDays Natural constr
+def 68351:68371 LateDays lower_grade_F_Natural
+R68406:68409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68423:68423 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68377:68387 LF.Basics LateDays lower_grade def
+R68390:68394 LF.Basics LateDays Grade constr
+R68396:68396 LF.Basics LateDays F constr
+R68398:68404 LF.Basics LateDays Natural constr
+R68410:68414 LF.Basics LateDays Grade constr
+R68416:68416 LF.Basics LateDays F constr
+R68418:68422 LF.Basics LateDays Minus constr
+def 68469:68485 LateDays lower_grade_twice
+R68532:68535 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68551:68551 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68491:68501 LF.Basics LateDays lower_grade def
+R68504:68514 LF.Basics LateDays lower_grade def
+R68517:68521 LF.Basics LateDays Grade constr
+R68523:68523 LF.Basics LateDays B constr
+R68525:68529 LF.Basics LateDays Minus constr
+R68536:68540 LF.Basics LateDays Grade constr
+R68542:68542 LF.Basics LateDays C constr
+R68544:68550 LF.Basics LateDays Natural constr
+def 68597:68614 LateDays lower_grade_thrice
+R68675:68678 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68692:68692 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68620:68630 LF.Basics LateDays lower_grade def
+R68633:68643 LF.Basics LateDays lower_grade def
+R68646:68656 LF.Basics LateDays lower_grade def
+R68659:68663 LF.Basics LateDays Grade constr
+R68665:68665 LF.Basics LateDays B constr
+R68667:68671 LF.Basics LateDays Minus constr
+R68679:68683 LF.Basics LateDays Grade constr
+R68685:68685 LF.Basics LateDays C constr
+R68687:68691 LF.Basics LateDays Minus constr
+prf 68907:68925 LateDays lower_grade_F_Minus
+R68956:68959 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68973:68973 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R68929:68939 LF.Basics LateDays lower_grade def
+R68942:68946 LF.Basics LateDays Grade constr
+R68948:68948 LF.Basics LateDays F constr
+R68950:68954 LF.Basics LateDays Minus constr
+R68960:68964 LF.Basics LateDays Grade constr
+R68966:68966 LF.Basics LateDays F constr
+R68968:68972 LF.Basics LateDays Minus constr
+prf 69961:69978 LateDays lower_grade_lowers
+R69996:70000 LF.Basics LateDays grade ind
+binder 69992:69992 <> g:166
+R70047:70054 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R70042:70044 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R70008:70023 LF.Basics LateDays grade_comparison def
+R70026:70030 LF.Basics LateDays Grade constr
+R70032:70032 LF.Basics LateDays F constr
+R70034:70038 LF.Basics LateDays Minus constr
+R70041:70041 LF.Basics <> g:166 var
+R70045:70046 LF.Basics LateDays Lt constr
+R70089:70091 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R70055:70070 LF.Basics LateDays grade_comparison def
+R70073:70083 LF.Basics LateDays lower_grade def
+R70085:70085 LF.Basics <> g:166 var
+R70088:70088 LF.Basics <> g:166 var
+R70092:70093 LF.Basics LateDays Lt constr
+R70713:70731 LF.Basics LateDays lower_grade_F_Minus thm
+R70713:70731 LF.Basics LateDays lower_grade_F_Minus thm
+R70713:70731 LF.Basics LateDays lower_grade_F_Minus thm
+def 71363:71379 LateDays apply_late_policy
+R71394:71396 Corelib.Init.Datatypes <> nat ind
+binder 71382:71390 <> late_days:167
+R71404:71408 LF.Basics LateDays grade ind
+binder 71400:71400 <> g:168
+R71413:71417 LF.Basics LateDays grade ind
+R71436:71439 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71427:71435 LF.Basics <> late_days:167 var
+R71468:71471 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71459:71467 LF.Basics <> late_days:167 var
+R71513:71516 LF.Basics <> ::nat_scope:x_'<?'_x not
+R71504:71512 LF.Basics <> late_days:167 var
+R71560:71570 LF.Basics LateDays lower_grade def
+R71573:71583 LF.Basics LateDays lower_grade def
+R71586:71596 LF.Basics LateDays lower_grade def
+R71598:71598 LF.Basics <> g:168 var
+R71525:71535 LF.Basics LateDays lower_grade def
+R71538:71548 LF.Basics LateDays lower_grade def
+R71550:71550 LF.Basics <> g:168 var
+R71480:71490 LF.Basics LateDays lower_grade def
+R71492:71492 LF.Basics <> g:168 var
+R71447:71447 LF.Basics <> g:168 var
+prf 72063:72086 LateDays apply_late_policy_unfold
+R72112:72114 Corelib.Init.Datatypes <> nat ind
+binder 72100:72108 <> late_days:169
+R72122:72126 LF.Basics LateDays grade ind
+binder 72118:72118 <> g:170
+R72134:72134 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R72164:72176 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R72375:72375 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R72135:72151 LF.Basics LateDays apply_late_policy def
+R72153:72161 LF.Basics <> late_days:169 var
+R72163:72163 LF.Basics <> g:170 var
+R72189:72192 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72180:72188 LF.Basics <> late_days:169 var
+R72227:72230 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72218:72226 LF.Basics <> late_days:169 var
+R72277:72280 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72268:72276 LF.Basics <> late_days:169 var
+R72334:72344 LF.Basics LateDays lower_grade def
+R72347:72357 LF.Basics LateDays lower_grade def
+R72360:72370 LF.Basics LateDays lower_grade def
+R72372:72372 LF.Basics <> g:170 var
+R72289:72299 LF.Basics LateDays lower_grade def
+R72302:72312 LF.Basics LateDays lower_grade def
+R72314:72314 LF.Basics <> g:170 var
+R72239:72249 LF.Basics LateDays lower_grade def
+R72251:72251 LF.Basics <> g:170 var
+R72200:72200 LF.Basics <> g:170 var
+prf 72807:72835 LateDays no_penalty_for_mostly_on_time
+R72861:72863 Corelib.Init.Datatypes <> nat ind
+binder 72849:72857 <> late_days:171
+R72871:72875 LF.Basics LateDays grade ind
+binder 72867:72867 <> g:172
+R72883:72883 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R72905:72913 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R72898:72900 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R72893:72896 LF.Basics <> ::nat_scope:x_'<?'_x not
+R72884:72892 LF.Basics <> late_days:171 var
+R72901:72904 LF.Basics <> true constr
+R72943:72945 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R72914:72930 LF.Basics LateDays apply_late_policy def
+R72932:72940 LF.Basics <> late_days:171 var
+R72942:72942 LF.Basics <> g:172 var
+R72946:72946 LF.Basics <> g:172 var
+R73000:73023 LF.Basics LateDays apply_late_policy_unfold thm
+R73000:73023 LF.Basics LateDays apply_late_policy_unfold thm
+R73000:73023 LF.Basics LateDays apply_late_policy_unfold thm
+prf 73275:73292 LateDays grade_lowered_once
+R73318:73320 Corelib.Init.Datatypes <> nat ind
+binder 73306:73314 <> late_days:173
+R73328:73332 LF.Basics LateDays grade ind
+binder 73324:73324 <> g:174
+R73340:73340 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R73363:73371 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R73355:73357 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R73350:73353 LF.Basics <> ::nat_scope:x_'<?'_x not
+R73341:73349 LF.Basics <> late_days:173 var
+R73358:73362 LF.Basics <> false constr
+R73372:73372 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R73395:73403 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R73388:73390 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R73382:73385 LF.Basics <> ::nat_scope:x_'<?'_x not
+R73373:73381 LF.Basics <> late_days:173 var
+R73391:73394 LF.Basics <> true constr
+R73404:73404 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R73434:73438 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R73452:73452 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R73405:73421 LF.Basics LateDays apply_late_policy def
+R73423:73431 LF.Basics <> late_days:173 var
+R73433:73433 LF.Basics <> g:174 var
+R73439:73449 LF.Basics LateDays lower_grade def
+R73451:73451 LF.Basics <> g:174 var
+R73510:73533 LF.Basics LateDays apply_late_policy_unfold thm
+R73510:73533 LF.Basics LateDays apply_late_policy_unfold thm
+R73510:73533 LF.Basics LateDays apply_late_policy_unfold thm
+R73599:73606 LF.Basics LateDays <> mod
+ind 75130:75132 <> bin
+constr 75148:75148 <> Z
+constr 75154:75155 <> B0
+constr 75171:75172 <> B1
+R75162:75164 LF.Basics <> bin:175 ind
+binder 75158:75158 <> n:177
+R75179:75181 LF.Basics <> bin:175 ind
+binder 75175:75175 <> n:178
+scheme 75130:75132 <> bin_rect
+scheme 75130:75132 <> bin_ind
+scheme 75130:75132 <> bin_rec
+scheme 75130:75132 <> bin_sind
+def 75366:75369 <> incr
+R75374:75376 LF.Basics <> bin ind
+binder 75372:75372 <> m:179
+R75381:75383 LF.Basics <> bin ind
+R75396:75396 LF.Basics <> m:179 var
+R75407:75407 LF.Basics <> Z constr
+R75412:75413 LF.Basics <> B1 constr
+R75415:75415 LF.Basics <> Z constr
+R75421:75422 LF.Basics <> B0 constr
+R75432:75433 LF.Basics <> B1 constr
+R75444:75445 LF.Basics <> B1 constr
+R75455:75456 LF.Basics <> B0 constr
+R75459:75462 LF.Basics <> incr:180 def
+def 75485:75494 <> bin_to_nat
+R75499:75501 LF.Basics <> bin ind
+binder 75497:75497 <> m:182
+R75506:75508 Corelib.Init.Datatypes <> nat ind
+R75521:75521 LF.Basics <> m:182 var
+R75532:75532 LF.Basics <> Z constr
+R75543:75544 LF.Basics <> B0 constr
+R75553:75553 LF.Basics <> ::nat_scope:x_'*'_x not
+R75566:75569 LF.Basics <> ::nat_scope:x_'*'_x not
+R75554:75563 LF.Basics <> bin_to_nat:183 def
+R75565:75565 LF.Basics <> m:182 var
+R75576:75577 LF.Basics <> B1 constr
+R75604:75605 LF.Basics <> ::nat_scope:x_'+'_x not
+R75586:75586 LF.Basics <> ::nat_scope:x_'*'_x not
+R75599:75602 LF.Basics <> ::nat_scope:x_'*'_x not
+R75587:75596 LF.Basics <> bin_to_nat:183 def
+R75598:75598 LF.Basics <> m:182 var
+def 75931:75944 <> test_bin_incr1
+R75948:75948 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R75960:75963 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R75949:75952 LF.Basics <> incr def
+R75955:75956 LF.Basics <> B1 constr
+R75958:75958 LF.Basics <> Z constr
+R75964:75965 LF.Basics <> B0 constr
+R75968:75969 LF.Basics <> B1 constr
+R75971:75971 LF.Basics <> Z constr
+def 76016:76029 <> test_bin_incr2
+R76033:76033 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76050:76053 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76034:76037 LF.Basics <> incr def
+R76040:76041 LF.Basics <> B0 constr
+R76044:76045 LF.Basics <> B1 constr
+R76047:76047 LF.Basics <> Z constr
+R76054:76055 LF.Basics <> B1 constr
+R76058:76059 LF.Basics <> B1 constr
+R76061:76061 LF.Basics <> Z constr
+def 76106:76119 <> test_bin_incr3
+R76123:76123 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76140:76143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76124:76127 LF.Basics <> incr def
+R76130:76131 LF.Basics <> B1 constr
+R76134:76135 LF.Basics <> B1 constr
+R76137:76137 LF.Basics <> Z constr
+R76144:76145 LF.Basics <> B0 constr
+R76148:76149 LF.Basics <> B0 constr
+R76152:76153 LF.Basics <> B1 constr
+R76155:76155 LF.Basics <> Z constr
+def 76201:76214 <> test_bin_incr4
+R76240:76242 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76218:76227 LF.Basics <> bin_to_nat def
+R76230:76231 LF.Basics <> B0 constr
+R76234:76235 LF.Basics <> B1 constr
+R76237:76237 LF.Basics <> Z constr
+def 76287:76300 <> test_bin_incr5
+R76336:76338 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76312:76321 LF.Basics <> bin_to_nat def
+R76324:76327 LF.Basics <> incr def
+R76330:76331 LF.Basics <> B1 constr
+R76333:76333 LF.Basics <> Z constr
+R76340:76342 LF.Basics <> ::nat_scope:x_'+'_x not
+R76343:76352 LF.Basics <> bin_to_nat def
+R76355:76356 LF.Basics <> B1 constr
+R76358:76358 LF.Basics <> Z constr
+def 76403:76416 <> test_bin_incr6
+R76459:76461 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76428:76437 LF.Basics <> bin_to_nat def
+R76440:76443 LF.Basics <> incr def
+R76446:76449 LF.Basics <> incr def
+R76452:76453 LF.Basics <> B1 constr
+R76455:76455 LF.Basics <> Z constr
+R76463:76465 LF.Basics <> ::nat_scope:x_'+'_x not
+R76466:76475 LF.Basics <> bin_to_nat def
+R76478:76479 LF.Basics <> B1 constr
+R76481:76481 LF.Basics <> Z constr
+def 76526:76539 <> test_bin_incr7
+R76575:76577 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R76543:76552 LF.Basics <> bin_to_nat def
+R76555:76556 LF.Basics <> B0 constr
+R76559:76560 LF.Basics <> B0 constr
+R76563:76564 LF.Basics <> B0 constr
+R76567:76568 LF.Basics <> B1 constr
+R76570:76570 LF.Basics <> Z constr

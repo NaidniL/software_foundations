@@ -1,0 +1,133 @@
+DIGEST 200dd764e8db483ede4aba1c019d5a73
+FLF.MapsTest
+R73:78 Stdlib.Strings.String <> <> lib
+R104:107 LF.Maps <> <> lib
+ax 121:127 <> MISSING
+mod 144:148 <> Check
+R214:220 LF.MapsTest <> MISSING defax
+R214:220 LF.MapsTest <> MISSING defax
+R413:416 Corelib.Init.Datatypes <> Some constr
+R413:416 Corelib.Init.Datatypes <> Some constr
+R596:599 Corelib.Init.Datatypes <> None constr
+R596:599 Corelib.Init.Datatypes <> None constr
+R681:685 LF.MapsTest Check <> mod
+R712:715 LF.Maps <> <> lib
+R725:729 LF.MapsTest Check <> mod
+def 733:741 <> Unnamed_thm
+R738:741 Corelib.Init.Logic <> True ind
+R889:901 LF.Maps <> t_update_same thm
+binder 914:914 <> A:3
+R929:937 LF.Maps <> total_map def
+R939:939 LF.MapsTest <> A:3 var
+binder 925:925 <> m:4
+R947:952 Stdlib.Strings.String <> string ind
+binder 943:943 <> x:5
+R958:959 Corelib.Init.Logic <> eq ind
+R973:978 Stdlib.Strings.String <> string ind
+R981:981 LF.MapsTest <> A:3 var
+R986:993 LF.Maps <> t_update def
+R995:995 LF.MapsTest <> A:3 var
+R997:997 LF.MapsTest <> m:4 var
+R999:999 LF.MapsTest <> x:5 var
+R1002:1002 LF.MapsTest <> m:4 var
+R1004:1004 LF.MapsTest <> x:5 var
+R1008:1008 LF.MapsTest <> m:4 var
+R889:901 LF.Maps <> t_update_same thm
+binder 914:914 <> A:6
+R929:937 LF.Maps <> total_map def
+R939:939 LF.MapsTest <> A:6 var
+binder 925:925 <> m:7
+R947:952 Stdlib.Strings.String <> string ind
+binder 943:943 <> x:8
+R958:959 Corelib.Init.Logic <> eq ind
+R973:978 Stdlib.Strings.String <> string ind
+R981:981 LF.MapsTest <> A:6 var
+R986:993 LF.Maps <> t_update def
+R995:995 LF.MapsTest <> A:6 var
+R997:997 LF.MapsTest <> m:7 var
+R999:999 LF.MapsTest <> x:8 var
+R1002:1002 LF.MapsTest <> m:7 var
+R1004:1004 LF.MapsTest <> x:8 var
+R1008:1008 LF.MapsTest <> m:7 var
+R1060:1072 LF.Maps <> t_update_same thm
+def 1075:1083 <> Unnamed_thm
+R1080:1083 Corelib.Init.Logic <> True ind
+R1248:1263 LF.Maps <> t_update_permute thm
+binder 1276:1276 <> A:9
+R1291:1299 LF.Maps <> total_map def
+R1301:1301 LF.MapsTest <> A:9 var
+binder 1287:1287 <> m:10
+R1313:1313 LF.MapsTest <> A:9 var
+binder 1305:1306 <> v1:11
+binder 1308:1309 <> v2:12
+R1325:1330 Stdlib.Strings.String <> string ind
+binder 1317:1318 <> x1:13
+binder 1320:1321 <> x2:14
+R1341:1343 Corelib.Init.Logic <> not def
+R1347:1348 Corelib.Init.Logic <> eq ind
+R1350:1355 Stdlib.Strings.String <> string ind
+R1357:1358 LF.MapsTest <> x2:14 var
+R1360:1361 LF.MapsTest <> x1:13 var
+R1368:1369 Corelib.Init.Logic <> eq ind
+R1383:1388 Stdlib.Strings.String <> string ind
+R1391:1391 LF.MapsTest <> A:9 var
+R1396:1403 LF.Maps <> t_update def
+R1405:1405 LF.MapsTest <> A:9 var
+R1409:1416 LF.Maps <> t_update def
+R1418:1418 LF.MapsTest <> A:9 var
+R1420:1420 LF.MapsTest <> m:10 var
+R1422:1423 LF.MapsTest <> x2:14 var
+R1425:1426 LF.MapsTest <> v2:12 var
+R1429:1430 LF.MapsTest <> x1:13 var
+R1432:1433 LF.MapsTest <> v1:11 var
+R1441:1448 LF.Maps <> t_update def
+R1450:1450 LF.MapsTest <> A:9 var
+R1454:1461 LF.Maps <> t_update def
+R1463:1463 LF.MapsTest <> A:9 var
+R1465:1465 LF.MapsTest <> m:10 var
+R1467:1468 LF.MapsTest <> x1:13 var
+R1470:1471 LF.MapsTest <> v1:11 var
+R1474:1475 LF.MapsTest <> x2:14 var
+R1477:1478 LF.MapsTest <> v2:12 var
+R1248:1263 LF.Maps <> t_update_permute thm
+binder 1276:1276 <> A:15
+R1291:1299 LF.Maps <> total_map def
+R1301:1301 LF.MapsTest <> A:15 var
+binder 1287:1287 <> m:16
+R1313:1313 LF.MapsTest <> A:15 var
+binder 1305:1306 <> v1:17
+binder 1308:1309 <> v2:18
+R1325:1330 Stdlib.Strings.String <> string ind
+binder 1317:1318 <> x1:19
+binder 1320:1321 <> x2:20
+R1341:1343 Corelib.Init.Logic <> not def
+R1347:1348 Corelib.Init.Logic <> eq ind
+R1350:1355 Stdlib.Strings.String <> string ind
+R1357:1358 LF.MapsTest <> x2:20 var
+R1360:1361 LF.MapsTest <> x1:19 var
+R1368:1369 Corelib.Init.Logic <> eq ind
+R1383:1388 Stdlib.Strings.String <> string ind
+R1391:1391 LF.MapsTest <> A:15 var
+R1396:1403 LF.Maps <> t_update def
+R1405:1405 LF.MapsTest <> A:15 var
+R1409:1416 LF.Maps <> t_update def
+R1418:1418 LF.MapsTest <> A:15 var
+R1420:1420 LF.MapsTest <> m:16 var
+R1422:1423 LF.MapsTest <> x2:20 var
+R1425:1426 LF.MapsTest <> v2:18 var
+R1429:1430 LF.MapsTest <> x1:19 var
+R1432:1433 LF.MapsTest <> v1:17 var
+R1441:1448 LF.Maps <> t_update def
+R1450:1450 LF.MapsTest <> A:15 var
+R1454:1461 LF.Maps <> t_update def
+R1463:1463 LF.MapsTest <> A:15 var
+R1465:1465 LF.MapsTest <> m:16 var
+R1467:1468 LF.MapsTest <> x1:19 var
+R1470:1471 LF.MapsTest <> v1:17 var
+R1474:1475 LF.MapsTest <> x2:20 var
+R1477:1478 LF.MapsTest <> v2:18 var
+R1531:1546 LF.Maps <> t_update_permute thm
+def 1549:1557 <> Unnamed_thm
+R1554:1557 Corelib.Init.Logic <> True ind
+R2529:2541 LF.Maps <> t_update_same thm
+R2609:2624 LF.Maps <> t_update_permute thm

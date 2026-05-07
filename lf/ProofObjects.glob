@@ -1,0 +1,832 @@
+DIGEST 97ed58888a5c0558618028df2d179610
+FLF.ProofObjects
+R146:152 LF.IndProp <> <> lib
+ind 1860:1861 <> ev
+constr 1884:1887 <> ev_0
+constr 1922:1926 <> ev_SS
+R1868:1871 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1865:1867 Corelib.Init.Datatypes <> nat ind
+R1913:1914 LF.ProofObjects <> ev:1 ind
+R1933:1935 Corelib.Init.Datatypes <> nat ind
+binder 1929:1929 <> n:3
+R1943:1944 LF.ProofObjects <> ev:1 ind
+R1946:1946 LF.ProofObjects <> n:3 var
+binder 1939:1939 <> H:4
+R1951:1952 LF.ProofObjects <> ev:1 ind
+R1955:1955 Corelib.Init.Datatypes <> S constr
+R1958:1958 Corelib.Init.Datatypes <> S constr
+R1960:1960 LF.ProofObjects <> n:3 var
+scheme 1860:1861 <> ev_ind
+scheme 1860:1861 <> ev_sind
+binder 2843:2843 <> n:5
+R2856:2865 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2852:2853 LF.ProofObjects <> ev ind
+R2855:2855 LF.ProofObjects <> n:5 var
+R2866:2867 LF.ProofObjects <> ev ind
+R2870:2870 Corelib.Init.Datatypes <> S constr
+R2873:2873 Corelib.Init.Datatypes <> S constr
+R2875:2875 LF.ProofObjects <> n:5 var
+R2826:2830 LF.ProofObjects <> ev_SS constr
+prf 3154:3157 <> ev_4
+R3161:3162 LF.ProofObjects <> ev ind
+R3182:3186 LF.ProofObjects <> ev_SS constr
+R3182:3186 LF.ProofObjects <> ev_SS constr
+R3195:3199 LF.ProofObjects <> ev_SS constr
+R3195:3199 LF.ProofObjects <> ev_SS constr
+R3208:3211 LF.ProofObjects <> ev_0 constr
+R3208:3211 LF.ProofObjects <> ev_0 constr
+R3593:3594 LF.ProofObjects <> ev ind
+R3565:3569 LF.ProofObjects <> ev_SS constr
+R3574:3578 LF.ProofObjects <> ev_SS constr
+R3582:3585 LF.ProofObjects <> ev_0 constr
+prf 4560:4564 <> ev_4'
+R4567:4568 LF.ProofObjects <> ev ind
+R4589:4593 LF.ProofObjects <> ev_SS constr
+R4598:4602 LF.ProofObjects <> ev_SS constr
+R4606:4609 LF.ProofObjects <> ev_0 constr
+R4589:4593 LF.ProofObjects <> ev_SS constr
+R4598:4602 LF.ProofObjects <> ev_SS constr
+R4606:4609 LF.ProofObjects <> ev_0 constr
+prf 5270:5275 <> ev_4''
+R5279:5280 LF.ProofObjects <> ev ind
+R5314:5318 LF.ProofObjects <> ev_SS constr
+R5314:5318 LF.ProofObjects <> ev_SS constr
+R5343:5347 LF.ProofObjects <> ev_SS constr
+R5343:5347 LF.ProofObjects <> ev_SS constr
+R5372:5375 LF.ProofObjects <> ev_0 constr
+R5372:5375 LF.ProofObjects <> ev_0 constr
+def 6083:6089 <> ev_4'''
+R6093:6094 LF.ProofObjects <> ev ind
+R6103:6107 LF.ProofObjects <> ev_SS constr
+R6112:6116 LF.ProofObjects <> ev_SS constr
+R6120:6123 LF.ProofObjects <> ev_0 constr
+prf 6657:6660 <> ev_8
+R6664:6665 LF.ProofObjects <> ev ind
+def 6720:6724 <> ev_8'
+R6728:6729 LF.ProofObjects <> ev ind
+prf 7446:7453 <> ev_plus4
+binder 7464:7464 <> n:6
+R7471:7474 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7467:7468 LF.ProofObjects <> ev ind
+R7470:7470 LF.ProofObjects <> n:6 var
+R7475:7476 LF.ProofObjects <> ev ind
+R7480:7482 LF.Basics <> ::nat_scope:x_'+'_x not
+R7483:7483 LF.ProofObjects <> n:6 var
+R7523:7527 LF.ProofObjects <> ev_SS constr
+R7523:7527 LF.ProofObjects <> ev_SS constr
+R7538:7542 LF.ProofObjects <> ev_SS constr
+R7538:7542 LF.ProofObjects <> ev_SS constr
+def 7867:7875 <> ev_plus4'
+binder 7886:7886 <> n:7
+R7893:7896 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7889:7890 LF.ProofObjects <> ev ind
+R7892:7892 LF.ProofObjects <> n:7 var
+R7897:7898 LF.ProofObjects <> ev ind
+R7902:7904 LF.Basics <> ::nat_scope:x_'+'_x not
+R7905:7905 LF.ProofObjects <> n:7 var
+R7922:7924 Corelib.Init.Datatypes <> nat ind
+binder 7918:7918 <> n:8
+R7939:7940 LF.ProofObjects <> ev ind
+R7942:7942 LF.ProofObjects <> n:8 var
+binder 7935:7935 <> H:9
+R7952:7956 LF.ProofObjects <> ev_SS constr
+R7959:7959 Corelib.Init.Datatypes <> S constr
+R7962:7962 Corelib.Init.Datatypes <> S constr
+R7964:7964 LF.ProofObjects <> n:8 var
+R7969:7973 LF.ProofObjects <> ev_SS constr
+R7975:7975 LF.ProofObjects <> n:8 var
+R7977:7977 LF.ProofObjects <> H:9 var
+def 8206:8215 <> ev_plus4''
+R8222:8224 Corelib.Init.Datatypes <> nat ind
+binder 8218:8218 <> n:10
+R8232:8233 LF.ProofObjects <> ev ind
+R8235:8235 LF.ProofObjects <> n:10 var
+binder 8228:8228 <> H:11
+R8260:8261 LF.ProofObjects <> ev ind
+R8265:8267 LF.Basics <> ::nat_scope:x_'+'_x not
+R8268:8268 LF.ProofObjects <> n:10 var
+R8276:8280 LF.ProofObjects <> ev_SS constr
+R8283:8283 Corelib.Init.Datatypes <> S constr
+R8286:8286 Corelib.Init.Datatypes <> S constr
+R8288:8288 LF.ProofObjects <> n:10 var
+R8293:8297 LF.ProofObjects <> ev_SS constr
+R8299:8299 LF.ProofObjects <> n:10 var
+R8301:8301 LF.ProofObjects <> H:11 var
+R8336:8338 Corelib.Init.Datatypes <> nat ind
+binder 8332:8332 <> n:12
+R8345:8348 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8341:8342 LF.ProofObjects <> ev ind
+R8344:8344 LF.ProofObjects <> n:12 var
+R8349:8350 LF.ProofObjects <> ev ind
+R8354:8356 LF.Basics <> ::nat_scope:x_'+'_x not
+R8357:8357 LF.ProofObjects <> n:12 var
+R8312:8321 LF.ProofObjects <> ev_plus4'' def
+def 9329:9336 <> ev_plus2
+binder 9357:9357 <> n:13
+R9372:9373 LF.ProofObjects <> ev ind
+R9375:9375 LF.ProofObjects <> n:13 var
+binder 9368:9368 <> E:14
+R9379:9380 LF.ProofObjects <> ev ind
+R9384:9386 LF.Basics <> ::nat_scope:x_'+'_x not
+R9383:9383 LF.ProofObjects <> n:13 var
+def 9806:9814 <> ev_plus2'
+binder 9835:9835 <> n:15
+R9850:9851 LF.ProofObjects <> ev ind
+R9853:9853 LF.ProofObjects <> n:15 var
+R9857:9858 LF.ProofObjects <> ev ind
+R9862:9864 LF.Basics <> ::nat_scope:x_'+'_x not
+R9861:9861 LF.ProofObjects <> n:15 var
+def 9947:9956 <> ev_plus2''
+binder 9977:9977 <> n:16
+R9984:9987 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9980:9981 LF.ProofObjects <> ev ind
+R9983:9983 LF.ProofObjects <> n:16 var
+R9988:9989 LF.ProofObjects <> ev ind
+R9993:9995 LF.Basics <> ::nat_scope:x_'+'_x not
+R9992:9992 LF.ProofObjects <> n:16 var
+def 10449:10452 <> add2
+R10459:10462 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10456:10458 Corelib.Init.Datatypes <> nat ind
+R10463:10465 Corelib.Init.Datatypes <> nat ind
+R10496:10496 Corelib.Init.Datatypes <> S constr
+R10496:10496 Corelib.Init.Datatypes <> S constr
+R10517:10517 Corelib.Init.Datatypes <> S constr
+R10517:10517 Corelib.Init.Datatypes <> S constr
+R10639:10642 LF.ProofObjects <> add2 def
+mod 11752:11756 <> Props
+mod 12132:12134 <> Props.And
+ind 12148:12150 Props.And and
+constr 12179:12182 Props.And conj
+binder 12153:12153 <> P:17
+binder 12155:12155 <> Q:18
+R12187:12190 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12186:12186 LF.ProofObjects <> P:17 var
+R12192:12195 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12191:12191 LF.ProofObjects <> Q:18 var
+R12196:12198 LF.ProofObjects <> and:19 ind
+R12202:12202 LF.ProofObjects <> Q:18 var
+R12200:12200 LF.ProofObjects <> P:17 var
+scheme 12148:12150 Props.And and_rect
+scheme 12148:12150 Props.And and_ind
+scheme 12148:12150 Props.And and_rec
+scheme 12148:12150 Props.And and_sind
+R12216:12219 LF.ProofObjects Props.And conj constr
+R12216:12219 LF.ProofObjects Props.And conj constr
+R12253:12255 LF.ProofObjects Props.And and ind
+not 12240:12240 Props.And ::type_scope:x_'/\'_x
+prf 12835:12840 Props.And proj1'
+binder 12851:12851 <> P:21
+binder 12853:12853 <> Q:22
+R12864:12867 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12859:12862 LF.ProofObjects Props.And ::type_scope:x_'/\'_x not
+R12858:12858 LF.ProofObjects <> P:21 var
+R12863:12863 LF.ProofObjects <> Q:22 var
+R12868:12868 LF.ProofObjects <> P:21 var
+prf 13124:13131 Props.And and_comm
+binder 13142:13142 <> P:23
+binder 13144:13144 <> Q:24
+R13160:13164 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R13155:13158 LF.ProofObjects Props.And ::type_scope:x_'/\'_x not
+R13154:13154 LF.ProofObjects <> P:23 var
+R13159:13159 LF.ProofObjects <> Q:24 var
+R13166:13169 LF.ProofObjects Props.And ::type_scope:x_'/\'_x not
+R13165:13165 LF.ProofObjects <> Q:24 var
+R13170:13170 LF.ProofObjects <> P:23 var
+R13329:13331 LF.ProofObjects Props.And <> mod
+def 13547:13553 Props proj1''
+binder 13555:13555 <> P:25
+binder 13557:13557 <> Q:26
+R13567:13570 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13566:13566 LF.ProofObjects <> P:25 var
+R13571:13571 LF.ProofObjects <> Q:26 var
+binder 13560:13562 <> HPQ:27
+R13576:13576 LF.ProofObjects <> P:25 var
+R13589:13591 LF.ProofObjects <> HPQ:27 var
+R13602:13605 Corelib.Init.Logic <> conj constr
+def 13638:13650 Props and_comm'_aux
+binder 13652:13652 <> P:29
+binder 13654:13654 <> Q:30
+R13662:13665 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13661:13661 LF.ProofObjects <> P:29 var
+R13666:13666 LF.ProofObjects <> Q:30 var
+binder 13657:13657 <> H:31
+R13672:13675 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13671:13671 LF.ProofObjects <> Q:30 var
+R13676:13676 LF.ProofObjects <> P:29 var
+R13689:13689 LF.ProofObjects <> H:31 var
+R13700:13703 Corelib.Init.Logic <> conj constr
+R13714:13717 Corelib.Init.Logic <> conj constr
+def 13744:13752 Props and_comm'
+binder 13754:13754 <> P:33
+binder 13756:13756 <> Q:34
+R13766:13770 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R13761:13764 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13760:13760 LF.ProofObjects <> P:33 var
+R13765:13765 LF.ProofObjects <> Q:34 var
+R13772:13775 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13771:13771 LF.ProofObjects <> Q:34 var
+R13776:13776 LF.ProofObjects <> P:33 var
+R13783:13786 Corelib.Init.Logic <> conj constr
+R13809:13821 LF.ProofObjects Props and_comm'_aux def
+R13823:13823 LF.ProofObjects <> Q:34 var
+R13825:13825 LF.ProofObjects <> P:33 var
+R13789:13801 LF.ProofObjects Props and_comm'_aux def
+R13803:13803 LF.ProofObjects <> P:33 var
+R13805:13805 LF.ProofObjects <> Q:34 var
+def 13955:13963 Props conj_fact
+binder 13974:13974 <> P:35
+binder 13976:13976 <> Q:36
+binder 13978:13978 <> R:37
+R13987:13990 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13982:13985 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13981:13981 LF.ProofObjects <> P:35 var
+R13986:13986 LF.ProofObjects <> Q:36 var
+R13997:14000 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13992:13995 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13991:13991 LF.ProofObjects <> Q:36 var
+R13996:13996 LF.ProofObjects <> R:37 var
+R14002:14005 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R14001:14001 LF.ProofObjects <> P:35 var
+R14006:14006 LF.ProofObjects <> R:37 var
+mod 14301:14302 <> Props.Or
+ind 14316:14317 Props.Or or
+constr 14346:14354 Props.Or or_introl
+constr 14374:14382 Props.Or or_intror
+binder 14320:14320 <> P:38
+binder 14322:14322 <> Q:39
+R14359:14362 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14358:14358 LF.ProofObjects <> P:38 var
+R14363:14364 LF.ProofObjects <> or:40 ind
+R14368:14368 LF.ProofObjects <> Q:39 var
+R14366:14366 LF.ProofObjects <> P:38 var
+R14387:14390 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14386:14386 LF.ProofObjects <> Q:39 var
+R14391:14392 LF.ProofObjects <> or:40 ind
+R14396:14396 LF.ProofObjects <> Q:39 var
+R14394:14394 LF.ProofObjects <> P:38 var
+scheme 14316:14317 Props.Or or_ind
+scheme 14316:14317 Props.Or or_sind
+R14410:14418 LF.ProofObjects Props.Or or_introl constr
+R14410:14418 LF.ProofObjects Props.Or or_introl constr
+R14439:14447 LF.ProofObjects Props.Or or_intror constr
+R14439:14447 LF.ProofObjects Props.Or or_intror constr
+R14481:14482 LF.ProofObjects Props.Or or ind
+not 14468:14468 Props.Or ::type_scope:x_'\/'_x
+def 14842:14846 Props.Or inj_l
+binder 14858:14858 <> P:42
+binder 14860:14860 <> Q:43
+R14872:14875 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14871:14871 LF.ProofObjects <> P:42 var
+R14877:14880 LF.ProofObjects Props.Or ::type_scope:x_'\/'_x not
+R14876:14876 LF.ProofObjects <> P:42 var
+R14881:14881 LF.ProofObjects <> Q:43 var
+binder 14892:14892 <> P:44
+binder 14894:14894 <> Q:45
+binder 14896:14897 <> HP:46
+R14902:14910 LF.ProofObjects Props.Or or_introl constr
+R14912:14913 LF.ProofObjects <> HP:46 var
+prf 14925:14930 Props.Or inj_l'
+binder 14942:14942 <> P:47
+binder 14944:14944 <> Q:48
+R14956:14959 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14955:14955 LF.ProofObjects <> P:47 var
+R14961:14964 LF.ProofObjects Props.Or ::type_scope:x_'\/'_x not
+R14960:14960 LF.ProofObjects <> P:47 var
+R14965:14965 LF.ProofObjects <> Q:48 var
+def 15039:15045 Props.Or or_elim
+binder 15057:15057 <> P:49
+binder 15059:15059 <> Q:50
+binder 15061:15061 <> R:51
+R15072:15072 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15079:15083 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15074:15077 LF.ProofObjects Props.Or ::type_scope:x_'\/'_x not
+R15073:15073 LF.ProofObjects <> P:49 var
+R15078:15078 LF.ProofObjects <> Q:50 var
+R15084:15084 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15091:15095 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15086:15089 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15085:15085 LF.ProofObjects <> P:49 var
+R15090:15090 LF.ProofObjects <> R:51 var
+R15096:15096 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15103:15107 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15098:15101 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15097:15097 LF.ProofObjects <> Q:50 var
+R15102:15102 LF.ProofObjects <> R:51 var
+R15108:15108 LF.ProofObjects <> R:51 var
+binder 15119:15119 <> P:52
+binder 15121:15121 <> Q:53
+binder 15123:15123 <> R:54
+binder 15125:15127 <> HPQ:55
+binder 15129:15131 <> HPR:56
+binder 15133:15135 <> HQR:57
+R15150:15152 LF.ProofObjects <> HPQ:55 var
+R15165:15173 LF.ProofObjects Props.Or or_introl constr
+R15181:15183 LF.ProofObjects <> HPR:56 var
+R15194:15202 LF.ProofObjects Props.Or or_intror constr
+R15210:15212 LF.ProofObjects <> HQR:57 var
+prf 15235:15242 Props.Or or_elim'
+binder 15254:15254 <> P:59
+binder 15256:15256 <> Q:60
+binder 15258:15258 <> R:61
+R15269:15269 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15276:15280 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15271:15274 LF.ProofObjects Props.Or ::type_scope:x_'\/'_x not
+R15270:15270 LF.ProofObjects <> P:59 var
+R15275:15275 LF.ProofObjects <> Q:60 var
+R15281:15281 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15288:15292 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15283:15286 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15282:15282 LF.ProofObjects <> P:59 var
+R15287:15287 LF.ProofObjects <> R:61 var
+R15293:15293 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15300:15304 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15295:15298 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15294:15294 LF.ProofObjects <> Q:60 var
+R15299:15299 LF.ProofObjects <> R:61 var
+R15305:15305 LF.ProofObjects <> R:61 var
+R15432:15433 LF.ProofObjects Props.Or <> mod
+def 15563:15572 Props or_commut'
+binder 15583:15583 <> P:62
+binder 15585:15585 <> Q:63
+R15594:15597 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15589:15592 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R15588:15588 LF.ProofObjects <> P:62 var
+R15593:15593 LF.ProofObjects <> Q:63 var
+R15599:15602 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R15598:15598 LF.ProofObjects <> Q:63 var
+R15603:15603 LF.ProofObjects <> P:62 var
+mod 15948:15949 <> Props.Ex
+ind 15963:15964 Props.Ex ex
+constr 16007:16014 Props.Ex ex_intro
+binder 15967:15967 <> A:64
+R15983:15986 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15982:15982 LF.ProofObjects <> A:64 var
+binder 15978:15978 <> P:65
+R16029:16029 LF.ProofObjects <> A:64 var
+binder 16025:16025 <> x:68
+R16035:16038 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16032:16032 LF.ProofObjects <> P:65 var
+R16034:16034 LF.ProofObjects <> x:68 var
+R16039:16040 LF.ProofObjects <> ex:66 ind
+R16042:16042 LF.ProofObjects <> P:65 var
+scheme 15963:15964 Props.Ex ex_ind
+scheme 15963:15964 Props.Ex ex_sind
+R16078:16079 LF.ProofObjects Props.Ex ex ind
+binder 16086:16086 <> x:69
+not 16055:16055 Props.Ex ::type_scope:'exists'_x_','_x
+R16154:16155 LF.ProofObjects Props.Ex <> mod
+R16780:16781 Corelib.Init.Logic <> ex ind
+binder 16788:16788 <> n:70
+R16793:16794 LF.ProofObjects <> ev ind
+R16796:16796 LF.ProofObjects <> n:70 var
+def 16889:16904 Props some_nat_is_even
+R16908:16914 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16916:16917 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16915:16915 <> n:71
+R16918:16919 LF.ProofObjects <> ev ind
+R16921:16921 LF.ProofObjects <> n:71 var
+R16928:16935 Corelib.Init.Logic <> ex_intro constr
+R16943:16947 LF.ProofObjects <> ev_SS constr
+R16952:16956 LF.ProofObjects <> ev_SS constr
+R16960:16963 LF.ProofObjects <> ev_0 constr
+R16937:16938 LF.ProofObjects <> ev ind
+def 17093:17100 Props ex_ev_Sn
+R17104:17105 Corelib.Init.Logic <> ex ind
+binder 17112:17112 <> n:72
+R17117:17118 LF.ProofObjects <> ev ind
+R17121:17121 Corelib.Init.Datatypes <> S constr
+R17123:17123 LF.ProofObjects <> n:72 var
+def 17285:17303 Props dist_exists_or_term
+binder 17306:17306 <> X:73
+R17322:17325 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17321:17321 LF.ProofObjects <> X:73 var
+binder 17315:17315 <> P:74
+binder 17317:17317 <> Q:75
+R17336:17336 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17357:17361 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17337:17343 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17345:17346 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17344:17344 <> x:76
+R17350:17353 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R17347:17347 LF.ProofObjects <> P:74 var
+R17349:17349 LF.ProofObjects <> x:76 var
+R17354:17354 LF.ProofObjects <> Q:75 var
+R17356:17356 LF.ProofObjects <> x:76 var
+R17362:17362 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R17376:17381 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R17395:17395 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R17363:17369 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17371:17372 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17370:17370 <> x:77
+R17373:17373 LF.ProofObjects <> P:74 var
+R17375:17375 LF.ProofObjects <> x:77 var
+R17382:17388 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17390:17391 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17389:17389 <> x:78
+R17392:17392 LF.ProofObjects <> Q:75 var
+R17394:17394 LF.ProofObjects <> x:78 var
+binder 17406:17406 <> H:79
+R17417:17417 LF.ProofObjects <> H:79 var
+R17437:17444 Corelib.Init.Logic <> ex_intro constr
+R17502:17510 Corelib.Init.Logic <> or_introl constr
+R17519:17527 Corelib.Init.Logic <> or_introl constr
+R17530:17537 Corelib.Init.Logic <> ex_intro constr
+R17565:17573 Corelib.Init.Logic <> or_intror constr
+R17582:17590 Corelib.Init.Logic <> or_intror constr
+R17593:17600 Corelib.Init.Logic <> ex_intro constr
+def 17770:17777 Props ex_match
+binder 17789:17789 <> A:82
+R17807:17810 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17806:17806 LF.ProofObjects <> A:82 var
+binder 17800:17800 <> P:83
+binder 17802:17802 <> Q:84
+R17820:17820 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17841:17847 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 17828:17828 <> x:85
+R17834:17837 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17831:17831 LF.ProofObjects <> P:83 var
+R17833:17833 LF.ProofObjects <> x:85 var
+R17838:17838 LF.ProofObjects <> Q:84 var
+R17840:17840 LF.ProofObjects <> x:85 var
+R17848:17848 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17862:17867 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17881:17881 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17849:17855 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17857:17858 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17856:17856 <> x:86
+R17859:17859 LF.ProofObjects <> P:83 var
+R17861:17861 LF.ProofObjects <> x:86 var
+R17868:17874 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17876:17877 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17875:17875 <> x:87
+R17878:17878 LF.ProofObjects <> Q:84 var
+R17880:17880 LF.ProofObjects <> x:87 var
+ind 18143:18146 Props True
+constr 18162:18162 Props I
+R18166:18169 LF.ProofObjects <> True:88 ind
+scheme 18143:18146 Props True_rect
+scheme 18143:18146 Props True_ind
+scheme 18143:18146 Props True_rec
+scheme 18143:18146 Props True_sind
+def 18430:18443 Props p_implies_true
+binder 18454:18454 <> P:90
+R18458:18461 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18457:18457 LF.ProofObjects <> P:90 var
+R18462:18465 LF.ProofObjects Props True ind
+ind 18663:18667 Props False
+scheme 18663:18667 Props False_rect
+scheme 18663:18667 Props False_ind
+scheme 18663:18667 Props False_rec
+scheme 18663:18667 Props False_sind
+def 18912:18917 Props contra
+R18921:18925 LF.ProofObjects Props False ind
+def 19187:19211 Props false_implies_zero_eq_one
+R19220:19223 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19215:19219 LF.ProofObjects Props False ind
+R19225:19227 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+binder 19239:19244 <> contra:93
+R19255:19260 LF.ProofObjects <> contra:93 var
+def 19710:19728 Props ex_falso_quodlibet'
+binder 19739:19739 <> P:95
+R19747:19750 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19742:19746 LF.ProofObjects Props False ind
+R19751:19751 LF.ProofObjects <> P:95 var
+R19835:19839 LF.ProofObjects Props <> mod
+mod 20029:20046 <> EqualityPlayground
+ind 20060:20061 EqualityPlayground eq
+constr 20096:20102 EqualityPlayground eq_refl
+binder 20064:20064 <> X:96
+R20075:20078 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20080:20083 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 20113:20113 <> x:99
+R20116:20117 LF.ProofObjects <> eq:97 ind
+R20121:20121 LF.ProofObjects <> x:99 var
+R20119:20119 LF.ProofObjects <> x:99 var
+scheme 20060:20061 EqualityPlayground eq_ind
+scheme 20060:20061 EqualityPlayground eq_sind
+R20147:20148 LF.ProofObjects EqualityPlayground eq ind
+not 20134:20134 EqualityPlayground ::type_scope:x_'=='_x
+prf 21342:21345 EqualityPlayground four
+R21353:21356 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R21349:21351 LF.Basics <> ::nat_scope:x_'+'_x not
+R21358:21360 LF.Basics <> ::nat_scope:x_'+'_x not
+R21379:21385 LF.ProofObjects EqualityPlayground eq_refl constr
+R21379:21385 LF.ProofObjects EqualityPlayground eq_refl constr
+def 21812:21816 EqualityPlayground four'
+R21825:21828 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R21821:21823 LF.Basics <> ::nat_scope:x_'+'_x not
+R21830:21832 LF.Basics <> ::nat_scope:x_'+'_x not
+R21840:21846 LF.ProofObjects EqualityPlayground eq_refl constr
+def 21863:21871 EqualityPlayground singleton
+binder 21883:21883 <> X:100
+R21894:21894 LF.ProofObjects <> X:100 var
+binder 21892:21892 <> x:101
+R21905:21908 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R21900:21901 LF.Poly <> :::x_'++'_x not
+R21898:21899 LF.Poly <> :::'['_']' not
+R21902:21902 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21904:21904 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21903:21903 LF.ProofObjects <> x:101 var
+R21910:21911 LF.Poly <> :::x_'::'_x not
+R21909:21909 LF.ProofObjects <> x:101 var
+R21912:21913 LF.Poly <> :::'['_']' not
+binder 21926:21926 <> X:102
+R21937:21937 LF.ProofObjects <> X:102 var
+binder 21935:21935 <> x:103
+R21943:21949 LF.ProofObjects EqualityPlayground eq_refl constr
+R21951:21951 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21953:21953 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R21952:21952 LF.ProofObjects <> x:103 var
+def 22023:22028 EqualityPlayground eq_add
+R22048:22050 Corelib.Init.Datatypes <> nat ind
+binder 22040:22041 <> n1:104
+binder 22043:22044 <> n2:105
+R22062:22065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22056:22059 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22054:22055 LF.ProofObjects <> n1:104 var
+R22060:22061 LF.ProofObjects <> n2:105 var
+R22066:22066 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22071:22076 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22081:22081 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22067:22067 Corelib.Init.Datatypes <> S constr
+R22069:22070 LF.ProofObjects <> n1:104 var
+R22077:22077 Corelib.Init.Datatypes <> S constr
+R22079:22080 LF.ProofObjects <> n2:105 var
+binder 22092:22093 <> n1:106
+binder 22095:22096 <> n2:107
+binder 22098:22100 <> Heq:108
+R22115:22117 LF.ProofObjects <> Heq:108 var
+R22130:22136 LF.ProofObjects EqualityPlayground eq_refl constr
+R22143:22149 LF.ProofObjects EqualityPlayground eq_refl constr
+R22152:22152 Corelib.Init.Datatypes <> S constr
+prf 22807:22813 EqualityPlayground eq_add'
+R22833:22835 Corelib.Init.Datatypes <> nat ind
+binder 22825:22826 <> n1:110
+binder 22828:22829 <> n2:111
+R22847:22850 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22841:22844 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22839:22840 LF.ProofObjects <> n1:110 var
+R22845:22846 LF.ProofObjects <> n2:111 var
+R22851:22851 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22856:22861 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22866:22866 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R22852:22852 Corelib.Init.Datatypes <> S constr
+R22854:22855 LF.ProofObjects <> n1:110 var
+R22862:22862 Corelib.Init.Datatypes <> S constr
+R22864:22865 LF.ProofObjects <> n2:111 var
+R23092:23098 LF.ProofObjects EqualityPlayground eq_refl constr
+R23092:23098 LF.ProofObjects EqualityPlayground eq_refl constr
+def 23281:23287 EqualityPlayground eq_cons
+binder 23299:23299 <> X:112
+R23318:23318 LF.ProofObjects <> X:112 var
+binder 23310:23311 <> h1:113
+binder 23313:23314 <> h2:114
+R23330:23333 LF.Poly <> list ind
+R23335:23335 LF.ProofObjects <> X:112 var
+binder 23322:23323 <> t1:115
+binder 23325:23326 <> t2:116
+R23351:23354 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23345:23348 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R23343:23344 LF.ProofObjects <> h1:113 var
+R23349:23350 LF.ProofObjects <> h2:114 var
+R23363:23366 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23357:23360 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R23355:23356 LF.ProofObjects <> t1:115 var
+R23361:23362 LF.ProofObjects <> t2:116 var
+R23375:23378 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R23369:23372 LF.Poly <> :::x_'::'_x not
+R23367:23368 LF.ProofObjects <> h1:113 var
+R23373:23374 LF.ProofObjects <> t1:115 var
+R23381:23384 LF.Poly <> :::x_'::'_x not
+R23379:23380 LF.ProofObjects <> h2:114 var
+R23385:23386 LF.ProofObjects <> t2:116 var
+prf 23756:23781 EqualityPlayground equality__leibniz_equality
+binder 23793:23793 <> X:117
+R23809:23809 LF.ProofObjects <> X:117 var
+binder 23804:23804 <> x:118
+binder 23806:23806 <> y:119
+R23821:23824 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23816:23819 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R23815:23815 LF.ProofObjects <> x:118 var
+R23820:23820 LF.ProofObjects <> y:119 var
+R23838:23841 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23837:23837 LF.ProofObjects <> X:117 var
+binder 23833:23833 <> P:120
+R23852:23855 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23849:23849 LF.ProofObjects <> P:120 var
+R23851:23851 LF.ProofObjects <> x:118 var
+R23856:23856 LF.ProofObjects <> P:120 var
+R23858:23858 LF.ProofObjects <> y:119 var
+def 24264:24294 EqualityPlayground equality__leibniz_equality_term
+binder 24306:24306 <> X:121
+R24322:24322 LF.ProofObjects <> X:121 var
+binder 24317:24317 <> x:122
+binder 24319:24319 <> y:123
+R24336:24339 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24331:24334 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R24330:24330 LF.ProofObjects <> x:122 var
+R24335:24335 LF.ProofObjects <> y:123 var
+R24353:24356 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24352:24352 LF.ProofObjects <> X:121 var
+binder 24347:24347 <> P:124
+R24367:24370 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24364:24364 LF.ProofObjects <> P:124 var
+R24366:24366 LF.ProofObjects <> x:122 var
+R24371:24371 LF.ProofObjects <> P:124 var
+R24373:24373 LF.ProofObjects <> y:123 var
+prf 24773:24798 EqualityPlayground leibniz_equality__equality
+binder 24810:24810 <> X:125
+R24826:24826 LF.ProofObjects <> X:125 var
+binder 24821:24821 <> x:126
+binder 24823:24823 <> y:127
+R24832:24832 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24861:24865 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24843:24844 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24842:24842 LF.ProofObjects <> X:125 var
+binder 24840:24840 <> P:128
+R24854:24857 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24851:24851 LF.ProofObjects <> P:128 var
+R24853:24853 LF.ProofObjects <> x:126 var
+R24858:24858 LF.ProofObjects <> P:128 var
+R24860:24860 LF.ProofObjects <> y:127 var
+R24867:24870 LF.ProofObjects EqualityPlayground ::type_scope:x_'=='_x not
+R24866:24866 LF.ProofObjects <> x:126 var
+R24871:24871 LF.ProofObjects <> y:127 var
+R24925:24942 LF.ProofObjects EqualityPlayground <> mod
+def 28848:28855 <> or_bogus
+binder 28866:28866 <> P:129
+binder 28868:28868 <> Q:130
+R28877:28880 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28872:28875 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R28871:28871 LF.ProofObjects <> P:129 var
+R28876:28876 LF.ProofObjects <> Q:130 var
+R28881:28881 LF.ProofObjects <> P:129 var
+binder 28893:28893 <> P:131
+binder 28895:28895 <> Q:132
+R28911:28914 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R28910:28910 LF.ProofObjects <> P:131 var
+R28915:28915 LF.ProofObjects <> Q:132 var
+binder 28906:28906 <> A:133
+R28931:28931 LF.ProofObjects <> A:133 var
+R28944:28952 Corelib.Init.Logic <> or_introl constr
+def 29449:29461 <> infinite_loop
+binder 29464:29464 <> X:135
+R29479:29481 Corelib.Init.Datatypes <> nat ind
+binder 29475:29475 <> n:136
+R29497:29497 LF.ProofObjects <> X:135 var
+R29504:29516 LF.ProofObjects <> infinite_loop:137 def
+R29518:29518 LF.ProofObjects <> n:136 var
+def 29538:29542 <> falso
+R29546:29550 Corelib.Init.Logic <> False ind
+def 30692:30700 <> and_assoc
+binder 30711:30711 <> P:138
+binder 30713:30713 <> Q:139
+binder 30715:30715 <> R:140
+R30742:30745 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30730:30734 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30741:30741 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30729:30729 LF.ProofObjects <> P:138 var
+R30736:30739 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30735:30735 LF.ProofObjects <> Q:139 var
+R30740:30740 LF.ProofObjects <> R:140 var
+R30746:30746 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30753:30757 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30748:30751 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30747:30747 LF.ProofObjects <> P:138 var
+R30752:30752 LF.ProofObjects <> Q:139 var
+R30758:30758 LF.ProofObjects <> R:140 var
+def 30915:30937 <> or_distributes_over_and
+binder 30948:30948 <> P:141
+binder 30950:30950 <> Q:142
+binder 30952:30952 <> R:143
+R30979:30983 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R30967:30971 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R30978:30978 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R30966:30966 LF.ProofObjects <> P:141 var
+R30973:30976 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30972:30972 LF.ProofObjects <> Q:142 var
+R30977:30977 LF.ProofObjects <> R:143 var
+R30984:30984 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30991:30996 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31003:31003 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30986:30989 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R30985:30985 LF.ProofObjects <> P:141 var
+R30990:30990 LF.ProofObjects <> Q:142 var
+R30998:31001 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R30997:30997 LF.ProofObjects <> P:141 var
+R31002:31002 LF.ProofObjects <> R:143 var
+def 31146:31155 <> double_neg
+binder 31166:31166 <> P:144
+R31181:31184 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31180:31180 LF.ProofObjects <> P:144 var
+R31185:31185 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31186:31186 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31187:31187 LF.ProofObjects <> P:144 var
+def 31268:31297 <> contradiction_implies_anything
+binder 31308:31308 <> P:145
+binder 31310:31310 <> Q:146
+R31324:31324 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31332:31336 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31326:31329 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31325:31325 LF.ProofObjects <> P:145 var
+R31330:31330 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31331:31331 LF.ProofObjects <> P:145 var
+R31337:31337 LF.ProofObjects <> Q:146 var
+def 31418:31433 <> de_morgan_not_or
+binder 31444:31444 <> P:147
+binder 31446:31446 <> Q:148
+R31470:31473 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31460:31462 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31469:31469 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31464:31467 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R31463:31463 LF.ProofObjects <> P:147 var
+R31468:31468 LF.ProofObjects <> Q:148 var
+R31476:31479 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31474:31474 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31475:31475 LF.ProofObjects <> P:147 var
+R31480:31480 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31481:31481 LF.ProofObjects <> Q:148 var
+def 31623:31627 <> curry
+binder 31638:31638 <> P:149
+binder 31640:31640 <> Q:150
+binder 31642:31642 <> R:151
+R31656:31656 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31670:31675 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31689:31689 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31657:31657 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31664:31668 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31659:31662 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31658:31658 LF.ProofObjects <> P:149 var
+R31663:31663 LF.ProofObjects <> Q:150 var
+R31669:31669 LF.ProofObjects <> R:151 var
+R31677:31681 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31688:31688 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31676:31676 LF.ProofObjects <> P:149 var
+R31683:31686 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31682:31682 LF.ProofObjects <> Q:150 var
+R31687:31687 LF.ProofObjects <> R:151 var
+def 31770:31776 <> uncurry
+binder 31787:31787 <> P:152
+binder 31789:31789 <> Q:153
+binder 31791:31791 <> R:154
+R31805:31805 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31819:31824 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31838:31838 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31807:31811 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31818:31818 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31806:31806 LF.ProofObjects <> P:152 var
+R31813:31816 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31812:31812 LF.ProofObjects <> Q:153 var
+R31817:31817 LF.ProofObjects <> R:154 var
+R31825:31825 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31832:31836 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31827:31830 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31826:31826 LF.ProofObjects <> P:152 var
+R31831:31831 LF.ProofObjects <> Q:153 var
+R31837:31837 LF.ProofObjects <> R:154 var
+def 32222:32249 <> propositional_extensionality
+binder 32271:32271 <> P:155
+binder 32273:32273 <> Q:156
+R32284:32284 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32292:32296 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32286:32290 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R32285:32285 LF.ProofObjects <> P:155 var
+R32291:32291 LF.ProofObjects <> Q:156 var
+R32298:32300 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32297:32297 LF.ProofObjects <> P:155 var
+R32301:32301 LF.ProofObjects <> Q:156 var
+prf 32830:32845 <> pe_implies_or_eq
+R32879:32884 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R32851:32878 LF.ProofObjects <> propositional_extensionality def
+binder 32893:32893 <> P:157
+binder 32895:32895 <> Q:158
+R32906:32906 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32913:32917 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32924:32924 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32908:32911 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R32907:32907 LF.ProofObjects <> P:157 var
+R32912:32912 LF.ProofObjects <> Q:158 var
+R32919:32922 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R32918:32918 LF.ProofObjects <> Q:158 var
+R32923:32923 LF.ProofObjects <> P:157 var
+prf 33177:33194 <> pe_implies_true_eq
+R33228:33233 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33200:33227 LF.ProofObjects <> propositional_extensionality def
+binder 33242:33242 <> P:159
+R33254:33257 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R33253:33253 LF.ProofObjects <> P:159 var
+R33262:33264 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33258:33261 Corelib.Init.Logic <> True ind
+R33265:33265 LF.ProofObjects <> P:159 var
+def 33772:33788 <> proof_irrelevance
+binder 33810:33810 <> P:160
+R33831:33831 LF.ProofObjects <> P:160 var
+binder 33821:33823 <> pf1:161
+binder 33825:33827 <> pf2:162
+R33838:33840 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33835:33837 LF.ProofObjects <> pf1:161 var
+R33841:33843 LF.ProofObjects <> pf2:162 var
+prf 34092:34104 <> pe_implies_pi
+R34138:34141 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34110:34137 LF.ProofObjects <> propositional_extensionality def
+R34142:34158 LF.ProofObjects <> proof_irrelevance def

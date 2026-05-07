@@ -1,0 +1,533 @@
+DIGEST e61c1ab1dab8dfc0721005a5d879cb9d
+FLF.Maps
+R1526:1530 Stdlib.Arith.Arith <> <> lib
+R1560:1563 Stdlib.Bool.Bool <> <> lib
+R1593:1606 Stdlib.Strings.String <> <> lib
+R1636:1659 Stdlib.Logic.FunctionalExtensionality <> <> lib
+R1689:1692 Stdlib.Lists.List <> <> lib
+R1702:1714 Stdlib.Lists.List ListNotations <> mod
+R2907:2912 Stdlib.Strings.String <> string ind
+binder 2903:2903 <> x:1
+R2930:2932 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2917:2920 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R2916:2916 LF.Maps <> x:1 var
+R2921:2921 LF.Maps <> x:1 var
+R2933:2936 Corelib.Init.Datatypes <> true constr
+R2876:2890 Stdlib.Strings.String <> eqb_refl thm
+R3047:3052 Stdlib.Strings.String <> string ind
+binder 3041:3041 <> n:2
+binder 3043:3043 <> m:3
+R3077:3081 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3070:3072 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3057:3060 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R3056:3056 LF.Maps <> n:2 var
+R3061:3061 LF.Maps <> m:3 var
+R3073:3076 Corelib.Init.Datatypes <> true constr
+R3083:3085 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3082:3082 LF.Maps <> n:2 var
+R3086:3086 LF.Maps <> m:3 var
+R3016:3028 Stdlib.Strings.String <> eqb_eq thm
+R3127:3132 Stdlib.Strings.String <> string ind
+binder 3121:3121 <> n:4
+binder 3123:3123 <> m:5
+R3158:3162 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3150:3152 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3137:3140 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R3136:3136 LF.Maps <> n:4 var
+R3141:3141 LF.Maps <> m:5 var
+R3153:3157 Corelib.Init.Datatypes <> false constr
+R3164:3167 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R3163:3163 LF.Maps <> n:4 var
+R3168:3168 LF.Maps <> m:5 var
+R3095:3108 Stdlib.Strings.String <> eqb_neq thm
+R3210:3215 Stdlib.Strings.String <> string ind
+binder 3204:3204 <> x:6
+binder 3206:3206 <> y:7
+R3218:3224 Corelib.Init.Datatypes <> reflect ind
+R3235:3244 Stdlib.Strings.String <> eqb def
+R3246:3246 LF.Maps <> x:6 var
+R3248:3248 LF.Maps <> y:7 var
+R3228:3230 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3227:3227 LF.Maps <> x:6 var
+R3231:3231 LF.Maps <> y:7 var
+R3177:3191 Stdlib.Strings.String <> eqb_spec thm
+def 4163:4171 <> total_map
+binder 4174:4174 <> A:8
+R4193:4196 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4187:4192 Stdlib.Strings.String <> string ind
+R4197:4197 LF.Maps <> A:8 var
+def 4510:4516 <> t_empty
+binder 4519:4519 <> A:9
+R4534:4534 LF.Maps <> A:9 var
+binder 4530:4530 <> v:10
+R4539:4547 LF.Maps <> total_map def
+R4549:4549 LF.Maps <> A:9 var
+R4566:4566 LF.Maps <> v:10 var
+def 4903:4910 <> t_update
+binder 4913:4913 <> A:11
+R4928:4936 LF.Maps <> total_map def
+R4938:4938 LF.Maps <> A:11 var
+binder 4924:4924 <> m:12
+R4966:4971 Stdlib.Strings.String <> string ind
+binder 4962:4962 <> x:13
+R4979:4979 LF.Maps <> A:11 var
+binder 4975:4975 <> v:14
+binder 4991:4992 <> x':15
+R5000:5009 Stdlib.Strings.String <> eqb def
+R5011:5011 LF.Maps <> x:13 var
+R5013:5014 LF.Maps <> x':15 var
+R5028:5028 LF.Maps <> m:12 var
+R5030:5031 LF.Maps <> x':15 var
+R5021:5021 LF.Maps <> v:14 var
+def 5413:5422 <> examplemap
+R5429:5436 LF.Maps <> t_update def
+R5493:5496 Corelib.Init.Datatypes <> true constr
+R5439:5446 LF.Maps <> t_update def
+R5470:5473 Corelib.Init.Datatypes <> true constr
+R5449:5455 LF.Maps <> t_empty def
+R5457:5461 Corelib.Init.Datatypes <> false constr
+R5712:5718 LF.Maps <> t_empty def
+not 5693:5693 <> :::'__'_'!->'_x
+def 5771:5783 <> example_empty
+R5790:5794 Corelib.Init.Datatypes <> false constr
+R5929:5936 LF.Maps <> t_update def
+not 5907:5907 <> :::x_'!->'_x_';'_x
+def 6111:6121 <> examplemap'
+R6135:6139 LF.Maps <> :::x_'!->'_x_';'_x not
+R6144:6149 LF.Maps <> :::x_'!->'_x_';'_x not
+R6155:6159 LF.Maps <> :::x_'!->'_x_';'_x not
+R6164:6169 LF.Maps <> :::x_'!->'_x_';'_x not
+R6170:6179 LF.Maps <> :::'__'_'!->'_x not
+R6180:6184 Corelib.Init.Datatypes <> false constr
+R6160:6163 Corelib.Init.Datatypes <> true constr
+R6140:6143 Corelib.Init.Datatypes <> true constr
+def 6387:6401 <> update_example1
+R6422:6424 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6405:6415 LF.Maps <> examplemap' def
+R6425:6429 Corelib.Init.Datatypes <> false constr
+def 6466:6480 <> update_example2
+R6501:6503 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6484:6494 LF.Maps <> examplemap' def
+R6504:6507 Corelib.Init.Datatypes <> true constr
+def 6544:6558 <> update_example3
+R6580:6582 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6562:6572 LF.Maps <> examplemap' def
+R6583:6587 Corelib.Init.Datatypes <> false constr
+def 6624:6638 <> update_example4
+R6659:6661 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6642:6652 LF.Maps <> examplemap' def
+R6662:6665 Corelib.Init.Datatypes <> true constr
+prf 7190:7202 <> t_apply_empty
+binder 7214:7214 <> A:16
+R7229:7234 Stdlib.Strings.String <> string ind
+binder 7225:7225 <> x:17
+R7242:7242 LF.Maps <> A:16 var
+binder 7238:7238 <> v:18
+R7260:7262 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7248:7255 LF.Maps <> :::'__'_'!->'_x not
+R7257:7259 LF.Maps <> :::'__'_'!->'_x not
+R7256:7256 LF.Maps <> v:18 var
+R7259:7259 LF.Maps <> x:17 var
+R7263:7263 LF.Maps <> v:18 var
+prf 7545:7555 <> t_update_eq
+binder 7567:7567 <> A:19
+R7582:7590 LF.Maps <> total_map def
+R7592:7592 LF.Maps <> A:19 var
+binder 7578:7578 <> m:20
+binder 7595:7595 <> x:21
+binder 7597:7597 <> v:22
+R7617:7619 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7602:7602 LF.Maps <> :::x_'!->'_x_';'_x not
+R7604:7608 LF.Maps <> :::x_'!->'_x_';'_x not
+R7610:7612 LF.Maps <> :::x_'!->'_x_';'_x not
+R7614:7616 LF.Maps <> :::x_'!->'_x_';'_x not
+R7613:7613 LF.Maps <> m:20 var
+R7603:7603 LF.Maps <> x:21 var
+R7609:7609 LF.Maps <> v:22 var
+R7616:7616 LF.Maps <> x:21 var
+R7620:7620 LF.Maps <> v:22 var
+R7655:7662 LF.Maps <> t_update def
+R7694:7696 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7681:7684 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R7697:7700 Corelib.Init.Datatypes <> true constr
+R7694:7696 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7681:7684 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R7697:7700 Corelib.Init.Datatypes <> true constr
+R7712:7724 Stdlib.Strings.String <> eqb_eq thm
+R7712:7724 Stdlib.Strings.String <> eqb_eq thm
+prf 8040:8051 <> t_update_neq
+binder 8063:8063 <> A:23
+R8078:8086 LF.Maps <> total_map def
+R8088:8088 LF.Maps <> A:23 var
+binder 8074:8074 <> m:24
+binder 8091:8092 <> x1:25
+binder 8094:8095 <> x2:26
+binder 8097:8097 <> v:27
+R8110:8115 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8104:8107 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R8102:8103 LF.Maps <> x1:25 var
+R8108:8109 LF.Maps <> x2:26 var
+R8133:8135 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8116:8116 LF.Maps <> :::x_'!->'_x_';'_x not
+R8119:8123 LF.Maps <> :::x_'!->'_x_';'_x not
+R8125:8127 LF.Maps <> :::x_'!->'_x_';'_x not
+R8129:8132 LF.Maps <> :::x_'!->'_x_';'_x not
+R8128:8128 LF.Maps <> m:24 var
+R8117:8118 LF.Maps <> x1:25 var
+R8124:8124 LF.Maps <> v:27 var
+R8131:8132 LF.Maps <> x2:26 var
+R8136:8136 LF.Maps <> m:24 var
+R8138:8139 LF.Maps <> x2:26 var
+R8182:8189 LF.Maps <> t_update def
+R8198:8211 Stdlib.Strings.String <> eqb_neq thm
+R8198:8211 Stdlib.Strings.String <> eqb_neq thm
+prf 8635:8649 <> t_update_shadow
+binder 8661:8661 <> A:28
+R8676:8684 LF.Maps <> total_map def
+R8686:8686 LF.Maps <> A:28 var
+binder 8672:8672 <> m:29
+binder 8689:8689 <> x:30
+binder 8691:8692 <> v1:31
+binder 8694:8695 <> v2:32
+R8700:8700 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8724:8728 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8741:8741 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8702:8706 LF.Maps <> :::x_'!->'_x_';'_x not
+R8709:8711 LF.Maps <> :::x_'!->'_x_';'_x not
+R8713:8717 LF.Maps <> :::x_'!->'_x_';'_x not
+R8720:8722 LF.Maps <> :::x_'!->'_x_';'_x not
+R8723:8723 LF.Maps <> m:29 var
+R8712:8712 LF.Maps <> x:30 var
+R8718:8719 LF.Maps <> v1:31 var
+R8701:8701 LF.Maps <> x:30 var
+R8707:8708 LF.Maps <> v2:32 var
+R8730:8734 LF.Maps <> :::x_'!->'_x_';'_x not
+R8737:8739 LF.Maps <> :::x_'!->'_x_';'_x not
+R8740:8740 LF.Maps <> m:29 var
+R8729:8729 LF.Maps <> x:30 var
+R8735:8736 LF.Maps <> v2:32 var
+R8782:8789 LF.Maps <> t_update def
+R8798:8822 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R8798:8822 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R8850:8851 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R8850:8851 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+prf 9499:9511 <> t_update_same
+binder 9523:9523 <> A:33
+R9538:9546 LF.Maps <> total_map def
+R9548:9548 LF.Maps <> A:33 var
+binder 9534:9534 <> m:34
+binder 9551:9551 <> x:35
+R9556:9556 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9570:9573 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9558:9562 LF.Maps <> :::x_'!->'_x_';'_x not
+R9566:9568 LF.Maps <> :::x_'!->'_x_';'_x not
+R9569:9569 LF.Maps <> m:34 var
+R9557:9557 LF.Maps <> x:35 var
+R9563:9563 LF.Maps <> m:34 var
+R9565:9565 LF.Maps <> x:35 var
+R9574:9574 LF.Maps <> m:34 var
+R9606:9630 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R9606:9630 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R9653:9660 LF.Maps <> t_update def
+R9675:9676 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R9675:9676 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R9706:9718 Stdlib.Strings.String <> eqb_eq thm
+R9706:9718 Stdlib.Strings.String <> eqb_eq thm
+prf 10068:10083 <> t_update_permute
+binder 10095:10095 <> A:36
+R10110:10118 LF.Maps <> total_map def
+R10120:10120 LF.Maps <> A:36 var
+binder 10106:10106 <> m:37
+binder 10157:10158 <> v1:38
+binder 10160:10161 <> v2:39
+binder 10163:10164 <> x1:40
+binder 10166:10167 <> x2:41
+R10180:10185 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10174:10177 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R10172:10173 LF.Maps <> x2:41 var
+R10178:10179 LF.Maps <> x1:40 var
+R10186:10186 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10212:10220 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10246:10246 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10189:10193 LF.Maps <> :::x_'!->'_x_';'_x not
+R10196:10198 LF.Maps <> :::x_'!->'_x_';'_x not
+R10201:10205 LF.Maps <> :::x_'!->'_x_';'_x not
+R10208:10210 LF.Maps <> :::x_'!->'_x_';'_x not
+R10211:10211 LF.Maps <> m:37 var
+R10199:10200 LF.Maps <> x2:41 var
+R10206:10207 LF.Maps <> v2:39 var
+R10187:10188 LF.Maps <> x1:40 var
+R10194:10195 LF.Maps <> v1:38 var
+R10223:10227 LF.Maps <> :::x_'!->'_x_';'_x not
+R10230:10232 LF.Maps <> :::x_'!->'_x_';'_x not
+R10235:10239 LF.Maps <> :::x_'!->'_x_';'_x not
+R10242:10244 LF.Maps <> :::x_'!->'_x_';'_x not
+R10245:10245 LF.Maps <> m:37 var
+R10233:10234 LF.Maps <> x1:40 var
+R10240:10241 LF.Maps <> v1:38 var
+R10221:10222 LF.Maps <> x2:41 var
+R10228:10229 LF.Maps <> v2:39 var
+R10290:10314 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R10290:10314 Stdlib.Logic.FunctionalExtensionality <> functional_extensionality thm
+R10337:10344 LF.Maps <> t_update def
+R10360:10361 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R10360:10361 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R10399:10400 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R10399:10400 Stdlib.Strings.String <> ::string_scope:x_'=?'_x not
+R10433:10445 Stdlib.Strings.String <> eqb_eq thm
+R10433:10445 Stdlib.Strings.String <> eqb_eq thm
+R10433:10445 Stdlib.Strings.String <> eqb_eq thm
+R10486:10489 Corelib.Init.Logic <> not def
+R10510:10518 Corelib.Init.Logic <> False_ind scheme
+R10510:10518 Corelib.Init.Logic <> False_ind scheme
+def 10896:10906 <> partial_map
+binder 10909:10909 <> A:42
+R10922:10930 LF.Maps <> total_map def
+R10933:10938 Corelib.Init.Datatypes <> option ind
+R10940:10940 LF.Maps <> A:42 var
+def 10956:10960 <> empty
+binder 10963:10963 <> A:43
+R10975:10985 LF.Maps <> partial_map def
+R10987:10987 LF.Maps <> A:43 var
+R10994:11000 LF.Maps <> t_empty def
+R11002:11005 Corelib.Init.Datatypes <> None constr
+def 11020:11025 <> update
+binder 11028:11028 <> A:44
+R11043:11053 LF.Maps <> partial_map def
+R11055:11055 LF.Maps <> A:44 var
+binder 11039:11039 <> m:45
+R11074:11079 Stdlib.Strings.String <> string ind
+binder 11070:11070 <> x:46
+R11087:11087 LF.Maps <> A:44 var
+binder 11083:11083 <> v:47
+R11097:11101 LF.Maps <> :::x_'!->'_x_';'_x not
+R11108:11110 LF.Maps <> :::x_'!->'_x_';'_x not
+R11111:11111 LF.Maps <> m:45 var
+R11096:11096 LF.Maps <> x:46 var
+R11102:11105 Corelib.Init.Datatypes <> Some constr
+R11107:11107 LF.Maps <> v:47 var
+R11203:11208 LF.Maps <> update def
+not 11181:11181 <> :::x_'|->'_x_';'_x
+R11362:11367 LF.Maps <> update def
+R11369:11373 LF.Maps <> empty def
+not 11346:11346 <> :::x_'|->'_x
+def 11434:11444 <> examplepmap
+R11460:11464 LF.Maps <> :::x_'|->'_x_';'_x not
+R11469:11471 LF.Maps <> :::x_'|->'_x_';'_x not
+R11480:11484 LF.Maps <> :::x_'|->'_x not
+R11485:11489 Corelib.Init.Datatypes <> false constr
+R11465:11468 Corelib.Init.Datatypes <> true constr
+prf 11601:11611 <> apply_empty
+binder 11623:11623 <> A:48
+R11638:11643 Stdlib.Strings.String <> string ind
+binder 11634:11634 <> x:49
+R11659:11661 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11650:11654 LF.Maps <> empty def
+R11656:11656 LF.Maps <> A:48 var
+R11658:11658 LF.Maps <> x:49 var
+R11662:11665 Corelib.Init.Datatypes <> None constr
+R11692:11696 LF.Maps <> empty def
+R11707:11719 LF.Maps <> t_apply_empty thm
+R11707:11719 LF.Maps <> t_apply_empty thm
+R11707:11719 LF.Maps <> t_apply_empty thm
+prf 11749:11757 <> update_eq
+binder 11769:11769 <> A:50
+R11784:11794 LF.Maps <> partial_map def
+R11796:11796 LF.Maps <> A:50 var
+binder 11780:11780 <> m:51
+binder 11799:11799 <> x:52
+binder 11801:11801 <> v:53
+R11821:11823 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11806:11806 LF.Maps <> :::x_'|->'_x_';'_x not
+R11808:11812 LF.Maps <> :::x_'|->'_x_';'_x not
+R11814:11816 LF.Maps <> :::x_'|->'_x_';'_x not
+R11818:11820 LF.Maps <> :::x_'|->'_x_';'_x not
+R11817:11817 LF.Maps <> m:51 var
+R11807:11807 LF.Maps <> x:52 var
+R11813:11813 LF.Maps <> v:53 var
+R11820:11820 LF.Maps <> x:52 var
+R11824:11827 Corelib.Init.Datatypes <> Some constr
+R11829:11829 LF.Maps <> v:53 var
+R11856:11861 LF.Maps <> update def
+R11872:11882 LF.Maps <> t_update_eq thm
+R11872:11882 LF.Maps <> t_update_eq thm
+R11872:11882 LF.Maps <> t_update_eq thm
+prf 12126:12135 <> update_neq
+binder 12147:12147 <> A:54
+R12162:12172 LF.Maps <> partial_map def
+R12174:12174 LF.Maps <> A:54 var
+binder 12158:12158 <> m:55
+binder 12177:12178 <> x1:56
+binder 12180:12181 <> x2:57
+binder 12183:12183 <> v:58
+R12196:12201 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12190:12193 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R12188:12189 LF.Maps <> x2:57 var
+R12194:12195 LF.Maps <> x1:56 var
+R12219:12221 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12202:12202 LF.Maps <> :::x_'|->'_x_';'_x not
+R12205:12209 LF.Maps <> :::x_'|->'_x_';'_x not
+R12211:12213 LF.Maps <> :::x_'|->'_x_';'_x not
+R12215:12218 LF.Maps <> :::x_'|->'_x_';'_x not
+R12214:12214 LF.Maps <> m:55 var
+R12203:12204 LF.Maps <> x2:57 var
+R12210:12210 LF.Maps <> v:58 var
+R12217:12218 LF.Maps <> x1:56 var
+R12222:12222 LF.Maps <> m:55 var
+R12224:12225 LF.Maps <> x1:56 var
+R12268:12273 LF.Maps <> update def
+R12284:12295 LF.Maps <> t_update_neq thm
+R12284:12295 LF.Maps <> t_update_neq thm
+R12284:12295 LF.Maps <> t_update_neq thm
+R12284:12295 LF.Maps <> t_update_neq thm
+prf 12340:12352 <> update_shadow
+binder 12364:12364 <> A:59
+R12379:12389 LF.Maps <> partial_map def
+R12391:12391 LF.Maps <> A:59 var
+binder 12375:12375 <> m:60
+binder 12394:12394 <> x:61
+binder 12396:12397 <> v1:62
+binder 12399:12400 <> v2:63
+R12405:12405 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12429:12433 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12446:12446 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12407:12411 LF.Maps <> :::x_'|->'_x_';'_x not
+R12414:12416 LF.Maps <> :::x_'|->'_x_';'_x not
+R12418:12422 LF.Maps <> :::x_'|->'_x_';'_x not
+R12425:12427 LF.Maps <> :::x_'|->'_x_';'_x not
+R12428:12428 LF.Maps <> m:60 var
+R12417:12417 LF.Maps <> x:61 var
+R12423:12424 LF.Maps <> v1:62 var
+R12406:12406 LF.Maps <> x:61 var
+R12412:12413 LF.Maps <> v2:63 var
+R12435:12439 LF.Maps <> :::x_'|->'_x_';'_x not
+R12442:12444 LF.Maps <> :::x_'|->'_x_';'_x not
+R12445:12445 LF.Maps <> m:60 var
+R12434:12434 LF.Maps <> x:61 var
+R12440:12441 LF.Maps <> v2:63 var
+R12485:12490 LF.Maps <> update def
+R12501:12515 LF.Maps <> t_update_shadow thm
+R12501:12515 LF.Maps <> t_update_shadow thm
+R12501:12515 LF.Maps <> t_update_shadow thm
+prf 12547:12557 <> update_same
+binder 12569:12569 <> A:64
+R12584:12594 LF.Maps <> partial_map def
+R12596:12596 LF.Maps <> A:64 var
+binder 12580:12580 <> m:65
+binder 12599:12599 <> x:66
+binder 12601:12601 <> v:67
+R12618:12623 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12609:12611 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12606:12606 LF.Maps <> m:65 var
+R12608:12608 LF.Maps <> x:66 var
+R12612:12615 Corelib.Init.Datatypes <> Some constr
+R12617:12617 LF.Maps <> v:67 var
+R12624:12624 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12636:12639 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12626:12630 LF.Maps <> :::x_'|->'_x_';'_x not
+R12632:12634 LF.Maps <> :::x_'|->'_x_';'_x not
+R12635:12635 LF.Maps <> m:65 var
+R12625:12625 LF.Maps <> x:66 var
+R12631:12631 LF.Maps <> v:67 var
+R12640:12640 LF.Maps <> m:65 var
+R12677:12682 LF.Maps <> update def
+R12707:12719 LF.Maps <> t_update_same thm
+R12707:12719 LF.Maps <> t_update_same thm
+prf 12736:12749 <> update_permute
+binder 12761:12761 <> A:68
+R12776:12786 LF.Maps <> partial_map def
+R12788:12788 LF.Maps <> A:68 var
+binder 12772:12772 <> m:69
+binder 12823:12824 <> x1:70
+binder 12826:12827 <> x2:71
+binder 12829:12830 <> v1:72
+binder 12832:12833 <> v2:73
+R12846:12851 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12840:12843 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R12838:12839 LF.Maps <> x2:71 var
+R12844:12845 LF.Maps <> x1:70 var
+R12852:12852 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12878:12882 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12908:12908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12855:12859 LF.Maps <> :::x_'|->'_x_';'_x not
+R12862:12864 LF.Maps <> :::x_'|->'_x_';'_x not
+R12867:12871 LF.Maps <> :::x_'|->'_x_';'_x not
+R12874:12876 LF.Maps <> :::x_'|->'_x_';'_x not
+R12877:12877 LF.Maps <> m:69 var
+R12865:12866 LF.Maps <> x2:71 var
+R12872:12873 LF.Maps <> v2:73 var
+R12853:12854 LF.Maps <> x1:70 var
+R12860:12861 LF.Maps <> v1:72 var
+R12885:12889 LF.Maps <> :::x_'|->'_x_';'_x not
+R12892:12894 LF.Maps <> :::x_'|->'_x_';'_x not
+R12897:12901 LF.Maps <> :::x_'|->'_x_';'_x not
+R12904:12906 LF.Maps <> :::x_'|->'_x_';'_x not
+R12907:12907 LF.Maps <> m:69 var
+R12895:12896 LF.Maps <> x1:70 var
+R12902:12903 LF.Maps <> v1:72 var
+R12883:12884 LF.Maps <> x2:71 var
+R12890:12891 LF.Maps <> v2:73 var
+R12951:12956 LF.Maps <> update def
+R12967:12982 LF.Maps <> t_update_permute thm
+R12967:12982 LF.Maps <> t_update_permute thm
+def 13177:13186 <> includedin
+binder 13189:13189 <> A:74
+R13207:13217 LF.Maps <> partial_map def
+R13219:13219 LF.Maps <> A:74 var
+binder 13200:13200 <> m:75
+binder 13202:13203 <> m':76
+binder 13234:13234 <> x:77
+binder 13236:13236 <> v:78
+R13251:13254 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13242:13244 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13239:13239 LF.Maps <> m:75 var
+R13241:13241 LF.Maps <> x:77 var
+R13245:13248 Corelib.Init.Datatypes <> Some constr
+R13250:13250 LF.Maps <> v:78 var
+R13259:13261 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13255:13256 LF.Maps <> m':76 var
+R13258:13258 LF.Maps <> x:77 var
+R13262:13265 Corelib.Init.Datatypes <> Some constr
+R13267:13267 LF.Maps <> v:78 var
+prf 13352:13368 <> includedin_update
+binder 13380:13380 <> A:79
+R13398:13408 LF.Maps <> partial_map def
+R13410:13410 LF.Maps <> A:79 var
+binder 13391:13391 <> m:80
+binder 13393:13394 <> m':81
+R13451:13456 Stdlib.Strings.String <> string ind
+binder 13447:13447 <> x:82
+R13465:13465 LF.Maps <> A:79 var
+binder 13460:13461 <> vx:83
+R13486:13491 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13471:13480 LF.Maps <> includedin def
+R13484:13485 LF.Maps <> m':81 var
+R13482:13482 LF.Maps <> m:80 var
+R13492:13501 LF.Maps <> includedin def
+R13520:13524 LF.Maps <> :::x_'|->'_x_';'_x not
+R13527:13529 LF.Maps <> :::x_'|->'_x_';'_x not
+R13530:13531 LF.Maps <> m':81 var
+R13519:13519 LF.Maps <> x:82 var
+R13525:13526 LF.Maps <> vx:83 var
+R13505:13509 LF.Maps <> :::x_'|->'_x_';'_x not
+R13512:13514 LF.Maps <> :::x_'|->'_x_';'_x not
+R13515:13515 LF.Maps <> m:80 var
+R13504:13504 LF.Maps <> x:82 var
+R13510:13511 LF.Maps <> vx:83 var
+R13551:13560 LF.Maps <> includedin def
+R13614:13621 Stdlib.Strings.String <> eqb_spec thm
+R13614:13621 Stdlib.Strings.String <> eqb_spec thm
+R13673:13681 LF.Maps <> update_eq thm
+R13673:13681 LF.Maps <> update_eq thm
+R13673:13681 LF.Maps <> update_eq thm
+R13692:13700 LF.Maps <> update_eq thm
+R13692:13700 LF.Maps <> update_eq thm
+R13692:13700 LF.Maps <> update_eq thm
+R13735:13744 LF.Maps <> update_neq thm
+R13735:13744 LF.Maps <> update_neq thm
+R13735:13744 LF.Maps <> update_neq thm
+R13735:13744 LF.Maps <> update_neq thm
+R13761:13770 LF.Maps <> update_neq thm
+R13761:13770 LF.Maps <> update_neq thm
+R13761:13770 LF.Maps <> update_neq thm
+R13761:13770 LF.Maps <> update_neq thm
