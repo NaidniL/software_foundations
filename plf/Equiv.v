@@ -287,7 +287,7 @@ Theorem if_false : forall b c1 c2,
 Proof.
   intros b c1 c2 H.
   unfold bequiv in H. simpl in H. unfold cequiv. split; intro H1.
-  - inversion H1; subst; clear H1. 
+  - inversion H1; subst; clear H1.
     + rewrite H in H6. discriminate H6.
     + apply H7.
   - apply E_IfFalse. apply H. assumption.
@@ -473,7 +473,7 @@ Theorem seq_assoc : forall c1 c2 c3,
   cequiv <{(c1;c2);c3}> <{c1;(c2;c3)}>.
 Proof.
   intros c1 c2 c3. split; intros H.
-  - inversion H; subst; clear H. inversion H2; subst; clear H2. 
+  - inversion H; subst; clear H. inversion H2; subst; clear H2.
     apply E_Seq with (st' := st'1). assumption. apply E_Seq with (st' := st'0). apply H6. apply H5.
   - inversion H; subst; clear H. inversion H5; subst; clear H5.
     apply E_Seq with (st' := st'1). apply E_Seq with (st' := st'0). assumption. assumption. assumption.
@@ -1199,7 +1199,7 @@ Proof.
        become constants after folding *)
       simpl. destruct (n =? n0); reflexivity.
   - (* BLe *)
-    simpl. 
+    simpl.
     remember (fold_constants_aexp a1) as a1' eqn:Heqa1'.
     remember (fold_constants_aexp a2) as a2' eqn:Heqa2'.
     replace (aeval st a1) with (aeval st a1') by
@@ -1209,7 +1209,7 @@ Proof.
     destruct a1'; destruct a2'; try reflexivity.
     simpl. destruct (n <=? n0); reflexivity.
   - (* BGt *)
-    simpl. 
+    simpl.
     remember (fold_constants_aexp a1) as a1' eqn:Heqa1'.
     remember (fold_constants_aexp a2) as a2' eqn:Heqa2'.
     replace (aeval st a1) with (aeval st a1') by
@@ -1259,7 +1259,7 @@ Proof.
     + apply while_true. assumption.
     + apply while_false. assumption.
 Qed.
-    
+
 (** [] *)
 
 (* ================================================================= *)
@@ -1298,20 +1298,42 @@ Qed.
 Fixpoint optimize_0plus_aexp (a : aexp) : aexp :=
   match a with
   | ANum n => ANum n
-  | 
+  | AId x => AId x
+  | <{ 0 + a2 }> => optimize_0plus_aexp a2
+  | <{ a1 + a2 }> => <{ (optimize_0plus_aexp a1) + (optimize_0plus_aexp a2) }>
+  | <{ a1 - a2 }> => <{ (optimize_0plus_aexp a1) - (optimize_0plus_aexp a2) }>
+  | <{ a1 * a2 }> => <{ (optimize_0plus_aexp a1) * (optimize_0plus_aexp a2) }>
+  end.
 
-Fixpoint optimize_0plus_bexp (b : bexp) : bexp
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_bexp (b : bexp) : bexp :=
+  match b with
+  | <{ true }> => <{ true }>
+  | <{ false }> => <{ false }>
+  | <{ a1 = a2 }> => <{ (optimize_0plus_aexp a1) = (optimize_0plus_aexp a2) }>
+  | <{ a1 <> a2 }> => <{ (optimize_0plus_aexp a1) <> (optimize_0plus_aexp a2) }>
+  | <{ a1 <= a2 }> => <{ (optimize_0plus_aexp a1) <= (optimize_0plus_aexp a2) }>
+  | <{ a1 > a2 }> => <{ (optimize_0plus_aexp a1) > (optimize_0plus_aexp a2) }>
+  | <{ ~ b1 }> => <{ ~ (optimize_0plus_bexp b1) }>
+  | <{ b1 && b2 }> => <{ (optimize_0plus_bexp b1) && (optimize_0plus_bexp b2) }>
+  end.
 
-Fixpoint optimize_0plus_com (c : com) : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Fixpoint optimize_0plus_com (c : com) : com :=
+  match c with
+  | <{ skip }> => <{ skip }>
+  | <{ x := a }> => <{ x := (optimize_0plus_aexp a) }>
+  | <{ c1 ; c2 }> => <{ optimize_0plus_com c1 ; optimize_0plus_com c2 }>
+  | <{ if b then c1 else c2 end }> =>
+      <{ if (optimize_0plus_bexp b) then optimize_0plus_com c1 else optimize_0plus_com c2 end }>
+  | <{ while b do c1 end }> =>
+      <{ while (optimize_0plus_bexp b) do optimize_0plus_com c1 end }>
+  end.
 
 Example test_optimize_0plus:
     optimize_0plus_com
        <{ while X <> 0 do X := 0 + X - 1 end }>
   =    <{ while X <> 0 do X := X - 1 end }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+reflexivity. Qed.
 
 (** Prove that these three functions are sound, as we did for
     [fold_constants_*].  Make sure you use the congruence lemmas in the
@@ -1320,17 +1342,54 @@ Proof.
 Theorem optimize_0plus_aexp_sound:
   atrans_sound optimize_0plus_aexp.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold atrans_sound. intros a. unfold aequiv. intros st.
+  induction a as [n | x | a1 IHa1 a2 IHa2 | a1 IHa1 a2 IHa2 | a1 IHa1 a2 IHa2].
+    - simpl. reflexivity.
+    - simpl. reflexivity.
+    - destruct a1.
+      + destruct n.
+        -- simpl. apply IHa2.
+        -- simpl. f_equal. rewrite IHa2. reflexivity.
+      + simpl. rewrite IHa2. reflexivity.
+      + simpl in IHa1. simpl. rewrite IHa1, IHa2. reflexivity.
+      + simpl in IHa1. simpl. rewrite IHa1, IHa2. reflexivity.
+      + simpl in IHa1. simpl. rewrite IHa1, IHa2. reflexivity.
+    - simpl. rewrite IHa1, IHa2. reflexivity.
+    - simpl. rewrite IHa1, IHa2. reflexivity.
+Qed.
 
 Theorem optimize_0plus_bexp_sound :
   btrans_sound optimize_0plus_bexp.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold btrans_sound. intros b. unfold bequiv. intros st.
+  induction b as [ | | a1 a2 | a1 a2 | a1 a2 | a1 a2 | b1 IHb1 | b1 IHb1 b2 IHb2]; try (simpl);
+    try (reflexivity); try (replace (aeval st (optimize_0plus_aexp a1)) with (aeval st a1) by (apply optimize_0plus_aexp_sound);
+      replace (aeval st (optimize_0plus_aexp a2)) with (aeval st a2) by (apply optimize_0plus_aexp_sound); reflexivity).
+    - rewrite IHb1. reflexivity.
+    - rewrite IHb1, IHb2. reflexivity.
+Qed.
+
 
 Theorem optimize_0plus_com_sound :
   ctrans_sound optimize_0plus_com.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold ctrans_sound.
+  intros c.
+  induction c; simpl.
+  - apply refl_cequiv.
+  - apply CAsgn_congruence.
+    apply optimize_0plus_aexp_sound.
+  - apply CSeq_congruence; assumption.
+  - apply CIf_congruence.
+    + apply optimize_0plus_bexp_sound.
+    + apply IHc1.
+    + apply IHc2.
+  - apply CWhile_congruence.
+    + apply optimize_0plus_bexp_sound.
+    + apply IHc.
+Qed.
+
+
 
 (** Finally, let's define a compound optimizer on commands that first
     folds constants (using [fold_constants_com]) and then eliminates
@@ -1343,7 +1402,11 @@ Definition optimizer (c : com) := optimize_0plus_com (fold_constants_com c).
 Theorem optimizer_sound :
   ctrans_sound optimizer.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold ctrans_sound. intros c. unfold optimizer.
+  apply trans_cequiv with (c2 := fold_constants_com c).
+  - apply fold_constants_com_sound.
+  - apply optimize_0plus_com_sound.
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -1490,7 +1553,14 @@ Lemma aeval_weakening : forall x st a ni,
   var_not_used_in_aexp x a ->
   aeval (x !-> ni ; st) a = aeval st a.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros x st a ni H.
+  induction a as [n | y | a1 IHa1 a2 IHa2 | a1 IHa1 a2 IHa2 | a1 IHa1 a2 IHa2]; simpl.
+  - reflexivity.
+  - apply t_update_neq. inversion H; subst. apply H1.
+  - inversion H; subst; clear H. rewrite (IHa1 H2). rewrite (IHa2 H3). reflexivity.
+  - inversion H; subst; clear H. rewrite (IHa1 H2). rewrite (IHa2 H3). reflexivity.
+  - inversion H; subst; clear H. rewrite (IHa1 H2). rewrite (IHa2 H3). reflexivity.
+Qed.
 
 (** Using [var_not_used_in_aexp], formalize and prove a correct version
     of [subst_equiv_property]. *)
@@ -1506,7 +1576,15 @@ Proof.
 Theorem inequiv_exercise:
   ~ cequiv <{ while true do skip end }> <{ skip }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold cequiv. intros Contra.
+  assert (H1 : empty_st =[ skip ]=> empty_st). {apply E_Skip. }
+  assert (H2 : empty_st =[ while true do skip end ]=> empty_st).
+  { apply (proj2 (Contra empty_st empty_st)). apply H1. }
+  assert (H2contra : ~(empty_st =[ while true do skip end ]=> empty_st)).
+  { apply while_true_nonterm. unfold bequiv. intros st. reflexivity. }
+  apply H2contra. apply H2.
+Qed.
+
 (** [] *)
 
 (* ################################################################# *)
@@ -1624,6 +1702,8 @@ Inductive ceval : com -> state -> state -> Prop :=
       st  =[ c ]=> st' ->
       st' =[ while b do c end ]=> st'' ->
       st  =[ while b do c end ]=> st''
+  | E_Havoc : forall st x n,
+      st =[ havoc x ]=> (x !-> n; st)
 (* FILL IN HERE *)
 
   where "st =[ c ]=> st'" := (ceval c st st').
@@ -1633,12 +1713,16 @@ Inductive ceval : com -> state -> state -> Prop :=
 
 Example havoc_example1 : empty_st =[ havoc X ]=> (X !-> 0).
 Proof.
-(* FILL IN HERE *) Admitted.
+  apply E_Havoc.
+Qed.
 
 Example havoc_example2 :
   empty_st =[ skip; havoc Z ]=> (Z !-> 42).
 Proof.
-(* FILL IN HERE *) Admitted.
+  apply E_Seq with (st' := empty_st).
+  - apply E_Skip.
+  - apply E_Havoc.
+Qed.
 
 (* Do not modify the following line: *)
 Definition manual_grade_for_Check_rule_for_HAVOC : option (nat*string) := None.
@@ -1671,7 +1755,21 @@ Proof.
   (* Hint: You may want to use [t_update_permute] at some point,
      in which case you'll probably be left with [X <> Y] as a
      hypothesis. You can use [discriminate] to discharge this. *)
-  (* FILL IN HERE *) Admitted.
+  left. unfold cequiv. split; intros H.
+  - unfold pYX. inversion H; subst; clear H. inversion H2; subst. inversion H5; subst.
+    apply E_Seq with (st' := (Y !->n0; st)).
+    + apply E_Havoc.
+    + replace (Y !-> n0; X !-> n; st) with (X !-> n; Y !-> n0; st).
+      -- apply E_Havoc.
+      -- apply t_update_permute. discriminate.
+  - unfold pXY. inversion H; subst; clear H. inversion H2; subst. inversion H5; subst.
+    apply E_Seq with (st' := (X !-> n0; st)).
+    + apply E_Havoc.
+    + replace (X !-> n0; Y !-> n; st) with (Y !-> n; X !-> n0; st).
+      -- apply E_Havoc.
+      -- apply t_update_permute. discriminate.
+Qed.
+
 (** [] *)
 
 (** **** Exercise: 4 stars, standard, optional (havoc_copy)
@@ -1690,9 +1788,19 @@ Definition pcopy :=
 
 Theorem ptwice_cequiv_pcopy :
   cequiv ptwice pcopy \/ ~cequiv ptwice pcopy.
-Proof. (* FILL IN HERE *) Admitted.
-(** [] *)
-
+Proof.
+  right. unfold not. intros H. unfold cequiv in H.
+  assert (H1: empty_st =[ ptwice ]=> (Y !-> 1; X !-> 0; empty_st)).
+  { apply E_Seq with (st' := (X !-> 0; empty_st)); apply E_Havoc. }
+  assert (H2: empty_st =[ pcopy ]=> (Y !-> 1; X !-> 0; empty_st)).
+  { apply (proj1 (H empty_st (Y !-> 1; X !-> 0; empty_st))). apply H1. }
+  inversion H2; subst. inversion H4; subst. inversion H7; subst; clear H7.
+  simpl in H8. rewrite t_update_eq in H8.
+  assert (HXY : (Y !-> 1; X !-> 0) Y = (Y !-> 1; X !-> 0) X).
+  { rewrite <- H8. rewrite t_update_eq. rewrite t_update_neq. rewrite t_update_eq. reflexivity. discriminate. }
+  rewrite t_update_eq in HXY. rewrite t_update_neq in HXY. rewrite t_update_eq in HXY.
+  discriminate HXY. discriminate.
+Qed.
 (** The definition of program equivalence we are using here has some
     subtle consequences on programs that may loop forever.  What
     [cequiv] says is that the set of possible _terminating_ outcomes
@@ -1726,12 +1834,34 @@ Definition p2 : com :=
 
 Lemma p1_may_diverge : forall st st', st X <> 0 ->
   ~ st =[ p1 ]=> st'.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  intros st st' H contra.
+  unfold p1 in contra.
+  remember <{ while ~ (X = 0) do havoc Y; X := X + 1 end }> as p eqn:Hp.
+  induction contra; inversion Hp; subst.
+  - simpl in H0. apply negb_false_iff in H0.
+    apply eqb_eq in H0. contradiction.
+  - inversion contra1; subst; clear contra1.
+    inversion H6; subst; clear H6.
+    apply IHcontra2.
+    + rewrite t_update_eq. simpl. lia.
+    + reflexivity.
+Qed.
 
 Lemma p2_may_diverge : forall st st', st X <> 0 ->
   ~ st =[ p2 ]=> st'.
 Proof.
-(* FILL IN HERE *) Admitted.
+  intros st st' H contra.
+  unfold p2 in contra.
+  remember <{ while ~ (X = 0) do skip end }> as p eqn:Hp.
+  induction contra; inversion Hp; subst.
+  - simpl in H0. apply negb_false_iff in H0.
+    apply eqb_eq in H0. contradiction.
+  - inversion contra1; subst; clear contra1.
+    apply IHcontra2.
+    + apply H.
+    + reflexivity.
+Qed.
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced (p1_p2_equiv)
@@ -1740,7 +1870,19 @@ Proof.
     equivalent. *)
 
 Theorem p1_p2_equiv : cequiv p1 p2.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  unfold cequiv. intros st st'. split; intros H.
+  - destruct (st X =? 0) eqn:HX.
+    + unfold p1 in H. inversion H; subst.
+      -- unfold p2. apply E_WhileFalse. apply H4.
+      -- simpl in H2. rewrite HX in H2. discriminate.
+    + apply eqb_neq in HX. exfalso. apply p1_may_diverge in H; assumption.
+  - destruct (st X =? 0) eqn:HX.
+    + unfold p2 in H. inversion H; subst.
+      -- unfold p1. apply E_WhileFalse. apply H4.
+      -- simpl in H2. rewrite HX in H2. discriminate.
+    + apply eqb_neq in HX. exfalso. apply p2_may_diverge in H; assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced (p3_p4_inequiv)
@@ -1761,7 +1903,27 @@ Definition p4 : com :=
      Z := 1 }>.
 
 Theorem p3_p4_inequiv : ~ cequiv p3 p4.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  unfold cequiv. unfold not. intros H.
+  assert (H3 : (X !-> 1) =[ p3 ]=> (Z !-> 0; X !-> 0; Z !-> 1; X !-> 1)).
+  { unfold p3. apply E_Seq with (st' := (Z !-> 1; X !-> 1)).
+    - apply E_Asgn. reflexivity.
+    - apply E_WhileTrue with (st' := (Z !-> 0; X !-> 0; Z !-> 1; X !-> 1)).
+      + simpl. reflexivity.
+      + apply E_Seq with (st' := (X !-> 0; Z !-> 1; X !-> 1)); apply E_Havoc.
+      + apply E_WhileFalse. simpl. reflexivity. }
+  apply H in H3.
+  unfold p4 in H3.
+  inversion H3; subst; clear H3.
+  inversion H6; subst; clear H6.
+  inversion H2; subst; clear H2.
+  assert (contra : (Z !-> aeval (X !-> aeval (X !-> 1) 0; X !-> 1) 1;
+    X !-> aeval (X !-> 1) 0; X !-> 1) Z = (Z !-> 0; X !-> 0; Z !-> 1; X !-> 1) Z).
+  {rewrite H5; reflexivity. }
+  repeat rewrite t_update_eq in contra.
+  simpl in contra.
+  discriminate contra.
+Qed.
 (** [] *)
 
 (** **** Exercise: 5 stars, advanced, optional (p5_p6_equiv)
@@ -1783,7 +1945,30 @@ Definition p6 : com :=
   <{ X := 1 }>.
 
 Theorem p5_p6_equiv : cequiv p5 p6.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  unfold cequiv. intros st st'. split; intros H.
+  - unfold p5 in H. remember <{ while X <> 1 do havoc X end }> as p eqn:Hp.
+    induction H; inversion Hp; subst.
+    + simpl in H. apply negb_false_iff in H. apply eqb_eq in H. unfold p6.
+      assert (Hx: st =[ X := 1 ]=> (X !-> st X; st)).
+      { apply E_Asgn. simpl. rewrite H. reflexivity. }
+      rewrite t_update_same in Hx. apply Hx.
+    + inversion H0; subst; clear H0. specialize (IHceval2 Hp).
+      inversion IHceval2; subst; clear IHceval2. unfold p6.
+      assert (Hx : st =[ X := 1 ]=> (X !-> 1; st)).
+      { apply E_Asgn. reflexivity. }
+      simpl. rewrite t_update_shadow. apply Hx.
+  - unfold p6 in H. inversion H; subst. unfold p5.
+    destruct (st X =? 1) eqn:Hx.
+    + apply eqb_eq in Hx.
+      simpl. replace (X !-> 1; st) with st.
+      -- apply E_WhileFalse. simpl. rewrite Hx. reflexivity.
+      -- symmetry. rewrite <- Hx. apply t_update_same.
+    + apply E_WhileTrue with (st' := (X !-> 1; st)).
+      -- simpl. rewrite Hx. reflexivity.
+      -- apply E_Havoc.
+      -- apply E_WhileFalse. simpl. reflexivity.
+Qed.
 (** [] *)
 
 End Himp.
@@ -1804,7 +1989,35 @@ Theorem swap_noninterfering_assignments: forall l1 l2 a1 a2,
     <{ l1 := a1; l2 := a2 }>
     <{ l2 := a2; l1 := a1 }>.
 Proof.
-(* FILL IN HERE *) Admitted.
+  intros l1 l2 a1 a2 Hneq Hnot1 Hnot2.
+  split; intros H; inversion H; subst; clear H.
+  - inversion H2; subst; clear H2.
+    inversion H5; subst; clear H5.
+    apply E_Seq with (st' := (l2 !-> aeval st a2; st)).
+    + apply E_Asgn. reflexivity.
+    + replace (l2 !-> aeval (l1 !-> aeval st a1; st) a2;
+                 l1 !-> aeval st a1; st)
+        with (l1 !-> aeval (l2 !-> aeval st a2; st) a1;
+              l2 !-> aeval st a2; st).
+      -- apply E_Asgn. reflexivity.
+      -- rewrite (aeval_weakening l1 st a2 (aeval st a1) Hnot1).
+         rewrite (aeval_weakening l2 st a1 (aeval st a2) Hnot2).
+         apply t_update_permute. unfold not. intros contra.
+         apply Hneq. symmetry. apply contra.
+  - inversion H2; subst; clear H2.
+    inversion H5; subst; clear H5.
+    apply E_Seq with (st' := (l1 !-> aeval st a1; st)).
+    + apply E_Asgn. reflexivity.
+    + replace (l1 !-> aeval (l2 !-> aeval st a2; st) a1;
+                 l2 !-> aeval st a2; st)
+        with (l2 !-> aeval (l1 !-> aeval st a1; st) a2;
+              l1 !-> aeval st a1; st).
+      -- apply E_Asgn. reflexivity.
+      -- rewrite (aeval_weakening l1 st a2 (aeval st a1) Hnot1).
+         rewrite (aeval_weakening l2 st a1 (aeval st a2) Hnot2).
+         symmetry. apply t_update_permute. unfold not. intros contra.
+         apply Hneq. symmetry. apply contra.
+Qed.
 (** [] *)
 
 (** **** Exercise: 4 stars, standard, optional (for_while_equiv)
@@ -1855,31 +2068,52 @@ Definition capprox (c1 c2 : com) : Prop := forall (st st' : state),
 (** Find two programs [c3] and [c4] such that neither approximates
     the other. *)
 
-Definition c3 : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
-Definition c4 : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition c3 : com := <{X := 1}>.
+Definition c4 : com := <{X := 0}>.
 
 Theorem c3_c4_different : ~ capprox c3 c4 /\ ~ capprox c4 c3.
-Proof. (* FILL IN HERE *) Admitted.
-
+Proof.
+  split; unfold capprox; unfold not; intros H.
+  - unfold c3 in H. unfold c4 in H.
+    specialize (H  empty_st (X !->1)).
+    assert (H1 : empty_st =[ X := 1 ]=> (X !-> 1)). {apply E_Asgn. reflexivity. }
+    apply H in H1. inversion H1; subst. simpl in H5.
+    assert (contra : (X !-> 0) X = (X !-> 1) X). {rewrite H5. reflexivity. }
+    repeat (rewrite t_update_eq in contra). discriminate contra.
+  - unfold c4 in H. unfold c3 in H.
+    specialize (H  empty_st (X !->0)).
+    assert (H1 : empty_st =[ X := 0 ]=> (X !-> 0)). {apply E_Asgn. reflexivity. }
+    apply H in H1. inversion H1; subst. simpl in H5.
+    assert (contra : (X !-> 0) X = (X !-> 1) X). {rewrite H5. reflexivity. }
+    repeat (rewrite t_update_eq in contra). discriminate contra.
+Qed.
 (** Find a program [cmin] that approximates every other program. *)
 
-Definition cmin : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition cmin : com := <{ while true do skip end }>.
 
 Theorem cmin_minimal : forall c, capprox cmin c.
-Proof. (* FILL IN HERE *) Admitted.
-
+Proof.
+  unfold capprox. intros c st st' H.
+  unfold cmin in H.
+  remember <{ while true do skip end }> as loop eqn:Hloop.
+  induction H; inversion Hloop; subst.
+  - discriminate.
+  - inversion H0; subst.
+    apply IHceval2. reflexivity.
+Qed.
 (** Finally, find a non-trivial property which is preserved by
     program approximation (when going from left to right). *)
 
-Definition zprop (c : com) : Prop
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition zprop (c : com) : Prop :=
+  exists st st', st =[ c ]=> st'.
 
 Theorem zprop_preserving : forall c c',
   zprop c -> capprox c c' -> zprop c'.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  unfold zprop, capprox.
+  intros c c' [st [st' Hc]] H.
+  exists st, st'. apply H. apply Hc.
+Qed.
 (** [] *)
 
 (* 2026-01-07 13:33 *)
