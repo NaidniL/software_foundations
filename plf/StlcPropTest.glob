@@ -1,0 +1,385 @@
+DIGEST 511324dd43aee07c045bdffe85205f22
+FPLF.StlcPropTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:112 PLF.StlcProp <> <> lib
+ax 126:132 <> MISSING
+mod 149:153 <> Check
+R219:225 PLF.StlcPropTest <> MISSING defax
+R219:225 PLF.StlcPropTest <> MISSING defax
+R418:421 Corelib.Init.Datatypes <> Some constr
+R418:421 Corelib.Init.Datatypes <> Some constr
+R601:604 Corelib.Init.Datatypes <> None constr
+R601:604 Corelib.Init.Datatypes <> None constr
+R686:690 PLF.StlcPropTest Check <> mod
+R718:725 PLF.StlcProp <> <> lib
+R735:739 PLF.StlcPropTest Check <> mod
+def 743:751 <> Unnamed_thm
+R748:751 Corelib.Init.Logic <> True ind
+R931:948 PLF.StlcProp STLCProp progress' thm
+R965:976 PLF.Stlc STLC tm ind
+binder 961:961 <> t:3
+R984:995 PLF.Stlc STLC ty ind
+binder 980:980 <> T:4
+R1006:1023 PLF.Stlc STLC has_type ind
+R1027:1036 PLF.Maps <> empty def
+R1038:1049 PLF.Stlc STLC ty ind
+R1052:1052 PLF.StlcPropTest <> t:3 var
+R1054:1054 PLF.StlcPropTest <> T:4 var
+R1059:1060 Corelib.Init.Logic <> or ind
+R1087:1088 Corelib.Init.Logic <> ex ind
+R1090:1101 PLF.Stlc STLC tm ind
+R1113:1124 PLF.Stlc STLC tm ind
+binder 1108:1109 <> t':5
+R1129:1142 PLF.Stlc STLC step ind
+R1144:1144 PLF.StlcPropTest <> t:3 var
+R1146:1147 PLF.StlcPropTest <> t':5 var
+R1063:1077 PLF.Stlc STLC value ind
+R1079:1079 PLF.StlcPropTest <> t:3 var
+R931:948 PLF.StlcProp STLCProp progress' thm
+R965:976 PLF.Stlc STLC tm ind
+binder 961:961 <> t:6
+R984:995 PLF.Stlc STLC ty ind
+binder 980:980 <> T:7
+R1006:1023 PLF.Stlc STLC has_type ind
+R1027:1036 PLF.Maps <> empty def
+R1038:1049 PLF.Stlc STLC ty ind
+R1052:1052 PLF.StlcPropTest <> t:6 var
+R1054:1054 PLF.StlcPropTest <> T:7 var
+R1059:1060 Corelib.Init.Logic <> or ind
+R1087:1088 Corelib.Init.Logic <> ex ind
+R1090:1101 PLF.Stlc STLC tm ind
+R1113:1124 PLF.Stlc STLC tm ind
+binder 1108:1109 <> t':8
+R1129:1142 PLF.Stlc STLC step ind
+R1144:1144 PLF.StlcPropTest <> t:6 var
+R1146:1147 PLF.StlcPropTest <> t':8 var
+R1063:1077 PLF.Stlc STLC value ind
+R1079:1079 PLF.StlcPropTest <> t:6 var
+R1201:1218 PLF.StlcProp STLCProp progress' thm
+def 1221:1229 <> Unnamed_thm
+R1226:1229 Corelib.Init.Logic <> True ind
+R1479:1532 PLF.StlcProp STLCProp substitution_preserves_typing_from_typing_ind thm
+R1553:1568 PLF.Maps <> partial_map def
+R1570:1581 PLF.Stlc STLC ty ind
+binder 1545:1549 <> Gamma:9
+R1589:1601 Stdlib.Strings.String <> string ind
+binder 1585:1585 <> x:10
+R1612:1623 PLF.Stlc STLC ty ind
+binder 1608:1608 <> U:11
+R1633:1644 PLF.Stlc STLC tm ind
+binder 1627:1627 <> t:12
+binder 1629:1629 <> v:13
+R1652:1663 PLF.Stlc STLC ty ind
+binder 1648:1648 <> T:14
+R1674:1691 PLF.Stlc STLC has_type ind
+R1695:1705 PLF.Maps <> update def
+R1707:1718 PLF.Stlc STLC ty ind
+R1720:1724 PLF.StlcPropTest <> Gamma:9 var
+R1726:1726 PLF.StlcPropTest <> x:10 var
+R1728:1728 PLF.StlcPropTest <> U:11 var
+R1731:1731 PLF.StlcPropTest <> t:12 var
+R1733:1733 PLF.StlcPropTest <> T:14 var
+R1744:1761 PLF.Stlc STLC has_type ind
+R1765:1774 PLF.Maps <> empty def
+R1776:1787 PLF.Stlc STLC ty ind
+R1790:1790 PLF.StlcPropTest <> v:13 var
+R1792:1792 PLF.StlcPropTest <> U:11 var
+R1797:1814 PLF.Stlc STLC has_type ind
+R1816:1820 PLF.StlcPropTest <> Gamma:9 var
+R1823:1837 PLF.Stlc STLC subst def
+R1839:1839 PLF.StlcPropTest <> x:10 var
+R1841:1841 PLF.StlcPropTest <> v:13 var
+R1843:1843 PLF.StlcPropTest <> t:12 var
+R1846:1846 PLF.StlcPropTest <> T:14 var
+R1479:1532 PLF.StlcProp STLCProp substitution_preserves_typing_from_typing_ind thm
+R1553:1568 PLF.Maps <> partial_map def
+R1570:1581 PLF.Stlc STLC ty ind
+binder 1545:1549 <> Gamma:15
+R1589:1601 Stdlib.Strings.String <> string ind
+binder 1585:1585 <> x:16
+R1612:1623 PLF.Stlc STLC ty ind
+binder 1608:1608 <> U:17
+R1633:1644 PLF.Stlc STLC tm ind
+binder 1627:1627 <> t:18
+binder 1629:1629 <> v:19
+R1652:1663 PLF.Stlc STLC ty ind
+binder 1648:1648 <> T:20
+R1674:1691 PLF.Stlc STLC has_type ind
+R1695:1705 PLF.Maps <> update def
+R1707:1718 PLF.Stlc STLC ty ind
+R1720:1724 PLF.StlcPropTest <> Gamma:15 var
+R1726:1726 PLF.StlcPropTest <> x:16 var
+R1728:1728 PLF.StlcPropTest <> U:17 var
+R1731:1731 PLF.StlcPropTest <> t:18 var
+R1733:1733 PLF.StlcPropTest <> T:20 var
+R1744:1761 PLF.Stlc STLC has_type ind
+R1765:1774 PLF.Maps <> empty def
+R1776:1787 PLF.Stlc STLC ty ind
+R1790:1790 PLF.StlcPropTest <> v:19 var
+R1792:1792 PLF.StlcPropTest <> U:17 var
+R1797:1814 PLF.Stlc STLC has_type ind
+R1816:1820 PLF.StlcPropTest <> Gamma:15 var
+R1823:1837 PLF.Stlc STLC subst def
+R1839:1839 PLF.StlcPropTest <> x:16 var
+R1841:1841 PLF.StlcPropTest <> v:19 var
+R1843:1843 PLF.StlcPropTest <> t:18 var
+R1846:1846 PLF.StlcPropTest <> T:20 var
+R1898:1951 PLF.StlcProp STLCProp substitution_preserves_typing_from_typing_ind thm
+def 1954:1962 <> Unnamed_thm
+R1959:1962 Corelib.Init.Logic <> True ind
+R2172:2219 PLF.StlcProp STLCProp manual_grade_for_subject_expansion_stlc def
+R2385:2405 PLF.StlcProp STLCProp unique_types thm
+R2426:2442 PLF.Stlc STLC context def
+binder 2418:2422 <> Gamma:21
+R2450:2461 PLF.Stlc STLC tm ind
+binder 2446:2446 <> e:22
+R2475:2486 PLF.Stlc STLC ty ind
+binder 2468:2468 <> T:23
+binder 2470:2471 <> T':24
+R2494:2511 PLF.Stlc STLC has_type ind
+R2513:2517 PLF.StlcPropTest <> Gamma:21 var
+R2519:2519 PLF.StlcPropTest <> e:22 var
+R2521:2521 PLF.StlcPropTest <> T:23 var
+R2532:2549 PLF.Stlc STLC has_type ind
+R2551:2555 PLF.StlcPropTest <> Gamma:21 var
+R2557:2557 PLF.StlcPropTest <> e:22 var
+R2559:2560 PLF.StlcPropTest <> T':24 var
+R2566:2567 Corelib.Init.Logic <> eq ind
+R2569:2580 PLF.Stlc STLC ty ind
+R2582:2582 PLF.StlcPropTest <> T:23 var
+R2584:2585 PLF.StlcPropTest <> T':24 var
+R2385:2405 PLF.StlcProp STLCProp unique_types thm
+R2426:2442 PLF.Stlc STLC context def
+binder 2418:2422 <> Gamma:25
+R2450:2461 PLF.Stlc STLC tm ind
+binder 2446:2446 <> e:26
+R2475:2486 PLF.Stlc STLC ty ind
+binder 2468:2468 <> T:27
+binder 2470:2471 <> T':28
+R2494:2511 PLF.Stlc STLC has_type ind
+R2513:2517 PLF.StlcPropTest <> Gamma:25 var
+R2519:2519 PLF.StlcPropTest <> e:26 var
+R2521:2521 PLF.StlcPropTest <> T:27 var
+R2532:2549 PLF.Stlc STLC has_type ind
+R2551:2555 PLF.StlcPropTest <> Gamma:25 var
+R2557:2557 PLF.StlcPropTest <> e:26 var
+R2559:2560 PLF.StlcPropTest <> T':28 var
+R2566:2567 Corelib.Init.Logic <> eq ind
+R2569:2580 PLF.Stlc STLC ty ind
+R2582:2582 PLF.StlcPropTest <> T:27 var
+R2584:2585 PLF.StlcPropTest <> T':28 var
+R2637:2657 PLF.StlcProp STLCProp unique_types thm
+def 2660:2668 <> Unnamed_thm
+R2665:2668 Corelib.Init.Logic <> True ind
+R2840:2863 PLF.StlcProp STLCProp free_in_context prfax
+R2880:2892 Stdlib.Strings.String <> string ind
+binder 2876:2876 <> x:29
+R2900:2911 PLF.Stlc STLC tm ind
+binder 2896:2896 <> t:30
+R2919:2930 PLF.Stlc STLC ty ind
+binder 2915:2915 <> T:31
+R2945:2961 PLF.Stlc STLC context def
+binder 2937:2941 <> Gamma:32
+R2969:2992 PLF.StlcProp STLCProp appears_free_in ind
+R2994:2994 PLF.StlcPropTest <> x:29 var
+R2996:2996 PLF.StlcPropTest <> t:30 var
+R3007:3024 PLF.Stlc STLC has_type ind
+R3026:3030 PLF.StlcPropTest <> Gamma:32 var
+R3032:3032 PLF.StlcPropTest <> t:30 var
+R3034:3034 PLF.StlcPropTest <> T:31 var
+R3040:3041 Corelib.Init.Logic <> ex ind
+R3043:3054 PLF.Stlc STLC ty ind
+R3069:3080 PLF.Stlc STLC ty ind
+binder 3064:3065 <> T':33
+R3090:3091 Corelib.Init.Logic <> eq ind
+R3094:3099 Corelib.Init.Datatypes <> option ind
+R3101:3112 PLF.Stlc STLC ty ind
+R3116:3120 PLF.StlcPropTest <> Gamma:32 var
+R3122:3122 PLF.StlcPropTest <> x:29 var
+R3127:3130 Corelib.Init.Datatypes <> Some constr
+R3132:3143 PLF.Stlc STLC ty ind
+R3145:3146 PLF.StlcPropTest <> T':33 var
+R2840:2863 PLF.StlcProp STLCProp free_in_context prfax
+R2880:2892 Stdlib.Strings.String <> string ind
+binder 2876:2876 <> x:34
+R2900:2911 PLF.Stlc STLC tm ind
+binder 2896:2896 <> t:35
+R2919:2930 PLF.Stlc STLC ty ind
+binder 2915:2915 <> T:36
+R2945:2961 PLF.Stlc STLC context def
+binder 2937:2941 <> Gamma:37
+R2969:2992 PLF.StlcProp STLCProp appears_free_in ind
+R2994:2994 PLF.StlcPropTest <> x:34 var
+R2996:2996 PLF.StlcPropTest <> t:35 var
+R3007:3024 PLF.Stlc STLC has_type ind
+R3026:3030 PLF.StlcPropTest <> Gamma:37 var
+R3032:3032 PLF.StlcPropTest <> t:35 var
+R3034:3034 PLF.StlcPropTest <> T:36 var
+R3040:3041 Corelib.Init.Logic <> ex ind
+R3043:3054 PLF.Stlc STLC ty ind
+R3069:3080 PLF.Stlc STLC ty ind
+binder 3064:3065 <> T':38
+R3090:3091 Corelib.Init.Logic <> eq ind
+R3094:3099 Corelib.Init.Datatypes <> option ind
+R3101:3112 PLF.Stlc STLC ty ind
+R3116:3120 PLF.StlcPropTest <> Gamma:37 var
+R3122:3122 PLF.StlcPropTest <> x:34 var
+R3127:3130 Corelib.Init.Datatypes <> Some constr
+R3132:3143 PLF.Stlc STLC ty ind
+R3145:3146 PLF.StlcPropTest <> T':38 var
+R3200:3223 PLF.StlcProp STLCProp free_in_context prfax
+def 3226:3234 <> Unnamed_thm
+R3231:3234 Corelib.Init.Logic <> True ind
+R3430:3470 PLF.StlcProp STLCProp manual_grade_for_stlc_variation1 def
+R3666:3706 PLF.StlcProp STLCProp manual_grade_for_stlc_variation2 def
+R3902:3942 PLF.StlcProp STLCProp manual_grade_for_stlc_variation3 def
+R4106:4120 PLF.StlcProp STLCArith subst prfax
+R4137:4149 Stdlib.Strings.String <> string ind
+R4157:4168 PLF.StlcProp STLCArith tm ind
+R4176:4187 PLF.StlcProp STLCArith tm ind
+R4192:4203 PLF.StlcProp STLCArith tm ind
+R4106:4120 PLF.StlcProp STLCArith subst prfax
+R4137:4149 Stdlib.Strings.String <> string ind
+R4157:4168 PLF.StlcProp STLCArith tm ind
+R4176:4187 PLF.StlcProp STLCArith tm ind
+R4192:4203 PLF.StlcProp STLCArith tm ind
+R4255:4269 PLF.StlcProp STLCArith subst prfax
+def 4272:4280 <> Unnamed_thm
+R4277:4280 Corelib.Init.Logic <> True ind
+R4451:4469 PLF.StlcProp STLCArith weakening prfax
+R4497:4512 PLF.Maps <> partial_map def
+R4514:4525 PLF.StlcProp STLCArith ty ind
+binder 4482:4486 <> Gamma:39
+binder 4488:4493 <> Gamma':40
+R4536:4547 PLF.StlcProp STLCArith tm ind
+binder 4532:4532 <> t:41
+R4555:4566 PLF.StlcProp STLCArith ty ind
+binder 4551:4551 <> T:42
+R4578:4592 PLF.Maps <> includedin def
+R4594:4605 PLF.StlcProp STLCArith ty ind
+R4607:4611 PLF.StlcPropTest <> Gamma:39 var
+R4613:4618 PLF.StlcPropTest <> Gamma':40 var
+R4629:4646 PLF.StlcProp STLCArith has_type ind
+R4648:4652 PLF.StlcPropTest <> Gamma:39 var
+R4654:4654 PLF.StlcPropTest <> t:41 var
+R4656:4656 PLF.StlcPropTest <> T:42 var
+R4661:4678 PLF.StlcProp STLCArith has_type ind
+R4680:4685 PLF.StlcPropTest <> Gamma':40 var
+R4687:4687 PLF.StlcPropTest <> t:41 var
+R4689:4689 PLF.StlcPropTest <> T:42 var
+R4451:4469 PLF.StlcProp STLCArith weakening prfax
+R4497:4512 PLF.Maps <> partial_map def
+R4514:4525 PLF.StlcProp STLCArith ty ind
+binder 4482:4486 <> Gamma:43
+binder 4488:4493 <> Gamma':44
+R4536:4547 PLF.StlcProp STLCArith tm ind
+binder 4532:4532 <> t:45
+R4555:4566 PLF.StlcProp STLCArith ty ind
+binder 4551:4551 <> T:46
+R4578:4592 PLF.Maps <> includedin def
+R4594:4605 PLF.StlcProp STLCArith ty ind
+R4607:4611 PLF.StlcPropTest <> Gamma:43 var
+R4613:4618 PLF.StlcPropTest <> Gamma':44 var
+R4629:4646 PLF.StlcProp STLCArith has_type ind
+R4648:4652 PLF.StlcPropTest <> Gamma:43 var
+R4654:4654 PLF.StlcPropTest <> t:45 var
+R4656:4656 PLF.StlcPropTest <> T:46 var
+R4661:4678 PLF.StlcProp STLCArith has_type ind
+R4680:4685 PLF.StlcPropTest <> Gamma':44 var
+R4687:4687 PLF.StlcPropTest <> t:45 var
+R4689:4689 PLF.StlcPropTest <> T:46 var
+R4741:4759 PLF.StlcProp STLCArith weakening prfax
+def 4762:4770 <> Unnamed_thm
+R4767:4770 Corelib.Init.Logic <> True ind
+R4947:4968 PLF.StlcProp STLCArith preservation prfax
+R4988:4999 PLF.StlcProp STLCArith tm ind
+binder 4981:4981 <> t:47
+binder 4983:4984 <> t':48
+R5007:5018 PLF.StlcProp STLCArith ty ind
+binder 5003:5003 <> T:49
+R5029:5046 PLF.StlcProp STLCArith has_type ind
+R5050:5059 PLF.Maps <> empty def
+R5061:5072 PLF.StlcProp STLCArith ty ind
+R5075:5075 PLF.StlcPropTest <> t:47 var
+R5077:5077 PLF.StlcPropTest <> T:49 var
+R5088:5101 PLF.StlcProp STLCArith step ind
+R5103:5103 PLF.StlcPropTest <> t:47 var
+R5105:5106 PLF.StlcPropTest <> t':48 var
+R5111:5128 PLF.StlcProp STLCArith has_type ind
+R5132:5141 PLF.Maps <> empty def
+R5143:5154 PLF.StlcProp STLCArith ty ind
+R5157:5158 PLF.StlcPropTest <> t':48 var
+R5160:5160 PLF.StlcPropTest <> T:49 var
+R4947:4968 PLF.StlcProp STLCArith preservation prfax
+R4988:4999 PLF.StlcProp STLCArith tm ind
+binder 4981:4981 <> t:50
+binder 4983:4984 <> t':51
+R5007:5018 PLF.StlcProp STLCArith ty ind
+binder 5003:5003 <> T:52
+R5029:5046 PLF.StlcProp STLCArith has_type ind
+R5050:5059 PLF.Maps <> empty def
+R5061:5072 PLF.StlcProp STLCArith ty ind
+R5075:5075 PLF.StlcPropTest <> t:50 var
+R5077:5077 PLF.StlcPropTest <> T:52 var
+R5088:5101 PLF.StlcProp STLCArith step ind
+R5103:5103 PLF.StlcPropTest <> t:50 var
+R5105:5106 PLF.StlcPropTest <> t':51 var
+R5111:5128 PLF.StlcProp STLCArith has_type ind
+R5132:5141 PLF.Maps <> empty def
+R5143:5154 PLF.StlcProp STLCArith ty ind
+R5157:5158 PLF.StlcPropTest <> t':51 var
+R5160:5160 PLF.StlcPropTest <> T:52 var
+R5212:5233 PLF.StlcProp STLCArith preservation prfax
+def 5236:5244 <> Unnamed_thm
+R5241:5244 Corelib.Init.Logic <> True ind
+R5413:5430 PLF.StlcProp STLCArith progress prfax
+R5447:5458 PLF.StlcProp STLCArith tm ind
+binder 5443:5443 <> t:53
+R5466:5477 PLF.StlcProp STLCArith ty ind
+binder 5462:5462 <> T:54
+R5488:5505 PLF.StlcProp STLCArith has_type ind
+R5509:5518 PLF.Maps <> empty def
+R5520:5531 PLF.StlcProp STLCArith ty ind
+R5534:5534 PLF.StlcPropTest <> t:53 var
+R5536:5536 PLF.StlcPropTest <> T:54 var
+R5541:5542 Corelib.Init.Logic <> or ind
+R5569:5570 Corelib.Init.Logic <> ex ind
+R5572:5583 PLF.StlcProp STLCArith tm ind
+R5595:5606 PLF.StlcProp STLCArith tm ind
+binder 5590:5591 <> t':55
+R5611:5624 PLF.StlcProp STLCArith step ind
+R5626:5626 PLF.StlcPropTest <> t:53 var
+R5628:5629 PLF.StlcPropTest <> t':55 var
+R5545:5559 PLF.StlcProp STLCArith value ind
+R5561:5561 PLF.StlcPropTest <> t:53 var
+R5413:5430 PLF.StlcProp STLCArith progress prfax
+R5447:5458 PLF.StlcProp STLCArith tm ind
+binder 5443:5443 <> t:56
+R5466:5477 PLF.StlcProp STLCArith ty ind
+binder 5462:5462 <> T:57
+R5488:5505 PLF.StlcProp STLCArith has_type ind
+R5509:5518 PLF.Maps <> empty def
+R5520:5531 PLF.StlcProp STLCArith ty ind
+R5534:5534 PLF.StlcPropTest <> t:56 var
+R5536:5536 PLF.StlcPropTest <> T:57 var
+R5541:5542 Corelib.Init.Logic <> or ind
+R5569:5570 Corelib.Init.Logic <> ex ind
+R5572:5583 PLF.StlcProp STLCArith tm ind
+R5595:5606 PLF.StlcProp STLCArith tm ind
+binder 5590:5591 <> t':58
+R5611:5624 PLF.StlcProp STLCArith step ind
+R5626:5626 PLF.StlcPropTest <> t:56 var
+R5628:5629 PLF.StlcPropTest <> t':58 var
+R5545:5559 PLF.StlcProp STLCArith value ind
+R5561:5561 PLF.StlcPropTest <> t:56 var
+R5683:5700 PLF.StlcProp STLCArith progress prfax
+def 5703:5711 <> Unnamed_thm
+R5708:5711 Corelib.Init.Logic <> True ind
+R6743:6763 PLF.StlcProp STLCProp unique_types thm
+R6839:6862 PLF.StlcProp STLCProp free_in_context prfax
+R7115:7129 PLF.StlcProp STLCArith subst prfax
+R7200:7218 PLF.StlcProp STLCArith weakening prfax
+R7292:7313 PLF.StlcProp STLCArith preservation prfax
+R7383:7400 PLF.StlcProp STLCArith progress prfax
+R7520:7537 PLF.StlcProp STLCProp progress' thm
+R7643:7696 PLF.StlcProp STLCProp substitution_preserves_typing_from_typing_ind thm

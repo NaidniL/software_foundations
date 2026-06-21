@@ -1,0 +1,1022 @@
+DIGEST 2c024f05b0e2333a919ac9a499fda438
+FPLF.HoareTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:109 PLF.Hoare <> <> lib
+ax 123:129 <> MISSING
+mod 146:150 <> Check
+R216:222 PLF.HoareTest <> MISSING defax
+R216:222 PLF.HoareTest <> MISSING defax
+R415:418 Corelib.Init.Datatypes <> Some constr
+R415:418 Corelib.Init.Datatypes <> Some constr
+R598:601 Corelib.Init.Datatypes <> None constr
+R598:601 Corelib.Init.Datatypes <> None constr
+R683:687 PLF.HoareTest Check <> mod
+R715:719 PLF.Hoare <> <> lib
+R729:733 PLF.HoareTest Check <> mod
+def 737:745 <> Unnamed_thm
+R742:745 PLF.Hoare <> :::'True' not
+R897:911 PLF.Hoare <> hoare_post_true thm
+R930:938 PLF.Hoare <> Assertion def
+binder 924:924 <> P:3
+binder 926:926 <> Q:4
+R946:948 PLF.Imp <> com ind
+binder 942:942 <> c:5
+R968:972 PLF.Imp <> state def
+binder 963:964 <> st:6
+R975:975 PLF.HoareTest <> Q:4 var
+R977:978 PLF.HoareTest <> st:6 var
+R983:1000 PLF.Hoare <> valid_hoare_triple def
+R1002:1002 PLF.HoareTest <> P:3 var
+R1004:1004 PLF.HoareTest <> c:5 var
+R1006:1006 PLF.HoareTest <> Q:4 var
+R897:911 PLF.Hoare <> hoare_post_true thm
+R930:938 PLF.Hoare <> Assertion def
+binder 924:924 <> P:7
+binder 926:926 <> Q:8
+R946:948 PLF.Imp <> com ind
+binder 942:942 <> c:9
+R968:972 PLF.Imp <> state def
+binder 963:964 <> st:10
+R975:975 PLF.HoareTest <> Q:8 var
+R977:978 PLF.HoareTest <> st:10 var
+R983:1000 PLF.Hoare <> valid_hoare_triple def
+R1002:1002 PLF.HoareTest <> P:7 var
+R1004:1004 PLF.HoareTest <> c:9 var
+R1006:1006 PLF.HoareTest <> Q:8 var
+R1058:1072 PLF.Hoare <> hoare_post_true thm
+def 1075:1083 <> Unnamed_thm
+R1080:1083 PLF.Hoare <> :::'True' not
+R1248:1263 PLF.Hoare <> hoare_asgn_wrong thm
+R1269:1270 Corelib.Init.Logic <> ex ind
+R1272:1275 PLF.Imp <> aexp ind
+R1289:1292 PLF.Imp <> aexp ind
+binder 1285:1285 <> a:11
+R1301:1303 Corelib.Init.Logic <> not def
+R1312:1329 PLF.Hoare <> valid_hoare_triple def
+R1340:1344 PLF.Imp <> state def
+R1349:1352 PLF.Hoare <> :::'True' not
+R1365:1369 PLF.Imp <> CAsgn constr
+R1371:1371 PLF.Imp <> X def
+R1373:1373 PLF.HoareTest <> a:11 var
+R1395:1399 PLF.Imp <> state def
+binder 1390:1391 <> st:12
+R1415:1416 Corelib.Init.Logic <> eq ind
+R1418:1420 Corelib.Init.Datatypes <> nat ind
+R1447:1450 PLF.Hoare <> Aexp def
+R1424:1435 PLF.Hoare <> Aexp_of_aexp def
+R1438:1440 PLF.Imp <> AId constr
+R1442:1442 PLF.Imp <> X def
+R1453:1454 PLF.HoareTest <> st:12 var
+R1488:1491 PLF.Hoare <> Aexp def
+R1471:1482 PLF.Hoare <> Aexp_of_aexp def
+R1484:1484 PLF.HoareTest <> a:11 var
+R1494:1495 PLF.HoareTest <> st:12 var
+R1248:1263 PLF.Hoare <> hoare_asgn_wrong thm
+R1269:1270 Corelib.Init.Logic <> ex ind
+R1272:1275 PLF.Imp <> aexp ind
+R1289:1292 PLF.Imp <> aexp ind
+binder 1285:1285 <> a:13
+R1301:1303 Corelib.Init.Logic <> not def
+R1312:1329 PLF.Hoare <> valid_hoare_triple def
+R1340:1344 PLF.Imp <> state def
+R1349:1352 PLF.Hoare <> :::'True' not
+R1365:1369 PLF.Imp <> CAsgn constr
+R1371:1371 PLF.Imp <> X def
+R1373:1373 PLF.HoareTest <> a:13 var
+R1395:1399 PLF.Imp <> state def
+binder 1390:1391 <> st:14
+R1415:1416 Corelib.Init.Logic <> eq ind
+R1418:1420 Corelib.Init.Datatypes <> nat ind
+R1447:1450 PLF.Hoare <> Aexp def
+R1424:1435 PLF.Hoare <> Aexp_of_aexp def
+R1438:1440 PLF.Imp <> AId constr
+R1442:1442 PLF.Imp <> X def
+R1453:1454 PLF.HoareTest <> st:14 var
+R1488:1491 PLF.Hoare <> Aexp def
+R1471:1482 PLF.Hoare <> Aexp_of_aexp def
+R1484:1484 PLF.HoareTest <> a:13 var
+R1494:1495 PLF.HoareTest <> st:14 var
+R1551:1566 PLF.Hoare <> hoare_asgn_wrong thm
+def 1569:1577 <> Unnamed_thm
+R1574:1577 PLF.Hoare <> :::'True' not
+R1749:1766 PLF.Hoare <> assertion_sub_ex1' ex
+R1771:1788 PLF.Hoare <> valid_hoare_triple def
+R1803:1807 PLF.Imp <> state def
+binder 1798:1799 <> st:15
+R1816:1817 Corelib.Init.Peano <> le ind
+R1844:1847 PLF.Hoare <> Aexp def
+R1821:1832 PLF.Hoare <> Aexp_of_aexp def
+R1835:1837 PLF.Imp <> AId constr
+R1839:1839 PLF.Imp <> X def
+R1850:1851 PLF.HoareTest <> st:15 var
+R1872:1875 PLF.Hoare <> Aexp def
+R1856:1866 PLF.Hoare <> Aexp_of_nat def
+R1878:1879 PLF.HoareTest <> st:15 var
+R1887:1891 PLF.Imp <> CAsgn constr
+R1893:1893 PLF.Imp <> X def
+R1896:1900 PLF.Imp <> AMult constr
+R1903:1906 PLF.Imp <> ANum constr
+R1912:1914 PLF.Imp <> AId constr
+R1916:1916 PLF.Imp <> X def
+R1934:1938 PLF.Imp <> state def
+binder 1929:1930 <> st:16
+R1947:1948 Corelib.Init.Peano <> le ind
+R1975:1978 PLF.Hoare <> Aexp def
+R1952:1963 PLF.Hoare <> Aexp_of_aexp def
+R1966:1968 PLF.Imp <> AId constr
+R1970:1970 PLF.Imp <> X def
+R1981:1982 PLF.HoareTest <> st:16 var
+R2004:2007 PLF.Hoare <> Aexp def
+R1987:1997 PLF.Hoare <> Aexp_of_nat def
+R2010:2011 PLF.HoareTest <> st:16 var
+R1749:1766 PLF.Hoare <> assertion_sub_ex1' ex
+R1771:1788 PLF.Hoare <> valid_hoare_triple def
+R1803:1807 PLF.Imp <> state def
+binder 1798:1799 <> st:17
+R1816:1817 Corelib.Init.Peano <> le ind
+R1844:1847 PLF.Hoare <> Aexp def
+R1821:1832 PLF.Hoare <> Aexp_of_aexp def
+R1835:1837 PLF.Imp <> AId constr
+R1839:1839 PLF.Imp <> X def
+R1850:1851 PLF.HoareTest <> st:17 var
+R1872:1875 PLF.Hoare <> Aexp def
+R1856:1866 PLF.Hoare <> Aexp_of_nat def
+R1878:1879 PLF.HoareTest <> st:17 var
+R1887:1891 PLF.Imp <> CAsgn constr
+R1893:1893 PLF.Imp <> X def
+R1896:1900 PLF.Imp <> AMult constr
+R1903:1906 PLF.Imp <> ANum constr
+R1912:1914 PLF.Imp <> AId constr
+R1916:1916 PLF.Imp <> X def
+R1934:1938 PLF.Imp <> state def
+binder 1929:1930 <> st:18
+R1947:1948 Corelib.Init.Peano <> le ind
+R1975:1978 PLF.Hoare <> Aexp def
+R1952:1963 PLF.Hoare <> Aexp_of_aexp def
+R1966:1968 PLF.Imp <> AId constr
+R1970:1970 PLF.Imp <> X def
+R1981:1982 PLF.HoareTest <> st:18 var
+R2004:2007 PLF.Hoare <> Aexp def
+R1987:1997 PLF.Hoare <> Aexp_of_nat def
+R2010:2011 PLF.HoareTest <> st:18 var
+R2065:2082 PLF.Hoare <> assertion_sub_ex1' ex
+def 2085:2093 <> Unnamed_thm
+R2090:2093 PLF.Hoare <> :::'True' not
+R2179:2196 PLF.Hoare <> assertion_sub_ex2' ex
+R2201:2218 PLF.Hoare <> valid_hoare_triple def
+R2233:2237 PLF.Imp <> state def
+binder 2228:2229 <> st:19
+R2246:2248 Corelib.Init.Logic <> and ind
+R2499:2507 PLF.Hoare <> Assertion def
+R2401:2405 PLF.Imp <> state def
+binder 2395:2397 <> st0:20
+R2419:2420 Corelib.Init.Peano <> le ind
+R2440:2443 PLF.Hoare <> Aexp def
+R2424:2434 PLF.Hoare <> Aexp_of_nat def
+R2446:2448 PLF.HoareTest <> st0:20 var
+R2469:2472 PLF.Hoare <> Aexp def
+R2453:2463 PLF.Hoare <> Aexp_of_nat def
+R2475:2477 PLF.HoareTest <> st0:20 var
+R2510:2511 PLF.HoareTest <> st:19 var
+R2367:2375 PLF.Hoare <> Assertion def
+R2269:2273 PLF.Imp <> state def
+binder 2263:2265 <> st0:21
+R2287:2288 Corelib.Init.Peano <> le ind
+R2308:2311 PLF.Hoare <> Aexp def
+R2292:2302 PLF.Hoare <> Aexp_of_nat def
+R2314:2316 PLF.HoareTest <> st0:21 var
+R2337:2340 PLF.Hoare <> Aexp def
+R2321:2331 PLF.Hoare <> Aexp_of_nat def
+R2343:2345 PLF.HoareTest <> st0:21 var
+R2378:2379 PLF.HoareTest <> st:19 var
+R2519:2523 PLF.Imp <> CAsgn constr
+R2525:2525 PLF.Imp <> X def
+R2528:2531 PLF.Imp <> ANum constr
+R2550:2554 PLF.Imp <> state def
+binder 2545:2546 <> st:22
+R2563:2565 Corelib.Init.Logic <> and ind
+R2830:2838 PLF.Hoare <> Assertion def
+R2725:2729 PLF.Imp <> state def
+binder 2719:2721 <> st0:23
+R2743:2744 Corelib.Init.Peano <> le ind
+R2771:2774 PLF.Hoare <> Aexp def
+R2748:2759 PLF.Hoare <> Aexp_of_aexp def
+R2762:2764 PLF.Imp <> AId constr
+R2766:2766 PLF.Imp <> X def
+R2777:2779 PLF.HoareTest <> st0:23 var
+R2800:2803 PLF.Hoare <> Aexp def
+R2784:2794 PLF.Hoare <> Aexp_of_nat def
+R2806:2808 PLF.HoareTest <> st0:23 var
+R2841:2842 PLF.HoareTest <> st:22 var
+R2691:2699 PLF.Hoare <> Assertion def
+R2586:2590 PLF.Imp <> state def
+binder 2580:2582 <> st0:24
+R2604:2605 Corelib.Init.Peano <> le ind
+R2625:2628 PLF.Hoare <> Aexp def
+R2609:2619 PLF.Hoare <> Aexp_of_nat def
+R2631:2633 PLF.HoareTest <> st0:24 var
+R2661:2664 PLF.Hoare <> Aexp def
+R2638:2649 PLF.Hoare <> Aexp_of_aexp def
+R2652:2654 PLF.Imp <> AId constr
+R2656:2656 PLF.Imp <> X def
+R2667:2669 PLF.HoareTest <> st0:24 var
+R2702:2703 PLF.HoareTest <> st:22 var
+R2179:2196 PLF.Hoare <> assertion_sub_ex2' ex
+R2201:2218 PLF.Hoare <> valid_hoare_triple def
+R2233:2237 PLF.Imp <> state def
+binder 2228:2229 <> st:25
+R2246:2248 Corelib.Init.Logic <> and ind
+R2499:2507 PLF.Hoare <> Assertion def
+R2401:2405 PLF.Imp <> state def
+binder 2395:2397 <> st0:26
+R2419:2420 Corelib.Init.Peano <> le ind
+R2440:2443 PLF.Hoare <> Aexp def
+R2424:2434 PLF.Hoare <> Aexp_of_nat def
+R2446:2448 PLF.HoareTest <> st0:26 var
+R2469:2472 PLF.Hoare <> Aexp def
+R2453:2463 PLF.Hoare <> Aexp_of_nat def
+R2475:2477 PLF.HoareTest <> st0:26 var
+R2510:2511 PLF.HoareTest <> st:25 var
+R2367:2375 PLF.Hoare <> Assertion def
+R2269:2273 PLF.Imp <> state def
+binder 2263:2265 <> st0:27
+R2287:2288 Corelib.Init.Peano <> le ind
+R2308:2311 PLF.Hoare <> Aexp def
+R2292:2302 PLF.Hoare <> Aexp_of_nat def
+R2314:2316 PLF.HoareTest <> st0:27 var
+R2337:2340 PLF.Hoare <> Aexp def
+R2321:2331 PLF.Hoare <> Aexp_of_nat def
+R2343:2345 PLF.HoareTest <> st0:27 var
+R2378:2379 PLF.HoareTest <> st:25 var
+R2519:2523 PLF.Imp <> CAsgn constr
+R2525:2525 PLF.Imp <> X def
+R2528:2531 PLF.Imp <> ANum constr
+R2550:2554 PLF.Imp <> state def
+binder 2545:2546 <> st:28
+R2563:2565 Corelib.Init.Logic <> and ind
+R2830:2838 PLF.Hoare <> Assertion def
+R2725:2729 PLF.Imp <> state def
+binder 2719:2721 <> st0:29
+R2743:2744 Corelib.Init.Peano <> le ind
+R2771:2774 PLF.Hoare <> Aexp def
+R2748:2759 PLF.Hoare <> Aexp_of_aexp def
+R2762:2764 PLF.Imp <> AId constr
+R2766:2766 PLF.Imp <> X def
+R2777:2779 PLF.HoareTest <> st0:29 var
+R2800:2803 PLF.Hoare <> Aexp def
+R2784:2794 PLF.Hoare <> Aexp_of_nat def
+R2806:2808 PLF.HoareTest <> st0:29 var
+R2841:2842 PLF.HoareTest <> st:28 var
+R2691:2699 PLF.Hoare <> Assertion def
+R2586:2590 PLF.Imp <> state def
+binder 2580:2582 <> st0:30
+R2604:2605 Corelib.Init.Peano <> le ind
+R2625:2628 PLF.Hoare <> Aexp def
+R2609:2619 PLF.Hoare <> Aexp_of_nat def
+R2631:2633 PLF.HoareTest <> st0:30 var
+R2661:2664 PLF.Hoare <> Aexp def
+R2638:2649 PLF.Hoare <> Aexp_of_aexp def
+R2652:2654 PLF.Imp <> AId constr
+R2656:2656 PLF.Imp <> X def
+R2667:2669 PLF.HoareTest <> st0:30 var
+R2702:2703 PLF.HoareTest <> st:28 var
+R2896:2913 PLF.Hoare <> assertion_sub_ex2' ex
+def 2916:2924 <> Unnamed_thm
+R2921:2924 PLF.Hoare <> :::'True' not
+R3095:3113 PLF.Hoare <> hoare_asgn_example4 ex
+R3118:3135 PLF.Hoare <> valid_hoare_triple def
+R3146:3150 PLF.Imp <> state def
+R3155:3158 PLF.Hoare <> :::'True' not
+R3165:3168 PLF.Imp <> CSeq constr
+R3171:3175 PLF.Imp <> CAsgn constr
+R3177:3177 PLF.Imp <> X def
+R3180:3183 PLF.Imp <> ANum constr
+R3190:3194 PLF.Imp <> CAsgn constr
+R3196:3196 PLF.Imp <> Y def
+R3199:3202 PLF.Imp <> ANum constr
+R3222:3226 PLF.Imp <> state def
+binder 3217:3218 <> st:31
+R3235:3237 Corelib.Init.Logic <> and ind
+R3534:3542 PLF.Hoare <> Assertion def
+R3413:3417 PLF.Imp <> state def
+binder 3407:3409 <> st0:32
+R3432:3433 Corelib.Init.Logic <> eq ind
+R3435:3437 Corelib.Init.Datatypes <> nat ind
+R3464:3467 PLF.Hoare <> Aexp def
+R3441:3452 PLF.Hoare <> Aexp_of_aexp def
+R3455:3457 PLF.Imp <> AId constr
+R3459:3459 PLF.Imp <> Y def
+R3470:3472 PLF.HoareTest <> st0:32 var
+R3504:3507 PLF.Hoare <> Aexp def
+R3488:3498 PLF.Hoare <> Aexp_of_nat def
+R3510:3512 PLF.HoareTest <> st0:32 var
+R3545:3546 PLF.HoareTest <> st:31 var
+R3379:3387 PLF.Hoare <> Assertion def
+R3258:3262 PLF.Imp <> state def
+binder 3252:3254 <> st0:33
+R3277:3278 Corelib.Init.Logic <> eq ind
+R3280:3282 Corelib.Init.Datatypes <> nat ind
+R3309:3312 PLF.Hoare <> Aexp def
+R3286:3297 PLF.Hoare <> Aexp_of_aexp def
+R3300:3302 PLF.Imp <> AId constr
+R3304:3304 PLF.Imp <> X def
+R3315:3317 PLF.HoareTest <> st0:33 var
+R3349:3352 PLF.Hoare <> Aexp def
+R3333:3343 PLF.Hoare <> Aexp_of_nat def
+R3355:3357 PLF.HoareTest <> st0:33 var
+R3390:3391 PLF.HoareTest <> st:31 var
+R3095:3113 PLF.Hoare <> hoare_asgn_example4 ex
+R3118:3135 PLF.Hoare <> valid_hoare_triple def
+R3146:3150 PLF.Imp <> state def
+R3155:3158 PLF.Hoare <> :::'True' not
+R3165:3168 PLF.Imp <> CSeq constr
+R3171:3175 PLF.Imp <> CAsgn constr
+R3177:3177 PLF.Imp <> X def
+R3180:3183 PLF.Imp <> ANum constr
+R3190:3194 PLF.Imp <> CAsgn constr
+R3196:3196 PLF.Imp <> Y def
+R3199:3202 PLF.Imp <> ANum constr
+R3222:3226 PLF.Imp <> state def
+binder 3217:3218 <> st:34
+R3235:3237 Corelib.Init.Logic <> and ind
+R3534:3542 PLF.Hoare <> Assertion def
+R3413:3417 PLF.Imp <> state def
+binder 3407:3409 <> st0:35
+R3432:3433 Corelib.Init.Logic <> eq ind
+R3435:3437 Corelib.Init.Datatypes <> nat ind
+R3464:3467 PLF.Hoare <> Aexp def
+R3441:3452 PLF.Hoare <> Aexp_of_aexp def
+R3455:3457 PLF.Imp <> AId constr
+R3459:3459 PLF.Imp <> Y def
+R3470:3472 PLF.HoareTest <> st0:35 var
+R3504:3507 PLF.Hoare <> Aexp def
+R3488:3498 PLF.Hoare <> Aexp_of_nat def
+R3510:3512 PLF.HoareTest <> st0:35 var
+R3545:3546 PLF.HoareTest <> st:34 var
+R3379:3387 PLF.Hoare <> Assertion def
+R3258:3262 PLF.Imp <> state def
+binder 3252:3254 <> st0:36
+R3277:3278 Corelib.Init.Logic <> eq ind
+R3280:3282 Corelib.Init.Datatypes <> nat ind
+R3309:3312 PLF.Hoare <> Aexp def
+R3286:3297 PLF.Hoare <> Aexp_of_aexp def
+R3300:3302 PLF.Imp <> AId constr
+R3304:3304 PLF.Imp <> X def
+R3315:3317 PLF.HoareTest <> st0:36 var
+R3349:3352 PLF.Hoare <> Aexp def
+R3333:3343 PLF.Hoare <> Aexp_of_nat def
+R3355:3357 PLF.HoareTest <> st0:36 var
+R3390:3391 PLF.HoareTest <> st:34 var
+R3600:3618 PLF.Hoare <> hoare_asgn_example4 ex
+def 3621:3629 <> Unnamed_thm
+R3626:3629 PLF.Hoare <> :::'True' not
+R3788:3800 PLF.Hoare <> swap_exercise thm
+R3805:3822 PLF.Hoare <> valid_hoare_triple def
+R3837:3841 PLF.Imp <> state def
+binder 3832:3833 <> st:37
+R3850:3851 Corelib.Init.Peano <> le ind
+R3878:3881 PLF.Hoare <> Aexp def
+R3855:3866 PLF.Hoare <> Aexp_of_aexp def
+R3869:3871 PLF.Imp <> AId constr
+R3873:3873 PLF.Imp <> X def
+R3884:3885 PLF.HoareTest <> st:37 var
+R3913:3916 PLF.Hoare <> Aexp def
+R3890:3901 PLF.Hoare <> Aexp_of_aexp def
+R3904:3906 PLF.Imp <> AId constr
+R3908:3908 PLF.Imp <> Y def
+R3919:3920 PLF.HoareTest <> st:37 var
+R3927:3938 PLF.Hoare <> swap_program def
+R3953:3957 PLF.Imp <> state def
+binder 3948:3949 <> st:38
+R3966:3967 Corelib.Init.Peano <> le ind
+R3994:3997 PLF.Hoare <> Aexp def
+R3971:3982 PLF.Hoare <> Aexp_of_aexp def
+R3985:3987 PLF.Imp <> AId constr
+R3989:3989 PLF.Imp <> Y def
+R4000:4001 PLF.HoareTest <> st:38 var
+R4029:4032 PLF.Hoare <> Aexp def
+R4006:4017 PLF.Hoare <> Aexp_of_aexp def
+R4020:4022 PLF.Imp <> AId constr
+R4024:4024 PLF.Imp <> X def
+R4035:4036 PLF.HoareTest <> st:38 var
+R3788:3800 PLF.Hoare <> swap_exercise thm
+R3805:3822 PLF.Hoare <> valid_hoare_triple def
+R3837:3841 PLF.Imp <> state def
+binder 3832:3833 <> st:39
+R3850:3851 Corelib.Init.Peano <> le ind
+R3878:3881 PLF.Hoare <> Aexp def
+R3855:3866 PLF.Hoare <> Aexp_of_aexp def
+R3869:3871 PLF.Imp <> AId constr
+R3873:3873 PLF.Imp <> X def
+R3884:3885 PLF.HoareTest <> st:39 var
+R3913:3916 PLF.Hoare <> Aexp def
+R3890:3901 PLF.Hoare <> Aexp_of_aexp def
+R3904:3906 PLF.Imp <> AId constr
+R3908:3908 PLF.Imp <> Y def
+R3919:3920 PLF.HoareTest <> st:39 var
+R3927:3938 PLF.Hoare <> swap_program def
+R3953:3957 PLF.Imp <> state def
+binder 3948:3949 <> st:40
+R3966:3967 Corelib.Init.Peano <> le ind
+R3994:3997 PLF.Hoare <> Aexp def
+R3971:3982 PLF.Hoare <> Aexp_of_aexp def
+R3985:3987 PLF.Imp <> AId constr
+R3989:3989 PLF.Imp <> Y def
+R4000:4001 PLF.HoareTest <> st:40 var
+R4029:4032 PLF.Hoare <> Aexp def
+R4006:4017 PLF.Hoare <> Aexp_of_aexp def
+R4020:4022 PLF.Imp <> AId constr
+R4024:4024 PLF.Imp <> X def
+R4035:4036 PLF.HoareTest <> st:40 var
+R4090:4102 PLF.Hoare <> swap_exercise thm
+def 4105:4113 <> Unnamed_thm
+R4110:4113 PLF.Hoare <> :::'True' not
+R4292:4305 PLF.Hoare <> invalid_triple thm
+R4310:4312 Corelib.Init.Logic <> not def
+R4330:4333 PLF.Imp <> aexp ind
+binder 4326:4326 <> a:41
+R4341:4343 Corelib.Init.Datatypes <> nat ind
+binder 4337:4337 <> n:42
+R4351:4368 PLF.Hoare <> valid_hoare_triple def
+R4386:4390 PLF.Imp <> state def
+binder 4381:4382 <> st:43
+R4403:4404 Corelib.Init.Logic <> eq ind
+R4406:4408 Corelib.Init.Datatypes <> nat ind
+R4429:4432 PLF.Hoare <> Aexp def
+R4412:4423 PLF.Hoare <> Aexp_of_aexp def
+R4425:4425 PLF.HoareTest <> a:41 var
+R4435:4436 PLF.HoareTest <> st:43 var
+R4457:4460 PLF.Hoare <> Aexp def
+R4441:4451 PLF.Hoare <> Aexp_of_nat def
+R4453:4453 PLF.HoareTest <> n:42 var
+R4463:4464 PLF.HoareTest <> st:43 var
+R4475:4478 PLF.Imp <> CSeq constr
+R4481:4485 PLF.Imp <> CAsgn constr
+R4487:4487 PLF.Imp <> X def
+R4490:4493 PLF.Imp <> ANum constr
+R4500:4504 PLF.Imp <> CAsgn constr
+R4506:4506 PLF.Imp <> Y def
+R4508:4508 PLF.HoareTest <> a:41 var
+R4528:4532 PLF.Imp <> state def
+binder 4523:4524 <> st:44
+R4545:4546 Corelib.Init.Logic <> eq ind
+R4548:4550 Corelib.Init.Datatypes <> nat ind
+R4577:4580 PLF.Hoare <> Aexp def
+R4554:4565 PLF.Hoare <> Aexp_of_aexp def
+R4568:4570 PLF.Imp <> AId constr
+R4572:4572 PLF.Imp <> Y def
+R4583:4584 PLF.HoareTest <> st:44 var
+R4605:4608 PLF.Hoare <> Aexp def
+R4589:4599 PLF.Hoare <> Aexp_of_nat def
+R4601:4601 PLF.HoareTest <> n:42 var
+R4611:4612 PLF.HoareTest <> st:44 var
+R4292:4305 PLF.Hoare <> invalid_triple thm
+R4310:4312 Corelib.Init.Logic <> not def
+R4330:4333 PLF.Imp <> aexp ind
+binder 4326:4326 <> a:45
+R4341:4343 Corelib.Init.Datatypes <> nat ind
+binder 4337:4337 <> n:46
+R4351:4368 PLF.Hoare <> valid_hoare_triple def
+R4386:4390 PLF.Imp <> state def
+binder 4381:4382 <> st:47
+R4403:4404 Corelib.Init.Logic <> eq ind
+R4406:4408 Corelib.Init.Datatypes <> nat ind
+R4429:4432 PLF.Hoare <> Aexp def
+R4412:4423 PLF.Hoare <> Aexp_of_aexp def
+R4425:4425 PLF.HoareTest <> a:45 var
+R4435:4436 PLF.HoareTest <> st:47 var
+R4457:4460 PLF.Hoare <> Aexp def
+R4441:4451 PLF.Hoare <> Aexp_of_nat def
+R4453:4453 PLF.HoareTest <> n:46 var
+R4463:4464 PLF.HoareTest <> st:47 var
+R4475:4478 PLF.Imp <> CSeq constr
+R4481:4485 PLF.Imp <> CAsgn constr
+R4487:4487 PLF.Imp <> X def
+R4490:4493 PLF.Imp <> ANum constr
+R4500:4504 PLF.Imp <> CAsgn constr
+R4506:4506 PLF.Imp <> Y def
+R4508:4508 PLF.HoareTest <> a:45 var
+R4528:4532 PLF.Imp <> state def
+binder 4523:4524 <> st:48
+R4545:4546 Corelib.Init.Logic <> eq ind
+R4548:4550 Corelib.Init.Datatypes <> nat ind
+R4577:4580 PLF.Hoare <> Aexp def
+R4554:4565 PLF.Hoare <> Aexp_of_aexp def
+R4568:4570 PLF.Imp <> AId constr
+R4572:4572 PLF.Imp <> Y def
+R4583:4584 PLF.HoareTest <> st:48 var
+R4605:4608 PLF.Hoare <> Aexp def
+R4589:4599 PLF.Hoare <> Aexp_of_nat def
+R4601:4601 PLF.HoareTest <> n:46 var
+R4611:4612 PLF.HoareTest <> st:48 var
+R4667:4680 PLF.Hoare <> invalid_triple thm
+def 4683:4691 <> Unnamed_thm
+R4688:4691 PLF.Hoare <> :::'True' not
+R4850:4862 PLF.Hoare <> if_minus_plus thm
+R4867:4884 PLF.Hoare <> valid_hoare_triple def
+R4895:4899 PLF.Imp <> state def
+R4904:4907 PLF.Hoare <> :::'True' not
+R4914:4916 PLF.Imp <> CIf constr
+R4919:4921 PLF.Imp <> BLe constr
+R4924:4926 PLF.Imp <> AId constr
+R4928:4928 PLF.Imp <> X def
+R4932:4934 PLF.Imp <> AId constr
+R4936:4936 PLF.Imp <> Y def
+R4941:4945 PLF.Imp <> CAsgn constr
+R4947:4947 PLF.Imp <> Z def
+R4950:4955 PLF.Imp <> AMinus constr
+R4958:4960 PLF.Imp <> AId constr
+R4962:4962 PLF.Imp <> Y def
+R4966:4968 PLF.Imp <> AId constr
+R4970:4970 PLF.Imp <> X def
+R4982:4986 PLF.Imp <> CAsgn constr
+R4988:4988 PLF.Imp <> Y def
+R4991:4995 PLF.Imp <> APlus constr
+R4998:5000 PLF.Imp <> AId constr
+R5002:5002 PLF.Imp <> X def
+R5006:5008 PLF.Imp <> AId constr
+R5010:5010 PLF.Imp <> Z def
+R5029:5033 PLF.Imp <> state def
+binder 5024:5025 <> st:49
+R5043:5044 Corelib.Init.Logic <> eq ind
+R5046:5048 Corelib.Init.Datatypes <> nat ind
+R5075:5078 PLF.Hoare <> Aexp def
+R5052:5063 PLF.Hoare <> Aexp_of_aexp def
+R5066:5068 PLF.Imp <> AId constr
+R5070:5070 PLF.Imp <> Y def
+R5081:5082 PLF.HoareTest <> st:49 var
+R5241:5244 PLF.Hoare <> Aexp def
+R5104:5108 PLF.Imp <> state def
+binder 5098:5100 <> st0:50
+R5122:5137 Stdlib.Arith.PeanoNat Nat add def
+R5164:5167 PLF.Hoare <> Aexp def
+R5141:5152 PLF.Hoare <> Aexp_of_aexp def
+R5155:5157 PLF.Imp <> AId constr
+R5159:5159 PLF.Imp <> X def
+R5170:5172 PLF.HoareTest <> st0:50 var
+R5211:5214 PLF.Hoare <> Aexp def
+R5188:5199 PLF.Hoare <> Aexp_of_aexp def
+R5202:5204 PLF.Imp <> AId constr
+R5206:5206 PLF.Imp <> Z def
+R5217:5219 PLF.HoareTest <> st0:50 var
+R5247:5248 PLF.HoareTest <> st:49 var
+R4850:4862 PLF.Hoare <> if_minus_plus thm
+R4867:4884 PLF.Hoare <> valid_hoare_triple def
+R4895:4899 PLF.Imp <> state def
+R4904:4907 PLF.Hoare <> :::'True' not
+R4914:4916 PLF.Imp <> CIf constr
+R4919:4921 PLF.Imp <> BLe constr
+R4924:4926 PLF.Imp <> AId constr
+R4928:4928 PLF.Imp <> X def
+R4932:4934 PLF.Imp <> AId constr
+R4936:4936 PLF.Imp <> Y def
+R4941:4945 PLF.Imp <> CAsgn constr
+R4947:4947 PLF.Imp <> Z def
+R4950:4955 PLF.Imp <> AMinus constr
+R4958:4960 PLF.Imp <> AId constr
+R4962:4962 PLF.Imp <> Y def
+R4966:4968 PLF.Imp <> AId constr
+R4970:4970 PLF.Imp <> X def
+R4982:4986 PLF.Imp <> CAsgn constr
+R4988:4988 PLF.Imp <> Y def
+R4991:4995 PLF.Imp <> APlus constr
+R4998:5000 PLF.Imp <> AId constr
+R5002:5002 PLF.Imp <> X def
+R5006:5008 PLF.Imp <> AId constr
+R5010:5010 PLF.Imp <> Z def
+R5029:5033 PLF.Imp <> state def
+binder 5024:5025 <> st:51
+R5043:5044 Corelib.Init.Logic <> eq ind
+R5046:5048 Corelib.Init.Datatypes <> nat ind
+R5075:5078 PLF.Hoare <> Aexp def
+R5052:5063 PLF.Hoare <> Aexp_of_aexp def
+R5066:5068 PLF.Imp <> AId constr
+R5070:5070 PLF.Imp <> Y def
+R5081:5082 PLF.HoareTest <> st:51 var
+R5241:5244 PLF.Hoare <> Aexp def
+R5104:5108 PLF.Imp <> state def
+binder 5098:5100 <> st0:52
+R5122:5137 Stdlib.Arith.PeanoNat Nat add def
+R5164:5167 PLF.Hoare <> Aexp def
+R5141:5152 PLF.Hoare <> Aexp_of_aexp def
+R5155:5157 PLF.Imp <> AId constr
+R5159:5159 PLF.Imp <> X def
+R5170:5172 PLF.HoareTest <> st0:52 var
+R5211:5214 PLF.Hoare <> Aexp def
+R5188:5199 PLF.Hoare <> Aexp_of_aexp def
+R5202:5204 PLF.Imp <> AId constr
+R5206:5206 PLF.Imp <> Z def
+R5217:5219 PLF.HoareTest <> st0:52 var
+R5247:5248 PLF.HoareTest <> st:51 var
+R5302:5314 PLF.Hoare <> if_minus_plus thm
+def 5317:5325 <> Unnamed_thm
+R5322:5325 PLF.Hoare <> :::'True' not
+R5483:5498 PLF.Hoare If1 if1true_test ex
+R5503:5511 PLF.Hoare If1 ceval ind
+R5514:5521 PLF.Hoare If1 CIf1 constr
+R5524:5526 PLF.Imp <> BEq constr
+R5529:5531 PLF.Imp <> AId constr
+R5533:5533 PLF.Imp <> X def
+R5537:5540 PLF.Imp <> ANum constr
+R5547:5555 PLF.Hoare If1 CAsgn constr
+R5557:5557 PLF.Imp <> X def
+R5560:5563 PLF.Imp <> ANum constr
+R5570:5577 PLF.Imp <> empty_st def
+R5584:5596 PLF.Maps <> t_update def
+R5598:5600 Corelib.Init.Datatypes <> nat ind
+R5602:5609 PLF.Imp <> empty_st def
+R5611:5611 PLF.Imp <> X def
+R5483:5498 PLF.Hoare If1 if1true_test ex
+R5503:5511 PLF.Hoare If1 ceval ind
+R5514:5521 PLF.Hoare If1 CIf1 constr
+R5524:5526 PLF.Imp <> BEq constr
+R5529:5531 PLF.Imp <> AId constr
+R5533:5533 PLF.Imp <> X def
+R5537:5540 PLF.Imp <> ANum constr
+R5547:5555 PLF.Hoare If1 CAsgn constr
+R5557:5557 PLF.Imp <> X def
+R5560:5563 PLF.Imp <> ANum constr
+R5570:5577 PLF.Imp <> empty_st def
+R5584:5596 PLF.Maps <> t_update def
+R5598:5600 Corelib.Init.Datatypes <> nat ind
+R5602:5609 PLF.Imp <> empty_st def
+R5611:5611 PLF.Imp <> X def
+R5666:5681 PLF.Hoare If1 if1true_test ex
+def 5684:5692 <> Unnamed_thm
+R5689:5692 PLF.Hoare <> :::'True' not
+R5777:5793 PLF.Hoare If1 if1false_test ex
+R5798:5806 PLF.Hoare If1 ceval ind
+R5809:5816 PLF.Hoare If1 CIf1 constr
+R5819:5821 PLF.Imp <> BEq constr
+R5824:5826 PLF.Imp <> AId constr
+R5828:5828 PLF.Imp <> X def
+R5832:5835 PLF.Imp <> ANum constr
+R5842:5850 PLF.Hoare If1 CAsgn constr
+R5852:5852 PLF.Imp <> X def
+R5855:5858 PLF.Imp <> ANum constr
+R5870:5882 PLF.Maps <> t_update def
+R5884:5886 Corelib.Init.Datatypes <> nat ind
+R5888:5895 PLF.Imp <> empty_st def
+R5897:5897 PLF.Imp <> X def
+R5904:5916 PLF.Maps <> t_update def
+R5918:5920 Corelib.Init.Datatypes <> nat ind
+R5922:5929 PLF.Imp <> empty_st def
+R5931:5931 PLF.Imp <> X def
+R5777:5793 PLF.Hoare If1 if1false_test ex
+R5798:5806 PLF.Hoare If1 ceval ind
+R5809:5816 PLF.Hoare If1 CIf1 constr
+R5819:5821 PLF.Imp <> BEq constr
+R5824:5826 PLF.Imp <> AId constr
+R5828:5828 PLF.Imp <> X def
+R5832:5835 PLF.Imp <> ANum constr
+R5842:5850 PLF.Hoare If1 CAsgn constr
+R5852:5852 PLF.Imp <> X def
+R5855:5858 PLF.Imp <> ANum constr
+R5870:5882 PLF.Maps <> t_update def
+R5884:5886 Corelib.Init.Datatypes <> nat ind
+R5888:5895 PLF.Imp <> empty_st def
+R5897:5897 PLF.Imp <> X def
+R5904:5916 PLF.Maps <> t_update def
+R5918:5920 Corelib.Init.Datatypes <> nat ind
+R5922:5929 PLF.Imp <> empty_st def
+R5931:5931 PLF.Imp <> X def
+R5986:6002 PLF.Hoare If1 if1false_test ex
+def 6005:6013 <> Unnamed_thm
+R6010:6013 PLF.Hoare <> :::'True' not
+R6192:6221 PLF.Hoare If1 manual_grade_for_hoare_if1 def
+R6386:6403 PLF.Hoare If1 hoare_if1_good thm
+R6408:6429 PLF.Hoare If1 valid_hoare_triple def
+R6444:6448 PLF.Imp <> state def
+binder 6439:6440 <> st:53
+R6458:6459 Corelib.Init.Logic <> eq ind
+R6461:6463 Corelib.Init.Datatypes <> nat ind
+R6621:6624 PLF.Hoare <> Aexp def
+R6484:6488 PLF.Imp <> state def
+binder 6478:6480 <> st0:54
+R6502:6517 Stdlib.Arith.PeanoNat Nat add def
+R6544:6547 PLF.Hoare <> Aexp def
+R6521:6532 PLF.Hoare <> Aexp_of_aexp def
+R6535:6537 PLF.Imp <> AId constr
+R6539:6539 PLF.Imp <> X def
+R6550:6552 PLF.HoareTest <> st0:54 var
+R6591:6594 PLF.Hoare <> Aexp def
+R6568:6579 PLF.Hoare <> Aexp_of_aexp def
+R6582:6584 PLF.Imp <> AId constr
+R6586:6586 PLF.Imp <> Y def
+R6597:6599 PLF.HoareTest <> st0:54 var
+R6627:6628 PLF.HoareTest <> st:53 var
+R6662:6665 PLF.Hoare <> Aexp def
+R6639:6650 PLF.Hoare <> Aexp_of_aexp def
+R6653:6655 PLF.Imp <> AId constr
+R6657:6657 PLF.Imp <> Z def
+R6668:6669 PLF.HoareTest <> st:53 var
+R6677:6684 PLF.Hoare If1 CIf1 constr
+R6687:6690 PLF.Imp <> BNeq constr
+R6693:6695 PLF.Imp <> AId constr
+R6697:6697 PLF.Imp <> Y def
+R6701:6704 PLF.Imp <> ANum constr
+R6711:6719 PLF.Hoare If1 CAsgn constr
+R6721:6721 PLF.Imp <> X def
+R6724:6728 PLF.Imp <> APlus constr
+R6731:6733 PLF.Imp <> AId constr
+R6735:6735 PLF.Imp <> X def
+R6739:6741 PLF.Imp <> AId constr
+R6743:6743 PLF.Imp <> Y def
+R6762:6766 PLF.Imp <> state def
+binder 6757:6758 <> st:55
+R6776:6777 Corelib.Init.Logic <> eq ind
+R6779:6781 Corelib.Init.Datatypes <> nat ind
+R6808:6811 PLF.Hoare <> Aexp def
+R6785:6796 PLF.Hoare <> Aexp_of_aexp def
+R6799:6801 PLF.Imp <> AId constr
+R6803:6803 PLF.Imp <> X def
+R6814:6815 PLF.HoareTest <> st:55 var
+R6849:6852 PLF.Hoare <> Aexp def
+R6826:6837 PLF.Hoare <> Aexp_of_aexp def
+R6840:6842 PLF.Imp <> AId constr
+R6844:6844 PLF.Imp <> Z def
+R6855:6856 PLF.HoareTest <> st:55 var
+R6386:6403 PLF.Hoare If1 hoare_if1_good thm
+R6408:6429 PLF.Hoare If1 valid_hoare_triple def
+R6444:6448 PLF.Imp <> state def
+binder 6439:6440 <> st:56
+R6458:6459 Corelib.Init.Logic <> eq ind
+R6461:6463 Corelib.Init.Datatypes <> nat ind
+R6621:6624 PLF.Hoare <> Aexp def
+R6484:6488 PLF.Imp <> state def
+binder 6478:6480 <> st0:57
+R6502:6517 Stdlib.Arith.PeanoNat Nat add def
+R6544:6547 PLF.Hoare <> Aexp def
+R6521:6532 PLF.Hoare <> Aexp_of_aexp def
+R6535:6537 PLF.Imp <> AId constr
+R6539:6539 PLF.Imp <> X def
+R6550:6552 PLF.HoareTest <> st0:57 var
+R6591:6594 PLF.Hoare <> Aexp def
+R6568:6579 PLF.Hoare <> Aexp_of_aexp def
+R6582:6584 PLF.Imp <> AId constr
+R6586:6586 PLF.Imp <> Y def
+R6597:6599 PLF.HoareTest <> st0:57 var
+R6627:6628 PLF.HoareTest <> st:56 var
+R6662:6665 PLF.Hoare <> Aexp def
+R6639:6650 PLF.Hoare <> Aexp_of_aexp def
+R6653:6655 PLF.Imp <> AId constr
+R6657:6657 PLF.Imp <> Z def
+R6668:6669 PLF.HoareTest <> st:56 var
+R6677:6684 PLF.Hoare If1 CIf1 constr
+R6687:6690 PLF.Imp <> BNeq constr
+R6693:6695 PLF.Imp <> AId constr
+R6697:6697 PLF.Imp <> Y def
+R6701:6704 PLF.Imp <> ANum constr
+R6711:6719 PLF.Hoare If1 CAsgn constr
+R6721:6721 PLF.Imp <> X def
+R6724:6728 PLF.Imp <> APlus constr
+R6731:6733 PLF.Imp <> AId constr
+R6735:6735 PLF.Imp <> X def
+R6739:6741 PLF.Imp <> AId constr
+R6743:6743 PLF.Imp <> Y def
+R6762:6766 PLF.Imp <> state def
+binder 6757:6758 <> st:58
+R6776:6777 Corelib.Init.Logic <> eq ind
+R6779:6781 Corelib.Init.Datatypes <> nat ind
+R6808:6811 PLF.Hoare <> Aexp def
+R6785:6796 PLF.Hoare <> Aexp_of_aexp def
+R6799:6801 PLF.Imp <> AId constr
+R6803:6803 PLF.Imp <> X def
+R6814:6815 PLF.HoareTest <> st:58 var
+R6849:6852 PLF.Hoare <> Aexp def
+R6826:6837 PLF.Hoare <> Aexp_of_aexp def
+R6840:6842 PLF.Imp <> AId constr
+R6844:6844 PLF.Imp <> Z def
+R6855:6856 PLF.HoareTest <> st:58 var
+R6910:6927 PLF.Hoare If1 hoare_if1_good thm
+def 6930:6938 <> Unnamed_thm
+R6935:6938 PLF.Hoare <> :::'True' not
+R7116:7131 PLF.Hoare Himp hoare_havoc prfax
+R7148:7156 PLF.Hoare <> Assertion def
+binder 7144:7144 <> Q:59
+R7164:7176 Stdlib.Strings.String <> string ind
+binder 7160:7160 <> X:60
+R7181:7203 PLF.Hoare Himp valid_hoare_triple def
+R7206:7219 PLF.Hoare Himp havoc_pre prfax
+R7221:7221 PLF.HoareTest <> X:60 var
+R7223:7223 PLF.HoareTest <> Q:59 var
+R7227:7237 PLF.Hoare Himp CHavoc constr
+R7239:7239 PLF.HoareTest <> X:60 var
+R7242:7242 PLF.HoareTest <> Q:59 var
+R7116:7131 PLF.Hoare Himp hoare_havoc prfax
+R7148:7156 PLF.Hoare <> Assertion def
+binder 7144:7144 <> Q:61
+R7164:7176 Stdlib.Strings.String <> string ind
+binder 7160:7160 <> X:62
+R7181:7203 PLF.Hoare Himp valid_hoare_triple def
+R7206:7219 PLF.Hoare Himp havoc_pre prfax
+R7221:7221 PLF.HoareTest <> X:62 var
+R7223:7223 PLF.HoareTest <> Q:61 var
+R7227:7237 PLF.Hoare Himp CHavoc constr
+R7239:7239 PLF.HoareTest <> X:62 var
+R7242:7242 PLF.HoareTest <> Q:61 var
+R7294:7309 PLF.Hoare Himp hoare_havoc prfax
+def 7312:7320 <> Unnamed_thm
+R7317:7320 PLF.Hoare <> :::'True' not
+R7496:7510 PLF.Hoare Himp havoc_post prfax
+R7527:7535 PLF.Hoare <> Assertion def
+binder 7523:7523 <> P:63
+R7543:7555 Stdlib.Strings.String <> string ind
+binder 7539:7539 <> X:64
+R7560:7582 PLF.Hoare Himp valid_hoare_triple def
+R7584:7584 PLF.HoareTest <> P:63 var
+R7587:7597 PLF.Hoare Himp CHavoc constr
+R7599:7599 PLF.HoareTest <> X:64 var
+R7615:7619 PLF.Imp <> state def
+binder 7610:7611 <> st:65
+R7625:7626 Corelib.Init.Logic <> ex ind
+R7628:7630 Corelib.Init.Datatypes <> nat ind
+R7641:7643 Corelib.Init.Datatypes <> nat ind
+binder 7637:7637 <> n:66
+R7648:7660 PLF.Hoare <> assertion_sub def
+R7662:7662 PLF.HoareTest <> X:64 var
+R7665:7668 PLF.Imp <> ANum constr
+R7670:7670 PLF.HoareTest <> n:66 var
+R7673:7673 PLF.HoareTest <> P:63 var
+R7675:7676 PLF.HoareTest <> st:65 var
+R7496:7510 PLF.Hoare Himp havoc_post prfax
+R7527:7535 PLF.Hoare <> Assertion def
+binder 7523:7523 <> P:67
+R7543:7555 Stdlib.Strings.String <> string ind
+binder 7539:7539 <> X:68
+R7560:7582 PLF.Hoare Himp valid_hoare_triple def
+R7584:7584 PLF.HoareTest <> P:67 var
+R7587:7597 PLF.Hoare Himp CHavoc constr
+R7599:7599 PLF.HoareTest <> X:68 var
+R7615:7619 PLF.Imp <> state def
+binder 7610:7611 <> st:69
+R7625:7626 Corelib.Init.Logic <> ex ind
+R7628:7630 Corelib.Init.Datatypes <> nat ind
+R7641:7643 Corelib.Init.Datatypes <> nat ind
+binder 7637:7637 <> n:70
+R7648:7660 PLF.Hoare <> assertion_sub def
+R7662:7662 PLF.HoareTest <> X:68 var
+R7665:7668 PLF.Imp <> ANum constr
+R7670:7670 PLF.HoareTest <> n:70 var
+R7673:7673 PLF.HoareTest <> P:67 var
+R7675:7676 PLF.HoareTest <> st:69 var
+R7730:7744 PLF.Hoare Himp havoc_post prfax
+def 7747:7755 <> Unnamed_thm
+R7752:7755 PLF.Hoare <> :::'True' not
+R7942:7979 PLF.Hoare HoareAssertAssume assert_assume_differ prfax
+R7985:7986 Corelib.Init.Logic <> ex ind
+R7988:7996 PLF.Hoare <> Assertion def
+R8010:8018 PLF.Hoare <> Assertion def
+binder 8006:8006 <> P:71
+R8028:8029 Corelib.Init.Logic <> ex ind
+R8031:8034 PLF.Imp <> bexp ind
+R8051:8054 PLF.Imp <> bexp ind
+binder 8047:8047 <> b:72
+R8067:8068 Corelib.Init.Logic <> ex ind
+R8070:8078 PLF.Hoare <> Assertion def
+R8098:8106 PLF.Hoare <> Assertion def
+binder 8094:8094 <> Q:73
+R8121:8123 Corelib.Init.Logic <> and ind
+R8238:8240 Corelib.Init.Logic <> not def
+R8258:8293 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8295:8295 PLF.HoareTest <> P:71 var
+R8316:8340 PLF.Hoare HoareAssertAssume CAssert constr
+R8342:8342 PLF.HoareTest <> b:72 var
+R8345:8345 PLF.HoareTest <> Q:73 var
+R8138:8173 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8175:8175 PLF.HoareTest <> P:71 var
+R8193:8217 PLF.Hoare HoareAssertAssume CAssume constr
+R8219:8219 PLF.HoareTest <> b:72 var
+R8222:8222 PLF.HoareTest <> Q:73 var
+R7942:7979 PLF.Hoare HoareAssertAssume assert_assume_differ prfax
+R7985:7986 Corelib.Init.Logic <> ex ind
+R7988:7996 PLF.Hoare <> Assertion def
+R8010:8018 PLF.Hoare <> Assertion def
+binder 8006:8006 <> P:74
+R8028:8029 Corelib.Init.Logic <> ex ind
+R8031:8034 PLF.Imp <> bexp ind
+R8051:8054 PLF.Imp <> bexp ind
+binder 8047:8047 <> b:75
+R8067:8068 Corelib.Init.Logic <> ex ind
+R8070:8078 PLF.Hoare <> Assertion def
+R8098:8106 PLF.Hoare <> Assertion def
+binder 8094:8094 <> Q:76
+R8121:8123 Corelib.Init.Logic <> and ind
+R8238:8240 Corelib.Init.Logic <> not def
+R8258:8293 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8295:8295 PLF.HoareTest <> P:74 var
+R8316:8340 PLF.Hoare HoareAssertAssume CAssert constr
+R8342:8342 PLF.HoareTest <> b:75 var
+R8345:8345 PLF.HoareTest <> Q:76 var
+R8138:8173 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8175:8175 PLF.HoareTest <> P:74 var
+R8193:8217 PLF.Hoare HoareAssertAssume CAssume constr
+R8219:8219 PLF.HoareTest <> b:75 var
+R8222:8222 PLF.HoareTest <> Q:76 var
+R8402:8439 PLF.Hoare HoareAssertAssume assert_assume_differ prfax
+def 8442:8450 <> Unnamed_thm
+R8447:8450 PLF.Hoare <> :::'True' not
+R8557:8595 PLF.Hoare HoareAssertAssume assert_implies_assume prfax
+R8612:8620 PLF.Hoare <> Assertion def
+binder 8608:8608 <> P:77
+R8628:8631 PLF.Imp <> bexp ind
+binder 8624:8624 <> b:78
+R8639:8647 PLF.Hoare <> Assertion def
+binder 8635:8635 <> Q:79
+R8658:8693 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8695:8695 PLF.HoareTest <> P:77 var
+R8698:8722 PLF.Hoare HoareAssertAssume CAssert constr
+R8724:8724 PLF.HoareTest <> b:78 var
+R8737:8737 PLF.HoareTest <> Q:79 var
+R8742:8777 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8779:8779 PLF.HoareTest <> P:77 var
+R8782:8806 PLF.Hoare HoareAssertAssume CAssume constr
+R8808:8808 PLF.HoareTest <> b:78 var
+R8811:8811 PLF.HoareTest <> Q:79 var
+R8557:8595 PLF.Hoare HoareAssertAssume assert_implies_assume prfax
+R8612:8620 PLF.Hoare <> Assertion def
+binder 8608:8608 <> P:80
+R8628:8631 PLF.Imp <> bexp ind
+binder 8624:8624 <> b:81
+R8639:8647 PLF.Hoare <> Assertion def
+binder 8635:8635 <> Q:82
+R8658:8693 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8695:8695 PLF.HoareTest <> P:80 var
+R8698:8722 PLF.Hoare HoareAssertAssume CAssert constr
+R8724:8724 PLF.HoareTest <> b:81 var
+R8737:8737 PLF.HoareTest <> Q:82 var
+R8742:8777 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R8779:8779 PLF.HoareTest <> P:80 var
+R8782:8806 PLF.Hoare HoareAssertAssume CAssume constr
+R8808:8808 PLF.HoareTest <> b:81 var
+R8811:8811 PLF.HoareTest <> Q:82 var
+R8863:8901 PLF.Hoare HoareAssertAssume assert_implies_assume prfax
+def 8904:8912 <> Unnamed_thm
+R8909:8912 PLF.Hoare <> :::'True' not
+R9019:9057 PLF.Hoare HoareAssertAssume assert_assume_example prfax
+R9062:9097 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R9108:9112 PLF.Imp <> state def
+R9117:9120 PLF.Hoare <> :::'True' not
+R9127:9148 PLF.Hoare HoareAssertAssume CSeq constr
+R9151:9175 PLF.Hoare HoareAssertAssume CAssume constr
+R9178:9180 PLF.Imp <> BEq constr
+R9183:9185 PLF.Imp <> AId constr
+R9187:9187 PLF.Imp <> X def
+R9191:9194 PLF.Imp <> ANum constr
+R9208:9229 PLF.Hoare HoareAssertAssume CSeq constr
+R9241:9263 PLF.Hoare HoareAssertAssume CAsgn constr
+R9265:9265 PLF.Imp <> X def
+R9268:9272 PLF.Imp <> APlus constr
+R9275:9277 PLF.Imp <> AId constr
+R9279:9279 PLF.Imp <> X def
+R9283:9286 PLF.Imp <> ANum constr
+R9303:9327 PLF.Hoare HoareAssertAssume CAssert constr
+R9330:9332 PLF.Imp <> BEq constr
+R9335:9337 PLF.Imp <> AId constr
+R9339:9339 PLF.Imp <> X def
+R9343:9346 PLF.Imp <> ANum constr
+R9367:9371 PLF.Imp <> state def
+R9376:9379 PLF.Hoare <> :::'True' not
+R9019:9057 PLF.Hoare HoareAssertAssume assert_assume_example prfax
+R9062:9097 PLF.Hoare HoareAssertAssume valid_hoare_triple def
+R9108:9112 PLF.Imp <> state def
+R9117:9120 PLF.Hoare <> :::'True' not
+R9127:9148 PLF.Hoare HoareAssertAssume CSeq constr
+R9151:9175 PLF.Hoare HoareAssertAssume CAssume constr
+R9178:9180 PLF.Imp <> BEq constr
+R9183:9185 PLF.Imp <> AId constr
+R9187:9187 PLF.Imp <> X def
+R9191:9194 PLF.Imp <> ANum constr
+R9208:9229 PLF.Hoare HoareAssertAssume CSeq constr
+R9241:9263 PLF.Hoare HoareAssertAssume CAsgn constr
+R9265:9265 PLF.Imp <> X def
+R9268:9272 PLF.Imp <> APlus constr
+R9275:9277 PLF.Imp <> AId constr
+R9279:9279 PLF.Imp <> X def
+R9283:9286 PLF.Imp <> ANum constr
+R9303:9327 PLF.Hoare HoareAssertAssume CAssert constr
+R9330:9332 PLF.Imp <> BEq constr
+R9335:9337 PLF.Imp <> AId constr
+R9339:9339 PLF.Imp <> X def
+R9343:9346 PLF.Imp <> ANum constr
+R9367:9371 PLF.Imp <> state def
+R9376:9379 PLF.Hoare <> :::'True' not
+R9432:9470 PLF.Hoare HoareAssertAssume assert_assume_example prfax
+def 9473:9481 <> Unnamed_thm
+R9478:9481 PLF.Hoare <> :::'True' not
+R10438:10452 PLF.Hoare <> hoare_post_true thm
+R10520:10535 PLF.Hoare <> hoare_asgn_wrong thm
+R10605:10622 PLF.Hoare <> assertion_sub_ex1' ex
+R10692:10709 PLF.Hoare <> assertion_sub_ex2' ex
+R10780:10798 PLF.Hoare <> hoare_asgn_example4 ex
+R10863:10875 PLF.Hoare <> swap_exercise thm
+R10940:10952 PLF.Hoare <> if_minus_plus thm
+R11020:11035 PLF.Hoare If1 if1true_test ex
+R11104:11120 PLF.Hoare If1 if1false_test ex
+R11246:11263 PLF.Hoare If1 hoare_if1_good thm
+R11353:11390 PLF.Hoare HoareAssertAssume assert_assume_differ prfax
+R11481:11519 PLF.Hoare HoareAssertAssume assert_implies_assume prfax
+R11610:11648 PLF.Hoare HoareAssertAssume assert_assume_example prfax
+R11764:11777 PLF.Hoare <> invalid_triple thm
+R11845:11860 PLF.Hoare Himp hoare_havoc prfax
+R11927:11941 PLF.Hoare Himp havoc_post prfax

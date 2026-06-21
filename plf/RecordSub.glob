@@ -1,0 +1,1678 @@
+DIGEST 54b0d971f2f40ee61025acf6905edf4c
+FPLF.RecordSub
+R517:530 Stdlib.Strings.String <> <> lib
+R557:560 PLF.Maps <> <> lib
+R587:595 PLF.Smallstep <> <> lib
+mod 606:614 <> RecordSub
+ind 818:819 RecordSub ty
+constr 856:861 RecordSub Ty_Top
+constr 874:880 RecordSub Ty_Base
+constr 902:909 RecordSub Ty_Arrow
+constr 953:959 RecordSub Ty_RNil
+constr 970:977 RecordSub Ty_RCons
+R867:868 PLF.RecordSub <> ty:1 ind
+R891:894 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R885:890 Stdlib.Strings.String <> string ind
+R895:896 PLF.RecordSub <> ty:1 ind
+R915:918 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R913:914 PLF.RecordSub <> ty:1 ind
+R921:924 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R919:920 PLF.RecordSub <> ty:1 ind
+R925:926 PLF.RecordSub <> ty:1 ind
+R963:964 PLF.RecordSub <> ty:1 ind
+R987:990 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R981:986 Stdlib.Strings.String <> string ind
+R993:996 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R991:992 PLF.RecordSub <> ty:1 ind
+R999:1002 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R997:998 PLF.RecordSub <> ty:1 ind
+R1003:1004 PLF.RecordSub <> ty:1 ind
+scheme 818:819 RecordSub ty_rect
+scheme 818:819 RecordSub ty_ind
+scheme 818:819 RecordSub ty_rec
+scheme 818:819 RecordSub ty_sind
+ind 1018:1019 RecordSub tm
+constr 1056:1061 RecordSub tm_var
+constr 1082:1087 RecordSub tm_app
+constr 1110:1115 RecordSub tm_abs
+constr 1148:1155 RecordSub tm_rproj
+constr 1203:1209 RecordSub tm_rnil
+constr 1221:1228 RecordSub tm_rcons
+R1071:1074 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1065:1070 Stdlib.Strings.String <> string ind
+R1075:1076 PLF.RecordSub <> tm:3 ind
+R1093:1096 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1091:1092 PLF.RecordSub <> tm:3 ind
+R1099:1102 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1097:1098 PLF.RecordSub <> tm:3 ind
+R1103:1104 PLF.RecordSub <> tm:3 ind
+R1125:1128 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1119:1124 Stdlib.Strings.String <> string ind
+R1131:1134 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1129:1130 PLF.RecordSub RecordSub ty ind
+R1137:1140 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1135:1136 PLF.RecordSub <> tm:3 ind
+R1141:1142 PLF.RecordSub <> tm:3 ind
+R1161:1164 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1159:1160 PLF.RecordSub <> tm:3 ind
+R1171:1174 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1165:1170 Stdlib.Strings.String <> string ind
+R1175:1176 PLF.RecordSub <> tm:3 ind
+R1214:1215 PLF.RecordSub <> tm:3 ind
+R1238:1241 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1232:1237 Stdlib.Strings.String <> string ind
+R1244:1247 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1242:1243 PLF.RecordSub <> tm:3 ind
+R1250:1253 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1248:1249 PLF.RecordSub <> tm:3 ind
+R1254:1255 PLF.RecordSub <> tm:3 ind
+scheme 1018:1019 RecordSub tm_rect
+scheme 1018:1019 RecordSub tm_ind
+scheme 1018:1019 RecordSub tm_rec
+scheme 1018:1019 RecordSub tm_sind
+not 1326:1326 RecordSub :::'<{'_x_'}>'
+not 1379:1379 RecordSub :::'<{{'_x_'}}>'
+not 1437:1437 RecordSub :stlc::'('_x_')'
+not 1492:1492 RecordSub :stlc_ty::'('_x_')'
+not 1550:1550 RecordSub :stlc::x
+not 1618:1618 RecordSub :stlc_ty::x
+R1702:1709 PLF.RecordSub RecordSub Ty_Arrow constr
+not 1689:1689 RecordSub :stlc_ty::x_'->'_x
+R1789:1794 PLF.RecordSub RecordSub tm_app constr
+not 1779:1779 RecordSub :stlc::x_x
+R1879:1884 PLF.RecordSub RecordSub tm_abs constr
+not 1859:1859 RecordSub :stlc::'\'_x_':'_x_','_x
+R2078:2108 PLF.RecordSub RecordSub tm_var constr
+not 2121:2121 RecordSub :stlc::'{'_x_'}'
+R2198:2204 PLF.RecordSub RecordSub Ty_Base constr
+not 2183:2183 RecordSub :stlc_ty::'Base'_x
+R2277:2284 PLF.RecordSub RecordSub Ty_RCons constr
+not 2251:2251 RecordSub :stlc_ty::x_':'_x_'::'_x
+R2380:2387 PLF.RecordSub RecordSub tm_rcons constr
+not 2357:2357 RecordSub :stlc::x_':='_x_'::'_x
+R2469:2475 PLF.RecordSub RecordSub Ty_RNil constr
+not 2457:2457 RecordSub :stlc_ty::'nil'
+R2520:2526 PLF.RecordSub RecordSub tm_rnil constr
+not 2508:2508 RecordSub :stlc::'nil'
+R2570:2577 PLF.RecordSub RecordSub tm_rproj constr
+not 2556:2556 RecordSub :stlc::x_'-->'_x
+R2635:2640 PLF.RecordSub RecordSub Ty_Top constr
+not 2623:2623 RecordSub :stlc_ty::'Top'
+ind 3123:3131 RecordSub record_ty
+constr 3153:3157 RecordSub RTnil
+constr 3195:3200 RecordSub RTcons
+R3137:3140 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3135:3136 PLF.RecordSub RecordSub ty ind
+R3169:3177 PLF.RecordSub <> record_ty:5 ind
+R3179:3182 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3186:3189 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3183:3185 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+binder 3211:3211 <> i:7
+binder 3213:3214 <> T1:8
+binder 3216:3217 <> T2:9
+R3228:3236 PLF.RecordSub <> record_ty:5 ind
+R3238:3241 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3254:3257 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3243:3245 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R3248:3251 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R3242:3242 PLF.RecordSub <> i:7 var
+R3246:3247 PLF.RecordSub <> T1:8 var
+R3252:3253 PLF.RecordSub <> T2:9 var
+scheme 3123:3131 RecordSub record_ty_ind
+scheme 3123:3131 RecordSub record_ty_sind
+ind 3271:3279 RecordSub record_tm
+constr 3301:3305 RecordSub rtnil
+constr 3341:3346 RecordSub rtcons
+R3285:3288 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3283:3284 PLF.RecordSub RecordSub tm ind
+R3317:3325 PLF.RecordSub <> record_tm:10 ind
+R3327:3329 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R3333:3335 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R3330:3332 PLF.RecordSub RecordSub :stlc::'nil' not
+binder 3357:3357 <> i:12
+binder 3359:3360 <> t1:13
+binder 3362:3363 <> t2:14
+R3374:3382 PLF.RecordSub <> record_tm:10 ind
+R3384:3386 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R3400:3402 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R3388:3391 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R3394:3397 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R3387:3387 PLF.RecordSub <> i:12 var
+R3392:3393 PLF.RecordSub <> t1:13 var
+R3398:3399 PLF.RecordSub <> t2:14 var
+scheme 3271:3279 RecordSub record_tm_ind
+scheme 3271:3279 RecordSub record_tm_sind
+ind 3416:3429 RecordSub well_formed_ty
+constr 3452:3456 RecordSub wfTop
+constr 3499:3504 RecordSub wfBase
+constr 3571:3577 RecordSub wfArrow
+constr 3697:3702 RecordSub wfRNil
+constr 3745:3751 RecordSub wfRCons
+R3435:3438 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3433:3434 PLF.RecordSub RecordSub ty ind
+R3468:3481 PLF.RecordSub <> well_formed_ty:15 ind
+R3483:3486 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3490:3493 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3487:3489 PLF.RecordSub RecordSub :stlc_ty::'Top' not
+R3520:3525 Stdlib.Strings.String <> string ind
+binder 3516:3516 <> i:17
+R3537:3550 PLF.RecordSub <> well_formed_ty:15 ind
+R3552:3555 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3562:3565 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3556:3560 PLF.RecordSub RecordSub :stlc_ty::'Base'_x not
+R3561:3561 PLF.RecordSub <> i:17 var
+binder 3588:3589 <> T1:18
+binder 3591:3592 <> T2:19
+R3620:3631 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3603:3616 PLF.RecordSub <> well_formed_ty:15 ind
+R3618:3619 PLF.RecordSub <> T1:18 var
+R3649:3660 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3632:3645 PLF.RecordSub <> well_formed_ty:15 ind
+R3647:3648 PLF.RecordSub <> T2:19 var
+R3661:3674 PLF.RecordSub <> well_formed_ty:15 ind
+R3676:3679 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3688:3691 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3682:3685 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R3680:3681 PLF.RecordSub <> T1:18 var
+R3686:3687 PLF.RecordSub <> T2:19 var
+R3714:3727 PLF.RecordSub <> well_formed_ty:15 ind
+R3729:3732 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3736:3739 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3733:3735 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+binder 3762:3762 <> i:20
+binder 3764:3765 <> T1:21
+binder 3767:3768 <> T2:22
+R3796:3807 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3779:3792 PLF.RecordSub <> well_formed_ty:15 ind
+R3794:3795 PLF.RecordSub <> T1:21 var
+R3825:3836 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3808:3821 PLF.RecordSub <> well_formed_ty:15 ind
+R3823:3824 PLF.RecordSub <> T2:22 var
+R3849:3860 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3837:3845 PLF.RecordSub RecordSub record_ty ind
+R3847:3848 PLF.RecordSub <> T2:22 var
+R3861:3874 PLF.RecordSub <> well_formed_ty:15 ind
+R3876:3879 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3892:3895 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R3881:3883 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R3886:3889 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R3880:3880 PLF.RecordSub <> i:20 var
+R3884:3885 PLF.RecordSub <> T1:21 var
+R3890:3891 PLF.RecordSub <> T2:22 var
+scheme 3416:3429 RecordSub well_formed_ty_ind
+scheme 3416:3429 RecordSub well_formed_ty_sind
+R3917:3925 PLF.RecordSub <> record_ty ind
+R3927:3935 PLF.RecordSub <> record_tm ind
+R3937:3950 PLF.RecordSub <> well_formed_ty ind
+def 4197:4201 RecordSub subst
+R4208:4213 Stdlib.Strings.String <> string ind
+binder 4204:4204 <> x:23
+R4221:4222 PLF.RecordSub RecordSub tm ind
+binder 4217:4217 <> s:24
+R4230:4231 PLF.RecordSub RecordSub tm ind
+binder 4226:4226 <> t:25
+R4236:4237 PLF.RecordSub RecordSub tm ind
+R4638:4642 PLF.RecordSub <> subst:26 def
+R4250:4250 PLF.RecordSub <> t:25 var
+R4261:4266 PLF.RecordSub RecordSub tm_var constr
+R4282:4291 Stdlib.Strings.String <> eqb def
+R4293:4293 PLF.RecordSub <> x:23 var
+R4309:4309 PLF.RecordSub <> t:25 var
+R4302:4302 PLF.RecordSub <> s:24 var
+R4315:4316 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4325:4326 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4317:4317 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4319:4319 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4321:4322 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4340:4349 Stdlib.Strings.String <> eqb def
+R4351:4351 PLF.RecordSub <> x:23 var
+R4367:4368 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4384:4385 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4369:4369 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4371:4371 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4373:4374 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4375:4375 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4377:4378 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4380:4381 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4376:4376 PLF.RecordSub <> x:23 var
+R4379:4379 PLF.RecordSub <> s:24 var
+R4360:4360 PLF.RecordSub <> t:25 var
+R4391:4392 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4398:4399 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4395:4395 PLF.RecordSub RecordSub :stlc::x_x not
+R4410:4411 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4435:4436 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4423:4423 PLF.RecordSub RecordSub :stlc::x_x not
+R4412:4412 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4422:4422 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4413:4413 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4415:4416 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4418:4419 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4414:4414 PLF.RecordSub <> x:23 var
+R4417:4417 PLF.RecordSub <> s:24 var
+R4424:4424 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4434:4434 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4425:4425 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4427:4428 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4430:4431 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4426:4426 PLF.RecordSub <> x:23 var
+R4429:4429 PLF.RecordSub <> s:24 var
+R4442:4444 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4453:4455 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4447:4451 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R4466:4468 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4489:4491 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4483:4487 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R4469:4470 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4482:4482 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4471:4471 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4473:4476 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4478:4479 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4472:4472 PLF.RecordSub <> x:23 var
+R4477:4477 PLF.RecordSub <> s:24 var
+R4497:4499 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4503:4505 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4500:4502 PLF.RecordSub RecordSub :stlc::'nil' not
+R4516:4518 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4522:4524 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4519:4521 PLF.RecordSub RecordSub :stlc::'nil' not
+R4530:4532 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4546:4548 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4534:4537 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4540:4543 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4558:4560 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4596:4598 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4562:4566 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4578:4581 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4567:4567 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4569:4572 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4574:4575 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4568:4568 PLF.RecordSub <> x:23 var
+R4573:4573 PLF.RecordSub <> s:24 var
+R4582:4583 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4595:4595 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R4584:4584 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4586:4589 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4591:4592 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R4585:4585 PLF.RecordSub <> x:23 var
+R4590:4590 PLF.RecordSub <> s:24 var
+R4638:4642 PLF.RecordSub RecordSub subst def
+not 4613:4613 RecordSub :stlc::'['_x_':='_x_']'_x
+ind 4774:4778 RecordSub value
+constr 4800:4804 RecordSub v_abs
+constr 4860:4865 RecordSub v_rnil
+constr 4889:4895 RecordSub v_rcons
+R4784:4787 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4782:4783 PLF.RecordSub RecordSub tm ind
+binder 4815:4815 <> x:30
+binder 4817:4818 <> T2:31
+binder 4820:4821 <> t1:32
+R4830:4834 PLF.RecordSub <> value:28 ind
+R4837:4839 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4852:4854 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4840:4841 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4843:4845 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4848:4849 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R4842:4842 PLF.RecordSub <> x:30 var
+R4846:4847 PLF.RecordSub <> T2:31 var
+R4850:4851 PLF.RecordSub <> t1:32 var
+R4869:4873 PLF.RecordSub <> value:28 ind
+R4875:4877 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4881:4883 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4878:4880 PLF.RecordSub RecordSub :stlc::'nil' not
+binder 4906:4906 <> i:33
+binder 4908:4909 <> v1:34
+binder 4911:4912 <> vr:35
+R4929:4938 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4921:4925 PLF.RecordSub <> value:28 ind
+R4927:4928 PLF.RecordSub <> v1:34 var
+R4947:4956 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4939:4943 PLF.RecordSub <> value:28 ind
+R4945:4946 PLF.RecordSub <> vr:35 var
+R4957:4961 PLF.RecordSub <> value:28 ind
+R4963:4965 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4979:4981 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R4967:4970 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4973:4976 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R4966:4966 PLF.RecordSub <> i:33 var
+R4971:4972 PLF.RecordSub <> v1:34 var
+R4977:4978 PLF.RecordSub <> vr:35 var
+scheme 4774:4778 RecordSub value_ind
+scheme 4774:4778 RecordSub value_sind
+R5003:5007 PLF.RecordSub <> value ind
+def 5027:5033 RecordSub Tlookup
+R5038:5043 Stdlib.Strings.String <> string ind
+binder 5036:5036 <> i:36
+R5050:5051 PLF.RecordSub RecordSub ty ind
+binder 5047:5048 <> Tr:37
+R5056:5061 Corelib.Init.Datatypes <> option ind
+R5063:5064 PLF.RecordSub RecordSub ty ind
+R5077:5078 PLF.RecordSub <> Tr:37 var
+R5089:5092 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R5106:5109 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R5095:5097 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R5099:5102 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R5123:5132 Stdlib.Strings.String <> eqb def
+R5134:5134 PLF.RecordSub <> i:36 var
+R5156:5162 PLF.RecordSub <> Tlookup:38 def
+R5164:5164 PLF.RecordSub <> i:36 var
+R5144:5147 Corelib.Init.Datatypes <> Some constr
+R5179:5182 Corelib.Init.Datatypes <> None constr
+def 5201:5207 RecordSub tlookup
+R5212:5217 Stdlib.Strings.String <> string ind
+binder 5210:5210 <> i:40
+R5224:5225 PLF.RecordSub RecordSub tm ind
+binder 5221:5222 <> tr:41
+R5230:5235 Corelib.Init.Datatypes <> option ind
+R5237:5238 PLF.RecordSub RecordSub tm ind
+R5251:5252 PLF.RecordSub <> tr:41 var
+R5263:5265 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5280:5282 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5268:5271 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R5273:5276 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R5296:5305 Stdlib.Strings.String <> eqb def
+R5307:5307 PLF.RecordSub <> i:40 var
+R5329:5335 PLF.RecordSub <> tlookup:42 def
+R5337:5337 PLF.RecordSub <> i:40 var
+R5317:5320 Corelib.Init.Datatypes <> Some constr
+R5352:5355 Corelib.Init.Datatypes <> None constr
+ind 5422:5425 RecordSub step
+constr 5453:5461 RecordSub ST_AppAbs
+constr 5557:5563 RecordSub ST_App1
+constr 5646:5652 RecordSub ST_App2
+constr 5757:5764 RecordSub ST_Proj1
+constr 5854:5863 RecordSub ST_ProjRcd
+constr 5971:5981 RecordSub ST_Rcd_Head
+constr 6087:6097 RecordSub ST_Rcd_Tail
+R5431:5434 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5429:5430 PLF.RecordSub RecordSub tm ind
+R5437:5440 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5435:5436 PLF.RecordSub RecordSub tm ind
+R6246:6249 PLF.RecordSub <> step:45 ind
+binder 5472:5472 <> x:46
+binder 5474:5475 <> T2:47
+binder 5477:5478 <> t1:48
+binder 5480:5481 <> v2:49
+R5501:5513 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5493:5497 PLF.RecordSub RecordSub value ind
+R5499:5500 PLF.RecordSub <> v2:49 var
+R5532:5536 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5514:5515 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5530:5531 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5527:5527 PLF.RecordSub RecordSub :stlc::x_x not
+R5516:5516 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R5526:5526 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R5517:5517 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R5519:5519 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R5522:5523 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R5518:5518 PLF.RecordSub <> x:46 var
+R5520:5521 PLF.RecordSub <> T2:47 var
+R5524:5525 PLF.RecordSub <> t1:48 var
+R5528:5529 PLF.RecordSub <> v2:49 var
+R5537:5539 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5549:5551 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5540:5540 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R5542:5543 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R5546:5546 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R5541:5541 PLF.RecordSub <> x:46 var
+R5544:5545 PLF.RecordSub <> v2:49 var
+R5547:5548 PLF.RecordSub <> t1:48 var
+binder 5574:5575 <> t1:50
+binder 5577:5579 <> t1':51
+binder 5581:5582 <> t2:52
+R5604:5616 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5596:5600 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5594:5595 PLF.RecordSub <> t1:50 var
+R5601:5603 PLF.RecordSub <> t1':51 var
+R5626:5630 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5617:5618 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5624:5625 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5621:5621 PLF.RecordSub RecordSub :stlc::x_x not
+R5619:5620 PLF.RecordSub <> t1:50 var
+R5622:5623 PLF.RecordSub <> t2:52 var
+R5631:5632 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5639:5640 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5636:5636 PLF.RecordSub RecordSub :stlc::x_x not
+R5633:5635 PLF.RecordSub <> t1':51 var
+R5637:5638 PLF.RecordSub <> t2:52 var
+binder 5663:5664 <> v1:53
+binder 5666:5667 <> t2:54
+binder 5669:5671 <> t2':55
+R5691:5703 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5683:5687 PLF.RecordSub RecordSub value ind
+R5689:5690 PLF.RecordSub <> v1:53 var
+R5714:5726 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5706:5710 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5704:5705 PLF.RecordSub <> t2:54 var
+R5711:5713 PLF.RecordSub <> t2':55 var
+R5736:5740 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5727:5728 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5734:5735 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5731:5731 PLF.RecordSub RecordSub :stlc::x_x not
+R5729:5730 PLF.RecordSub <> v1:53 var
+R5732:5733 PLF.RecordSub <> t2:54 var
+R5741:5742 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5750:5751 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5745:5746 PLF.RecordSub RecordSub :stlc::x_x not
+R5743:5744 PLF.RecordSub <> v1:53 var
+R5747:5749 PLF.RecordSub <> t2':55 var
+binder 5775:5776 <> t1:56
+binder 5778:5780 <> t1':57
+binder 5782:5782 <> i:58
+R5803:5814 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5795:5799 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5793:5794 PLF.RecordSub <> t1:56 var
+R5800:5802 PLF.RecordSub <> t1':57 var
+R5829:5833 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5815:5817 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5826:5828 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5820:5824 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R5818:5819 PLF.RecordSub <> t1:56 var
+R5825:5825 PLF.RecordSub <> i:58 var
+R5834:5836 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5846:5848 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5840:5844 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R5837:5839 PLF.RecordSub <> t1':57 var
+R5845:5845 PLF.RecordSub <> i:58 var
+binder 5874:5875 <> tr:59
+binder 5877:5877 <> i:60
+binder 5879:5880 <> vi:61
+R5899:5910 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5891:5895 PLF.RecordSub RecordSub value ind
+R5897:5898 PLF.RecordSub <> tr:59 var
+R5933:5944 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5923:5925 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5911:5917 PLF.RecordSub RecordSub tlookup def
+R5919:5919 PLF.RecordSub <> i:60 var
+R5921:5922 PLF.RecordSub <> tr:59 var
+R5926:5929 Corelib.Init.Datatypes <> Some constr
+R5931:5932 PLF.RecordSub <> vi:61 var
+R5959:5963 PLF.RecordSub RecordSub :::x_'-->'_x not
+R5945:5947 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5956:5958 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R5950:5954 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R5948:5949 PLF.RecordSub <> tr:59 var
+R5955:5955 PLF.RecordSub <> i:60 var
+R5964:5965 PLF.RecordSub <> vi:61 var
+binder 5992:5992 <> i:62
+binder 5994:5995 <> t1:63
+binder 5997:5999 <> t1':64
+binder 6001:6003 <> tr2:65
+R6024:6035 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6016:6020 PLF.RecordSub RecordSub :::x_'-->'_x not
+R6014:6015 PLF.RecordSub <> t1:63 var
+R6021:6023 PLF.RecordSub <> t1':64 var
+R6056:6060 PLF.RecordSub RecordSub :::x_'-->'_x not
+R6036:6038 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6053:6055 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6040:6043 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6046:6049 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6039:6039 PLF.RecordSub <> i:62 var
+R6044:6045 PLF.RecordSub <> t1:63 var
+R6050:6052 PLF.RecordSub <> tr2:65 var
+R6061:6063 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6079:6081 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6065:6068 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6072:6075 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6064:6064 PLF.RecordSub <> i:62 var
+R6069:6071 PLF.RecordSub <> t1':64 var
+R6076:6078 PLF.RecordSub <> tr2:65 var
+binder 6108:6108 <> i:66
+binder 6110:6111 <> v1:67
+binder 6113:6115 <> tr2:68
+binder 6117:6120 <> tr2':69
+R6139:6150 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6131:6135 PLF.RecordSub RecordSub value ind
+R6137:6138 PLF.RecordSub <> v1:67 var
+R6163:6174 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6154:6158 PLF.RecordSub RecordSub :::x_'-->'_x not
+R6151:6153 PLF.RecordSub <> tr2:68 var
+R6159:6162 PLF.RecordSub <> tr2':69 var
+R6195:6199 PLF.RecordSub RecordSub :::x_'-->'_x not
+R6175:6177 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6192:6194 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6179:6182 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6185:6188 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6178:6178 PLF.RecordSub <> i:66 var
+R6183:6184 PLF.RecordSub <> v1:67 var
+R6189:6191 PLF.RecordSub <> tr2:68 var
+R6200:6202 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6218:6220 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R6204:6207 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6210:6213 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R6203:6203 PLF.RecordSub <> i:66 var
+R6208:6209 PLF.RecordSub <> v1:67 var
+R6214:6217 PLF.RecordSub <> tr2':69 var
+scheme 5422:5425 RecordSub step_ind
+scheme 5422:5425 RecordSub step_sind
+R6246:6249 PLF.RecordSub RecordSub step ind
+not 6229:6229 RecordSub :::x_'-->'_x
+R6277:6280 PLF.RecordSub <> step ind
+ind 7093:7099 RecordSub subtype
+constr 7166:7171 RecordSub S_Refl
+constr 7224:7230 RecordSub S_Trans
+constr 7291:7295 RecordSub S_Top
+constr 7358:7364 RecordSub S_Arrow
+constr 7504:7513 RecordSub S_RcdWidth
+constr 7620:7629 RecordSub S_RcdDepth
+constr 7788:7796 RecordSub S_RcdPerm
+R7105:7108 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7103:7104 PLF.RecordSub RecordSub ty ind
+R7111:7114 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7109:7110 PLF.RecordSub RecordSub ty ind
+R8000:8006 PLF.RecordSub <> subtype:71 ind
+binder 7182:7182 <> T:72
+R7205:7212 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7189:7202 PLF.RecordSub RecordSub well_formed_ty ind
+R7204:7204 PLF.RecordSub <> T:72 var
+R7214:7217 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7213:7213 PLF.RecordSub <> T:72 var
+R7218:7218 PLF.RecordSub <> T:72 var
+binder 7241:7241 <> S:73
+binder 7243:7243 <> U:74
+binder 7245:7245 <> T:75
+R7258:7265 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7253:7256 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7252:7252 PLF.RecordSub <> S:73 var
+R7257:7257 PLF.RecordSub <> U:74 var
+R7272:7279 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7267:7270 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7266:7266 PLF.RecordSub <> U:74 var
+R7271:7271 PLF.RecordSub <> T:75 var
+R7281:7284 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7280:7280 PLF.RecordSub <> S:73 var
+R7285:7285 PLF.RecordSub <> T:75 var
+binder 7306:7306 <> S:76
+R7329:7336 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7313:7326 PLF.RecordSub RecordSub well_formed_ty ind
+R7328:7328 PLF.RecordSub <> S:76 var
+R7338:7341 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7337:7337 PLF.RecordSub <> S:76 var
+R7342:7345 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7349:7352 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7346:7348 PLF.RecordSub RecordSub :stlc_ty::'Top' not
+binder 7375:7376 <> S1:77
+binder 7378:7379 <> S2:78
+binder 7381:7382 <> T1:79
+binder 7384:7385 <> T2:80
+R7400:7407 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7394:7397 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7392:7393 PLF.RecordSub <> T1:79 var
+R7398:7399 PLF.RecordSub <> S1:77 var
+R7416:7423 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7410:7413 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7408:7409 PLF.RecordSub <> S2:78 var
+R7414:7415 PLF.RecordSub <> T2:80 var
+R7440:7443 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7424:7427 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7436:7439 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7430:7433 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R7428:7429 PLF.RecordSub <> S1:77 var
+R7434:7435 PLF.RecordSub <> S2:78 var
+R7444:7447 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7456:7459 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7450:7453 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R7448:7449 PLF.RecordSub <> T1:79 var
+R7454:7455 PLF.RecordSub <> T2:80 var
+binder 7524:7524 <> i:81
+binder 7526:7527 <> T1:82
+binder 7529:7530 <> T2:83
+R7572:7579 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7537:7550 PLF.RecordSub RecordSub well_formed_ty ind
+R7552:7555 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7568:7571 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7557:7559 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7562:7565 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7556:7556 PLF.RecordSub <> i:81 var
+R7560:7561 PLF.RecordSub <> T1:82 var
+R7566:7567 PLF.RecordSub <> T2:83 var
+R7600:7603 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7580:7583 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7596:7599 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7585:7587 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7590:7593 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7584:7584 PLF.RecordSub <> i:81 var
+R7588:7589 PLF.RecordSub <> T1:82 var
+R7594:7595 PLF.RecordSub <> T2:83 var
+R7604:7607 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7611:7614 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7608:7610 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+binder 7640:7640 <> i:84
+binder 7642:7643 <> S1:85
+binder 7645:7646 <> T1:86
+binder 7648:7650 <> Sr2:87
+binder 7652:7654 <> Tr2:88
+R7669:7676 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7663:7666 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7661:7662 PLF.RecordSub <> S1:85 var
+R7667:7668 PLF.RecordSub <> T1:86 var
+R7687:7694 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7680:7683 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7677:7679 PLF.RecordSub <> Sr2:87 var
+R7684:7686 PLF.RecordSub <> Tr2:88 var
+R7708:7715 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7695:7703 PLF.RecordSub RecordSub record_ty ind
+R7705:7707 PLF.RecordSub <> Sr2:87 var
+R7729:7736 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7716:7724 PLF.RecordSub RecordSub record_ty ind
+R7726:7728 PLF.RecordSub <> Tr2:88 var
+R7758:7761 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7737:7740 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7754:7757 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7742:7744 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7747:7750 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7741:7741 PLF.RecordSub <> i:84 var
+R7745:7746 PLF.RecordSub <> S1:85 var
+R7751:7753 PLF.RecordSub <> Sr2:87 var
+R7762:7765 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7779:7782 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7767:7769 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7772:7775 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7766:7766 PLF.RecordSub <> i:84 var
+R7770:7771 PLF.RecordSub <> T1:86 var
+R7776:7778 PLF.RecordSub <> Tr2:88 var
+binder 7807:7808 <> i1:89
+binder 7810:7811 <> i2:90
+binder 7813:7814 <> T1:91
+binder 7816:7817 <> T2:92
+binder 7819:7821 <> Tr3:93
+R7876:7883 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7828:7841 PLF.RecordSub RecordSub well_formed_ty ind
+R7843:7846 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7872:7875 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7849:7851 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7854:7857 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7847:7848 PLF.RecordSub <> i1:89 var
+R7852:7853 PLF.RecordSub <> T1:91 var
+R7860:7862 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7865:7868 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7858:7859 PLF.RecordSub <> i2:90 var
+R7863:7864 PLF.RecordSub <> T2:92 var
+R7869:7871 PLF.RecordSub <> Tr3:93 var
+R7892:7902 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7886:7889 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R7884:7885 PLF.RecordSub <> i1:89 var
+R7890:7891 PLF.RecordSub <> i2:90 var
+R7936:7943 PLF.RecordSub RecordSub :::x_'<:'_x not
+R7903:7906 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7932:7935 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7909:7911 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7914:7917 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7907:7908 PLF.RecordSub <> i1:89 var
+R7912:7913 PLF.RecordSub <> T1:91 var
+R7920:7922 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7925:7928 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7918:7919 PLF.RecordSub <> i2:90 var
+R7923:7924 PLF.RecordSub <> T2:92 var
+R7929:7931 PLF.RecordSub <> Tr3:93 var
+R7944:7947 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7973:7976 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R7950:7952 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7955:7958 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7948:7949 PLF.RecordSub <> i2:90 var
+R7953:7954 PLF.RecordSub <> T2:92 var
+R7961:7963 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7966:7969 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R7959:7960 PLF.RecordSub <> i1:89 var
+R7964:7965 PLF.RecordSub <> T1:91 var
+R7970:7972 PLF.RecordSub <> Tr3:93 var
+scheme 7093:7099 RecordSub subtype_ind
+scheme 7093:7099 RecordSub subtype_sind
+R8000:8006 PLF.RecordSub RecordSub subtype ind
+not 7985:7985 RecordSub :::x_'<:'_x
+R8033:8039 PLF.RecordSub <> subtype ind
+mod 8149:8156 <> RecordSub.Examples
+abbrev 8194:8194 RecordSub.Examples x
+abbrev 8213:8213 RecordSub.Examples y
+abbrev 8232:8232 RecordSub.Examples z
+abbrev 8251:8251 RecordSub.Examples j
+abbrev 8270:8270 RecordSub.Examples k
+abbrev 8289:8289 RecordSub.Examples i
+abbrev 8308:8308 RecordSub.Examples A
+R8313:8316 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8325:8328 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8317:8321 PLF.RecordSub RecordSub :stlc_ty::'Base'_x not
+abbrev 8340:8340 RecordSub.Examples B
+R8345:8348 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8357:8360 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8349:8353 PLF.RecordSub RecordSub :stlc_ty::'Base'_x not
+abbrev 8372:8372 RecordSub.Examples C
+R8377:8380 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8389:8392 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8381:8385 PLF.RecordSub RecordSub :stlc_ty::'Base'_x not
+def 8407:8412 RecordSub.Examples TRcd_j
+R8420:8423 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8444:8447 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8425:8428 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R8437:8440 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R8424:8424 PLF.RecordSub RecordSub.Examples j abbrev
+R8429:8429 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R8436:8436 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R8431:8434 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R8430:8430 PLF.RecordSub RecordSub.Examples B abbrev
+R8435:8435 PLF.RecordSub RecordSub.Examples B abbrev
+R8441:8443 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+def 8480:8486 RecordSub.Examples TRcd_kj
+R8493:8496 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8519:8522 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8498:8500 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R8509:8512 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R8497:8497 PLF.RecordSub RecordSub.Examples k abbrev
+R8501:8501 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R8508:8508 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R8503:8506 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R8502:8502 PLF.RecordSub RecordSub.Examples A abbrev
+R8507:8507 PLF.RecordSub RecordSub.Examples A abbrev
+R8513:8518 PLF.RecordSub RecordSub.Examples TRcd_j def
+def 8561:8579 RecordSub.Examples subtyping_example_0
+R8605:8608 PLF.RecordSub RecordSub :::x_'<:'_x not
+R8585:8588 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8601:8604 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8590:8593 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R8589:8589 PLF.RecordSub RecordSub.Examples C abbrev
+R8594:8600 PLF.RecordSub RecordSub.Examples TRcd_kj def
+R8609:8612 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8621:8624 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R8614:8617 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R8613:8613 PLF.RecordSub RecordSub.Examples C abbrev
+R8618:8620 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R8642:8648 PLF.RecordSub RecordSub S_Arrow constr
+R8642:8648 PLF.RecordSub RecordSub S_Arrow constr
+R8661:8666 PLF.RecordSub RecordSub S_Refl constr
+R8661:8666 PLF.RecordSub RecordSub S_Refl constr
+R8686:8692 PLF.RecordSub RecordSub.Examples TRcd_kj def
+R8695:8700 PLF.RecordSub RecordSub.Examples TRcd_j def
+R8709:8718 PLF.RecordSub RecordSub S_RcdWidth constr
+R8709:8718 PLF.RecordSub RecordSub S_RcdWidth constr
+def 8953:8971 RecordSub.Examples subtyping_example_1
+R8984:8987 PLF.RecordSub RecordSub :::x_'<:'_x not
+R8977:8983 PLF.RecordSub RecordSub.Examples TRcd_kj def
+R8988:8993 PLF.RecordSub RecordSub.Examples TRcd_j def
+def 9159:9177 RecordSub.Examples subtyping_example_2
+R9205:9218 PLF.RecordSub RecordSub :::x_'<:'_x not
+R9183:9186 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9201:9204 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9190:9193 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R9187:9189 PLF.RecordSub RecordSub :stlc_ty::'Top' not
+R9194:9200 PLF.RecordSub RecordSub.Examples TRcd_kj def
+R9219:9222 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9241:9244 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9231:9234 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R9223:9223 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9230:9230 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9225:9228 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R9224:9224 PLF.RecordSub RecordSub.Examples C abbrev
+R9229:9229 PLF.RecordSub RecordSub.Examples C abbrev
+R9235:9240 PLF.RecordSub RecordSub.Examples TRcd_j def
+def 9376:9394 RecordSub.Examples subtyping_example_3
+R9429:9442 PLF.RecordSub RecordSub :::x_'<:'_x not
+R9400:9403 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9425:9428 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9407:9410 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R9404:9406 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R9411:9411 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9424:9424 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9413:9415 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9417:9420 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9412:9412 PLF.RecordSub RecordSub.Examples j abbrev
+R9416:9416 PLF.RecordSub RecordSub.Examples A abbrev
+R9421:9423 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R9443:9446 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9468:9471 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9461:9464 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R9447:9447 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9460:9460 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R9449:9451 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9453:9456 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9448:9448 PLF.RecordSub RecordSub.Examples k abbrev
+R9452:9452 PLF.RecordSub RecordSub.Examples B abbrev
+R9457:9459 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R9465:9467 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+def 9633:9651 RecordSub.Examples subtyping_example_4
+R9695:9700 PLF.RecordSub RecordSub :::x_'<:'_x not
+R9657:9660 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9691:9694 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9662:9664 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9666:9669 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9661:9661 PLF.RecordSub RecordSub.Examples x abbrev
+R9665:9665 PLF.RecordSub RecordSub.Examples A abbrev
+R9671:9673 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9675:9678 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9670:9670 PLF.RecordSub RecordSub.Examples y abbrev
+R9674:9674 PLF.RecordSub RecordSub.Examples B abbrev
+R9680:9682 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9684:9687 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9679:9679 PLF.RecordSub RecordSub.Examples z abbrev
+R9683:9683 PLF.RecordSub RecordSub.Examples C abbrev
+R9688:9690 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R9701:9704 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9735:9738 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R9706:9708 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9710:9713 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9705:9705 PLF.RecordSub RecordSub.Examples z abbrev
+R9709:9709 PLF.RecordSub RecordSub.Examples C abbrev
+R9715:9717 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9719:9722 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9714:9714 PLF.RecordSub RecordSub.Examples y abbrev
+R9718:9718 PLF.RecordSub RecordSub.Examples B abbrev
+R9724:9726 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9728:9731 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R9723:9723 PLF.RecordSub RecordSub.Examples x abbrev
+R9727:9727 PLF.RecordSub RecordSub.Examples A abbrev
+R9732:9734 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+R9805:9812 PLF.RecordSub RecordSub.Examples <> mod
+prf 10343:10353 RecordSub subtype__wf
+binder 10364:10364 <> S:94
+binder 10366:10366 <> T:95
+R10382:10387 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10371:10377 PLF.RecordSub RecordSub subtype ind
+R10379:10379 PLF.RecordSub <> S:94 var
+R10381:10381 PLF.RecordSub <> T:95 var
+R10404:10407 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10388:10401 PLF.RecordSub RecordSub well_formed_ty ind
+R10403:10403 PLF.RecordSub <> T:95 var
+R10408:10421 PLF.RecordSub RecordSub well_formed_ty ind
+R10423:10423 PLF.RecordSub <> S:94 var
+prf 10619:10631 RecordSub wf_rcd_lookup
+binder 10642:10642 <> i:96
+binder 10644:10644 <> T:97
+binder 10646:10647 <> Ti:98
+R10668:10673 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10652:10665 PLF.RecordSub RecordSub well_formed_ty ind
+R10667:10667 PLF.RecordSub <> T:97 var
+R10695:10700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10685:10687 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10674:10680 PLF.RecordSub RecordSub Tlookup def
+R10682:10682 PLF.RecordSub <> i:96 var
+R10684:10684 PLF.RecordSub <> T:97 var
+R10688:10691 Corelib.Init.Datatypes <> Some constr
+R10693:10694 PLF.RecordSub <> Ti:98 var
+R10701:10714 PLF.RecordSub RecordSub well_formed_ty ind
+R10716:10717 PLF.RecordSub <> Ti:98 var
+R10843:10849 PLF.RecordSub RecordSub Tlookup def
+R10872:10881 Stdlib.Strings.String <> eqb def
+R10872:10881 Stdlib.Strings.String <> eqb def
+prf 11387:11401 RecordSub rcd_types_match
+binder 11412:11412 <> S:99
+binder 11414:11414 <> T:100
+binder 11416:11416 <> i:101
+binder 11418:11419 <> Ti:102
+R11435:11440 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11424:11430 PLF.RecordSub RecordSub subtype ind
+R11432:11432 PLF.RecordSub <> S:99 var
+R11434:11434 PLF.RecordSub <> T:100 var
+R11462:11467 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11452:11454 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11441:11447 PLF.RecordSub RecordSub Tlookup def
+R11449:11449 PLF.RecordSub <> i:101 var
+R11451:11451 PLF.RecordSub <> T:100 var
+R11455:11458 Corelib.Init.Datatypes <> Some constr
+R11460:11461 PLF.RecordSub <> Ti:102 var
+R11468:11474 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R11477:11478 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 11475:11476 <> Si:103
+R11500:11503 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R11490:11492 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11479:11485 PLF.RecordSub RecordSub Tlookup def
+R11487:11487 PLF.RecordSub <> i:101 var
+R11489:11489 PLF.RecordSub <> S:99 var
+R11493:11496 Corelib.Init.Datatypes <> Some constr
+R11498:11499 PLF.RecordSub <> Si:103 var
+R11504:11510 PLF.RecordSub RecordSub subtype ind
+R11512:11513 PLF.RecordSub <> Si:103 var
+R11515:11516 PLF.RecordSub <> Ti:102 var
+R11543:11555 PLF.RecordSub RecordSub wf_rcd_lookup thm
+R11905:11911 PLF.RecordSub RecordSub Tlookup def
+R11921:11927 PLF.RecordSub RecordSub Tlookup def
+R11952:11961 Stdlib.Strings.String <> eqb def
+R11952:11961 Stdlib.Strings.String <> eqb def
+R12141:12147 PLF.RecordSub RecordSub Tlookup def
+R12157:12163 PLF.RecordSub RecordSub Tlookup def
+R12190:12197 Stdlib.Strings.String <> eqb_spec thm
+R12190:12197 Stdlib.Strings.String <> eqb_spec thm
+R12283:12290 Stdlib.Strings.String <> eqb_spec thm
+R12283:12290 Stdlib.Strings.String <> eqb_spec thm
+def 12664:12704 RecordSub manual_grade_for_rcd_types_match_informal
+R12708:12713 Corelib.Init.Datatypes <> option ind
+R12719:12719 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R12716:12718 Corelib.Init.Datatypes <> nat ind
+R12720:12725 Stdlib.Strings.String <> string ind
+R12731:12734 Corelib.Init.Datatypes <> None constr
+prf 12927:12945 RecordSub sub_inversion_arrow
+binder 12956:12956 <> U:104
+binder 12958:12959 <> V1:105
+binder 12961:12962 <> V2:106
+R12991:12999 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12971:12974 PLF.RecordSub RecordSub :::x_'<:'_x not
+R12970:12970 PLF.RecordSub <> U:104 var
+R12975:12978 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R12987:12990 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R12981:12984 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R12979:12980 PLF.RecordSub <> V1:105 var
+R12985:12986 PLF.RecordSub <> V2:106 var
+R13000:13006 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R13012:13020 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 13007:13008 <> U1:107
+binder 13010:13011 <> U2:108
+R13021:13021 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13041:13046 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13023:13024 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13022:13022 PLF.RecordSub <> U:104 var
+R13025:13028 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13037:13040 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13031:13034 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R13029:13030 PLF.RecordSub <> U1:107 var
+R13035:13036 PLF.RecordSub <> U2:108 var
+R13047:13047 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13056:13061 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13070:13070 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R13050:13053 PLF.RecordSub RecordSub :::x_'<:'_x not
+R13048:13049 PLF.RecordSub <> V1:105 var
+R13054:13055 PLF.RecordSub <> U1:107 var
+R13064:13067 PLF.RecordSub RecordSub :::x_'<:'_x not
+R13062:13063 PLF.RecordSub <> U2:108 var
+R13068:13069 PLF.RecordSub <> V2:106 var
+R13123:13126 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13135:13138 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13129:13132 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R13123:13126 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13135:13138 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R13129:13132 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+def 13340:13346 RecordSub context
+R13351:13361 PLF.Maps <> partial_map def
+R13363:13364 PLF.RecordSub RecordSub ty ind
+ind 13534:13541 RecordSub has_type
+constr 13580:13584 RecordSub T_Var
+constr 13697:13701 RecordSub T_Abs
+constr 13859:13863 RecordSub T_App
+constr 13992:13997 RecordSub T_Proj
+constr 14137:14141 RecordSub T_Sub
+constr 14272:14277 RecordSub T_RNil
+constr 14327:14333 RecordSub T_RCons
+R13552:13555 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13545:13551 PLF.RecordSub RecordSub context def
+R13558:13561 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13556:13557 PLF.RecordSub RecordSub tm ind
+R13564:13567 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13562:13563 PLF.RecordSub RecordSub ty ind
+R14545:14552 PLF.RecordSub <> has_type:110 ind
+binder 13595:13599 <> Gamma:111
+R13606:13611 Stdlib.Strings.String <> string ind
+binder 13602:13602 <> x:112
+binder 13614:13614 <> T:113
+R13639:13648 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13630:13632 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13623:13627 PLF.RecordSub <> Gamma:111 var
+R13629:13629 PLF.RecordSub <> x:112 var
+R13633:13636 Corelib.Init.Datatypes <> Some constr
+R13638:13638 PLF.RecordSub <> T:113 var
+R13665:13674 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13649:13662 PLF.RecordSub RecordSub well_formed_ty ind
+R13664:13664 PLF.RecordSub <> T:113 var
+R13680:13684 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13686:13690 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13675:13679 PLF.RecordSub <> Gamma:111 var
+R13685:13685 PLF.RecordSub <> x:112 var
+R13691:13691 PLF.RecordSub <> T:113 var
+binder 13712:13716 <> Gamma:114
+binder 13718:13718 <> x:115
+binder 13720:13722 <> T11:116
+binder 13724:13726 <> T12:117
+binder 13728:13730 <> t12:118
+R13757:13766 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13739:13752 PLF.RecordSub RecordSub well_formed_ty ind
+R13754:13756 PLF.RecordSub <> T11:116 var
+R13801:13810 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13767:13767 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13784:13789 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13793:13797 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13769:13773 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13777:13778 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13779:13783 PLF.RecordSub <> Gamma:114 var
+R13768:13768 PLF.RecordSub <> x:115 var
+R13774:13776 PLF.RecordSub <> T11:116 var
+R13790:13792 PLF.RecordSub <> t12:118 var
+R13798:13800 PLF.RecordSub <> T12:117 var
+R13816:13820 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13837:13841 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13811:13815 PLF.RecordSub <> Gamma:114 var
+R13821:13821 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R13836:13836 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R13822:13823 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R13825:13827 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R13831:13832 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R13824:13824 PLF.RecordSub <> x:115 var
+R13828:13830 PLF.RecordSub <> T11:116 var
+R13833:13835 PLF.RecordSub <> t12:118 var
+R13842:13842 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R13853:13853 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R13846:13849 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R13843:13845 PLF.RecordSub <> T11:116 var
+R13850:13852 PLF.RecordSub <> T12:117 var
+binder 13874:13875 <> T1:119
+binder 13877:13878 <> T2:120
+binder 13880:13884 <> Gamma:121
+binder 13886:13887 <> t1:122
+binder 13889:13890 <> t2:123
+R13926:13935 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13904:13908 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13911:13915 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13899:13903 PLF.RecordSub <> Gamma:121 var
+R13909:13910 PLF.RecordSub <> t1:122 var
+R13916:13916 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R13925:13925 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R13919:13922 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R13917:13918 PLF.RecordSub <> T1:119 var
+R13923:13924 PLF.RecordSub <> T2:120 var
+R13955:13964 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13941:13945 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13948:13952 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13936:13940 PLF.RecordSub <> Gamma:121 var
+R13946:13947 PLF.RecordSub <> t2:123 var
+R13953:13954 PLF.RecordSub <> T1:119 var
+R13970:13974 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13980:13984 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R13965:13969 PLF.RecordSub <> Gamma:121 var
+R13977:13977 PLF.RecordSub RecordSub :stlc::x_x not
+R13975:13976 PLF.RecordSub <> t1:122 var
+R13978:13979 PLF.RecordSub <> t2:123 var
+R13985:13986 PLF.RecordSub <> T2:120 var
+binder 14008:14012 <> Gamma:124
+binder 14014:14014 <> i:125
+binder 14016:14016 <> t:126
+binder 14018:14018 <> T:127
+binder 14020:14021 <> Ti:128
+R14047:14056 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14035:14039 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14041:14045 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14030:14034 PLF.RecordSub <> Gamma:124 var
+R14040:14040 PLF.RecordSub <> t:126 var
+R14046:14046 PLF.RecordSub <> T:127 var
+R14078:14087 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14068:14070 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14057:14063 PLF.RecordSub RecordSub Tlookup def
+R14065:14065 PLF.RecordSub <> i:125 var
+R14067:14067 PLF.RecordSub <> T:127 var
+R14071:14074 Corelib.Init.Datatypes <> Some constr
+R14076:14077 PLF.RecordSub <> Ti:128 var
+R14093:14097 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14105:14109 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14088:14092 PLF.RecordSub <> Gamma:124 var
+R14099:14103 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R14098:14098 PLF.RecordSub <> t:126 var
+R14104:14104 PLF.RecordSub <> i:125 var
+R14110:14111 PLF.RecordSub <> Ti:128 var
+binder 14152:14156 <> Gamma:129
+binder 14158:14158 <> t:130
+binder 14160:14160 <> S:131
+binder 14162:14162 <> T:132
+R14188:14197 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14176:14180 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14182:14186 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14171:14175 PLF.RecordSub <> Gamma:129 var
+R14181:14181 PLF.RecordSub <> t:130 var
+R14187:14187 PLF.RecordSub <> S:131 var
+R14209:14218 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14198:14204 PLF.RecordSub RecordSub subtype ind
+R14206:14206 PLF.RecordSub <> S:131 var
+R14208:14208 PLF.RecordSub <> T:132 var
+R14224:14228 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14230:14234 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14219:14223 PLF.RecordSub <> Gamma:129 var
+R14229:14229 PLF.RecordSub <> t:130 var
+R14235:14235 PLF.RecordSub <> T:132 var
+binder 14288:14292 <> Gamma:133
+R14306:14310 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14314:14318 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14301:14305 PLF.RecordSub <> Gamma:133 var
+R14311:14313 PLF.RecordSub RecordSub :stlc::'nil' not
+R14319:14321 PLF.RecordSub RecordSub :stlc_ty::'nil' not
+binder 14344:14348 <> Gamma:134
+binder 14350:14350 <> i:135
+binder 14352:14352 <> t:136
+binder 14354:14354 <> T:137
+binder 14356:14357 <> tr:138
+binder 14359:14360 <> Tr:139
+R14386:14395 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14374:14378 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14380:14384 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14369:14373 PLF.RecordSub <> Gamma:134 var
+R14379:14379 PLF.RecordSub <> t:136 var
+R14385:14385 PLF.RecordSub <> T:137 var
+R14415:14424 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14401:14405 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14408:14412 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14396:14400 PLF.RecordSub <> Gamma:134 var
+R14406:14407 PLF.RecordSub <> tr:138 var
+R14413:14414 PLF.RecordSub <> Tr:139 var
+R14437:14446 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14425:14433 PLF.RecordSub RecordSub record_ty ind
+R14435:14436 PLF.RecordSub <> Tr:139 var
+R14459:14468 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14447:14455 PLF.RecordSub RecordSub record_tm ind
+R14457:14458 PLF.RecordSub <> tr:138 var
+R14474:14478 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14491:14495 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14469:14473 PLF.RecordSub <> Gamma:134 var
+R14480:14483 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14485:14488 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14479:14479 PLF.RecordSub <> i:135 var
+R14484:14484 PLF.RecordSub <> t:136 var
+R14489:14490 PLF.RecordSub <> tr:138 var
+R14496:14496 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R14508:14508 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R14498:14500 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R14502:14505 PLF.RecordSub RecordSub :stlc_ty::x_':'_x_'::'_x not
+R14497:14497 PLF.RecordSub <> i:135 var
+R14501:14501 PLF.RecordSub <> T:137 var
+R14506:14507 PLF.RecordSub <> Tr:139 var
+scheme 13534:13541 RecordSub has_type_ind
+scheme 13534:13541 RecordSub has_type_sind
+R14545:14552 PLF.RecordSub RecordSub has_type ind
+not 14517:14517 RecordSub :::x_'|--'_x_'\in'_x
+R14585:14592 PLF.RecordSub <> has_type ind
+mod 14709:14717 <> RecordSub.Examples2
+R14727:14734 PLF.RecordSub RecordSub.Examples <> mod
+def 14807:14813 RecordSub.Examples2 trcd_kj
+R14820:14822 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R14866:14868 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R14824:14827 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14839:14842 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14823:14823 PLF.RecordSub RecordSub.Examples k abbrev
+R14828:14828 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R14838:14838 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R14829:14829 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14831:14833 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14835:14836 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14830:14830 PLF.RecordSub RecordSub.Examples z abbrev
+R14834:14834 PLF.RecordSub RecordSub.Examples A abbrev
+R14837:14837 PLF.RecordSub RecordSub.Examples z abbrev
+R14844:14847 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14859:14862 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R14843:14843 PLF.RecordSub RecordSub.Examples j abbrev
+R14848:14848 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R14858:14858 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R14849:14849 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14851:14853 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14855:14856 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R14850:14850 PLF.RecordSub RecordSub.Examples z abbrev
+R14854:14854 PLF.RecordSub RecordSub.Examples B abbrev
+R14857:14857 PLF.RecordSub RecordSub.Examples z abbrev
+R14863:14865 PLF.RecordSub RecordSub :stlc::'nil' not
+def 14880:14895 RecordSub.Examples2 typing_example_0
+R14906:14910 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14918:14922 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R14901:14905 PLF.Maps <> empty def
+R14911:14917 PLF.RecordSub RecordSub.Examples2 trcd_kj def
+R14923:14929 PLF.RecordSub RecordSub.Examples TRcd_kj def
+def 15107:15122 RecordSub.Examples2 typing_example_1
+R15133:15137 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R15168:15172 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R15128:15132 PLF.Maps <> empty def
+R15160:15160 PLF.RecordSub RecordSub :stlc::x_x not
+R15138:15138 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15159:15159 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15139:15139 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15141:15143 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15150:15151 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15140:15140 PLF.RecordSub RecordSub.Examples x abbrev
+R15144:15149 PLF.RecordSub RecordSub.Examples TRcd_j def
+R15153:15157 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R15152:15152 PLF.RecordSub RecordSub.Examples x abbrev
+R15158:15158 PLF.RecordSub RecordSub.Examples j abbrev
+R15161:15167 PLF.RecordSub RecordSub.Examples2 trcd_kj def
+R15173:15173 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15180:15180 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15175:15178 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R15174:15174 PLF.RecordSub RecordSub.Examples B abbrev
+R15179:15179 PLF.RecordSub RecordSub.Examples B abbrev
+def 15417:15432 RecordSub.Examples2 typing_example_2
+R15443:15447 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R15539:15543 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R15438:15442 PLF.Maps <> empty def
+R15500:15512 PLF.RecordSub RecordSub :stlc::x_x not
+R15448:15448 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15498:15499 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15449:15450 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15452:15454 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15473:15474 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15451:15451 PLF.RecordSub RecordSub.Examples z abbrev
+R15463:15466 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R15455:15455 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15462:15462 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15457:15460 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R15456:15456 PLF.RecordSub RecordSub.Examples C abbrev
+R15461:15461 PLF.RecordSub RecordSub.Examples C abbrev
+R15467:15472 PLF.RecordSub RecordSub.Examples TRcd_j def
+R15492:15496 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R15475:15475 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15490:15491 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15477:15477 PLF.RecordSub RecordSub :stlc::x_x not
+R15476:15476 PLF.RecordSub RecordSub.Examples z abbrev
+R15478:15478 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15489:15489 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15479:15480 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15482:15484 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15486:15487 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15481:15481 PLF.RecordSub RecordSub.Examples x abbrev
+R15485:15485 PLF.RecordSub RecordSub.Examples C abbrev
+R15488:15488 PLF.RecordSub RecordSub.Examples x abbrev
+R15497:15497 PLF.RecordSub RecordSub.Examples j abbrev
+R15513:15514 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15537:15538 PLF.RecordSub RecordSub :stlc::'('_x_')' not
+R15515:15515 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15517:15519 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15528:15529 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R15516:15516 PLF.RecordSub RecordSub.Examples z abbrev
+R15520:15520 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15527:15527 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15522:15525 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R15521:15521 PLF.RecordSub RecordSub.Examples C abbrev
+R15526:15526 PLF.RecordSub RecordSub.Examples C abbrev
+R15530:15536 PLF.RecordSub RecordSub.Examples2 trcd_kj def
+R15544:15544 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15551:15551 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R15546:15549 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R15545:15545 PLF.RecordSub RecordSub.Examples B abbrev
+R15550:15550 PLF.RecordSub RecordSub.Examples B abbrev
+R15740:15748 PLF.RecordSub RecordSub.Examples2 <> mod
+prf 15962:15973 RecordSub has_type__wf
+binder 15984:15988 <> Gamma:140
+binder 15990:15990 <> t:141
+binder 15992:15992 <> T:142
+R16015:16018 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15997:16004 PLF.RecordSub RecordSub has_type ind
+R16006:16010 PLF.RecordSub <> Gamma:140 var
+R16012:16012 PLF.RecordSub <> t:141 var
+R16014:16014 PLF.RecordSub <> T:142 var
+R16019:16032 PLF.RecordSub RecordSub well_formed_ty ind
+R16034:16034 PLF.RecordSub <> T:142 var
+R16169:16181 PLF.RecordSub RecordSub wf_rcd_lookup thm
+R16169:16181 PLF.RecordSub RecordSub wf_rcd_lookup thm
+R16212:16222 PLF.RecordSub RecordSub subtype__wf thm
+R16212:16222 PLF.RecordSub RecordSub subtype__wf thm
+prf 16260:16283 RecordSub step_preserves_record_tm
+binder 16294:16295 <> tr:143
+binder 16297:16299 <> tr':144
+R16316:16321 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16304:16312 PLF.RecordSub RecordSub record_tm ind
+R16314:16315 PLF.RecordSub <> tr:143 var
+R16332:16337 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16324:16328 PLF.RecordSub RecordSub :::x_'-->'_x not
+R16322:16323 PLF.RecordSub <> tr:143 var
+R16329:16331 PLF.RecordSub <> tr':144 var
+R16338:16346 PLF.RecordSub RecordSub record_tm ind
+R16348:16350 PLF.RecordSub <> tr':144 var
+prf 16549:16569 RecordSub lookup_field_in_value
+binder 16580:16580 <> v:145
+binder 16582:16582 <> T:146
+binder 16584:16584 <> i:147
+binder 16586:16587 <> Ti:148
+R16599:16604 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16592:16596 PLF.RecordSub RecordSub value ind
+R16598:16598 PLF.RecordSub <> v:145 var
+R16622:16627 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16610:16614 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R16616:16620 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R16605:16609 PLF.Maps <> empty def
+R16615:16615 PLF.RecordSub <> v:145 var
+R16621:16621 PLF.RecordSub <> T:146 var
+R16649:16654 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16639:16641 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16628:16634 PLF.RecordSub RecordSub Tlookup def
+R16636:16636 PLF.RecordSub <> i:147 var
+R16638:16638 PLF.RecordSub <> T:146 var
+R16642:16645 Corelib.Init.Datatypes <> Some constr
+R16647:16648 PLF.RecordSub <> Ti:148 var
+R16655:16661 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16664:16665 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16662:16663 <> vi:149
+R16687:16690 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R16677:16679 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16666:16672 PLF.RecordSub RecordSub tlookup def
+R16674:16674 PLF.RecordSub <> i:147 var
+R16676:16676 PLF.RecordSub <> v:145 var
+R16680:16683 Corelib.Init.Datatypes <> Some constr
+R16685:16686 PLF.RecordSub <> vi:149 var
+R16696:16700 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R16703:16707 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R16691:16695 PLF.Maps <> empty def
+R16701:16702 PLF.RecordSub <> vi:149 var
+R16708:16709 PLF.RecordSub <> Ti:148 var
+R16741:16745 PLF.Maps <> empty def
+R16741:16745 PLF.Maps <> empty def
+R16892:16906 PLF.RecordSub RecordSub rcd_types_match thm
+R16892:16906 PLF.RecordSub RecordSub rcd_types_match thm
+R17103:17112 Stdlib.Strings.String <> eqb def
+R17103:17112 Stdlib.Strings.String <> eqb def
+prf 17444:17473 RecordSub canonical_forms_of_arrow_types
+binder 17484:17488 <> Gamma:150
+binder 17490:17490 <> s:151
+binder 17492:17493 <> T1:152
+binder 17495:17496 <> T2:153
+R17530:17538 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17509:17513 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R17515:17519 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R17504:17508 PLF.RecordSub <> Gamma:150 var
+R17514:17514 PLF.RecordSub <> s:151 var
+R17520:17520 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R17529:17529 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R17523:17526 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R17521:17522 PLF.RecordSub <> T1:152 var
+R17527:17528 PLF.RecordSub <> T2:153 var
+R17546:17554 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17539:17543 PLF.RecordSub RecordSub value ind
+R17545:17545 PLF.RecordSub <> s:151 var
+R17555:17561 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17569:17578 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17562:17562 <> x:154
+binder 17564:17565 <> S1:155
+binder 17567:17568 <> s2:156
+R17580:17582 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17579:17579 PLF.RecordSub <> s:151 var
+R17583:17585 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R17599:17601 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R17586:17587 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R17589:17592 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R17595:17596 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R17588:17588 PLF.RecordSub <> x:154 var
+R17593:17594 PLF.RecordSub <> S1:155 var
+R17597:17598 PLF.RecordSub <> s2:156 var
+prf 17672:17679 RecordSub progress
+binder 17690:17690 <> t:157
+binder 17692:17692 <> T:158
+R17717:17725 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17705:17709 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R17711:17715 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R17700:17704 PLF.Maps <> empty def
+R17710:17710 PLF.RecordSub <> t:157 var
+R17716:17716 PLF.RecordSub <> T:158 var
+R17733:17736 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R17726:17730 PLF.RecordSub RecordSub value ind
+R17732:17732 PLF.RecordSub <> t:157 var
+R17737:17743 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R17746:17747 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 17744:17745 <> t':159
+R17749:17753 PLF.RecordSub RecordSub :::x_'-->'_x not
+R17748:17748 PLF.RecordSub <> t:157 var
+R17754:17755 PLF.RecordSub <> t':159 var
+R17804:17808 PLF.Maps <> empty def
+R17804:17808 PLF.Maps <> empty def
+R18077:18106 PLF.RecordSub RecordSub canonical_forms_of_arrow_types prfax
+R18108:18112 PLF.Maps <> empty def
+R18077:18106 PLF.RecordSub RecordSub canonical_forms_of_arrow_types prfax
+R18108:18112 PLF.Maps <> empty def
+R18183:18185 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18197:18199 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18186:18186 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18188:18189 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18192:18193 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18183:18185 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18197:18199 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18186:18186 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18188:18189 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18192:18193 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R18269:18271 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18278:18280 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18274:18274 PLF.RecordSub RecordSub :stlc::x_x not
+R18269:18271 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18278:18280 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18274:18274 PLF.RecordSub RecordSub :stlc::x_x not
+R18346:18348 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18355:18357 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18352:18352 PLF.RecordSub RecordSub :stlc::x_x not
+R18346:18348 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18355:18357 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18352:18352 PLF.RecordSub RecordSub :stlc::x_x not
+R18448:18468 PLF.RecordSub RecordSub lookup_field_in_value thm
+R18448:18468 PLF.RecordSub RecordSub lookup_field_in_value thm
+R18571:18573 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18582:18584 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18576:18580 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R18571:18573 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18582:18584 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18576:18580 PLF.RecordSub RecordSub :stlc::x_'-->'_x not
+R18763:18765 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18779:18781 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18767:18770 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18772:18775 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18763:18765 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18779:18781 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18767:18770 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18772:18775 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18861:18863 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18877:18878 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18865:18868 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18871:18874 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18861:18863 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18877:18878 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R18865:18868 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+R18871:18874 PLF.RecordSub RecordSub :stlc::x_':='_x_'::'_x not
+prf 22092:22111 RecordSub typing_inversion_abs
+binder 22122:22126 <> Gamma:160
+binder 22128:22128 <> x:161
+binder 22130:22131 <> S1:162
+binder 22133:22134 <> t2:163
+binder 22136:22136 <> T:164
+R22172:22181 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22263:22263 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22149:22153 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22166:22170 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22144:22148 PLF.RecordSub <> Gamma:160 var
+R22154:22155 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22157:22159 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22162:22163 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22156:22156 PLF.RecordSub <> x:161 var
+R22160:22161 PLF.RecordSub <> S1:162 var
+R22164:22165 PLF.RecordSub <> t2:163 var
+R22171:22171 PLF.RecordSub <> T:164 var
+R22182:22188 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R22191:22192 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 22189:22190 <> S2:165
+R22214:22231 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22209:22212 PLF.RecordSub RecordSub :::x_'<:'_x not
+R22193:22196 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R22205:22208 PLF.RecordSub RecordSub :::'<{{'_x_'}}>' not
+R22199:22202 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R22197:22198 PLF.RecordSub <> S1:162 var
+R22203:22204 PLF.RecordSub <> S2:165 var
+R22213:22213 PLF.RecordSub <> T:164 var
+R22232:22232 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22248:22253 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22256:22260 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22234:22238 PLF.Maps <> :::x_'|->'_x_';'_x not
+R22241:22242 PLF.Maps <> :::x_'|->'_x_';'_x not
+R22243:22247 PLF.RecordSub <> Gamma:160 var
+R22233:22233 PLF.RecordSub <> x:161 var
+R22239:22240 PLF.RecordSub <> S1:162 var
+R22254:22255 PLF.RecordSub <> t2:163 var
+R22261:22262 PLF.RecordSub <> S2:165 var
+R22323:22325 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R22338:22340 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R22326:22327 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22329:22331 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22334:22335 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22323:22325 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R22338:22340 PLF.RecordSub RecordSub :::'<{'_x_'}>' not
+R22326:22327 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22329:22331 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22334:22335 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22454:22465 PLF.RecordSub RecordSub has_type__wf thm
+R22454:22465 PLF.RecordSub RecordSub has_type__wf thm
+prf 22574:22582 RecordSub abs_arrow
+binder 22593:22593 <> x:166
+binder 22595:22596 <> S1:167
+binder 22598:22599 <> s2:168
+binder 22601:22602 <> T1:169
+binder 22604:22605 <> T2:170
+R22646:22654 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22615:22619 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22631:22635 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22610:22614 PLF.Maps <> empty def
+R22620:22620 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22622:22624 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22627:22628 PLF.RecordSub RecordSub :stlc::'\'_x_':'_x_','_x not
+R22621:22621 PLF.RecordSub <> x:166 var
+R22625:22626 PLF.RecordSub <> S1:167 var
+R22629:22630 PLF.RecordSub <> s2:168 var
+R22636:22636 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R22645:22645 PLF.RecordSub RecordSub :stlc_ty::'('_x_')' not
+R22639:22642 PLF.RecordSub RecordSub :stlc_ty::x_'->'_x not
+R22637:22638 PLF.RecordSub <> T1:169 var
+R22643:22644 PLF.RecordSub <> T2:170 var
+R22663:22668 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22657:22660 PLF.RecordSub RecordSub :::x_'<:'_x not
+R22655:22656 PLF.RecordSub <> T1:169 var
+R22661:22662 PLF.RecordSub <> S1:167 var
+R22669:22669 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22678:22683 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22686:22690 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R22671:22675 PLF.Maps <> :::x_'|->'_x not
+R22670:22670 PLF.RecordSub <> x:166 var
+R22676:22677 PLF.RecordSub <> S1:167 var
+R22684:22685 PLF.RecordSub <> s2:168 var
+R22691:22692 PLF.RecordSub <> T2:170 var
+R22749:22768 PLF.RecordSub RecordSub typing_inversion_abs thm
+R22749:22768 PLF.RecordSub RecordSub typing_inversion_abs thm
+R22821:22839 PLF.RecordSub RecordSub sub_inversion_arrow prfax
+R22821:22839 PLF.RecordSub RecordSub sub_inversion_arrow prfax
+prf 23087:23095 RecordSub weakening
+binder 23106:23110 <> Gamma:171
+binder 23112:23117 <> Gamma':172
+binder 23119:23119 <> t:173
+binder 23121:23121 <> T:174
+R23152:23160 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23129:23138 PLF.Maps <> includedin def
+R23146:23151 PLF.RecordSub <> Gamma':172 var
+R23140:23144 PLF.RecordSub <> Gamma:171 var
+R23179:23188 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23166:23171 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23173:23177 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23161:23165 PLF.RecordSub <> Gamma:171 var
+R23172:23172 PLF.RecordSub <> t:173 var
+R23178:23178 PLF.RecordSub <> T:174 var
+R23195:23199 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23201:23205 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23189:23194 PLF.RecordSub <> Gamma':172 var
+R23200:23200 PLF.RecordSub <> t:173 var
+R23206:23206 PLF.RecordSub <> T:174 var
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+R23307:23323 PLF.Maps <> includedin_update thm
+prf 23338:23352 RecordSub weakening_empty
+binder 23363:23367 <> Gamma:175
+binder 23369:23369 <> t:176
+binder 23371:23371 <> T:177
+R23396:23405 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23384:23388 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23390:23394 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23379:23383 PLF.Maps <> empty def
+R23389:23389 PLF.RecordSub <> t:176 var
+R23395:23395 PLF.RecordSub <> T:177 var
+R23411:23415 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23417:23421 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23406:23410 PLF.RecordSub <> Gamma:175 var
+R23416:23416 PLF.RecordSub <> t:176 var
+R23422:23422 PLF.RecordSub <> T:177 var
+R23461:23469 PLF.RecordSub RecordSub weakening thm
+R23461:23469 PLF.RecordSub RecordSub weakening thm
+prf 23597:23625 RecordSub substitution_preserves_typing
+binder 23636:23640 <> Gamma:178
+binder 23642:23642 <> x:179
+binder 23644:23644 <> U:180
+binder 23646:23646 <> t:181
+binder 23648:23648 <> v:182
+binder 23650:23650 <> T:183
+R23685:23691 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23656:23656 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23672:23677 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23679:23683 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23658:23662 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23664:23666 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23667:23671 PLF.RecordSub <> Gamma:178 var
+R23657:23657 PLF.RecordSub <> x:179 var
+R23663:23663 PLF.RecordSub <> U:180 var
+R23678:23678 PLF.RecordSub <> t:181 var
+R23684:23684 PLF.RecordSub <> T:183 var
+R23709:23717 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23697:23701 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23703:23707 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23692:23696 PLF.Maps <> empty def
+R23702:23702 PLF.RecordSub <> v:182 var
+R23708:23708 PLF.RecordSub <> U:180 var
+R23723:23727 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23735:23739 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R23718:23722 PLF.RecordSub <> Gamma:178 var
+R23728:23728 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R23730:23731 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R23733:23733 PLF.RecordSub RecordSub :stlc::'['_x_':='_x_']'_x not
+R23729:23729 PLF.RecordSub <> x:179 var
+R23732:23732 PLF.RecordSub <> v:182 var
+R23734:23734 PLF.RecordSub <> t:181 var
+R23740:23740 PLF.RecordSub <> T:183 var
+R23802:23806 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23808:23809 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23802:23806 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23808:23809 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23957:23964 Stdlib.Strings.String <> eqb_spec thm
+R23957:23964 Stdlib.Strings.String <> eqb_spec thm
+R24024:24032 PLF.Maps <> update_eq thm
+R24024:24032 PLF.Maps <> update_eq thm
+R24024:24032 PLF.Maps <> update_eq thm
+R24083:24097 PLF.RecordSub RecordSub weakening_empty thm
+R24083:24097 PLF.RecordSub RecordSub weakening_empty thm
+R24141:24145 PLF.RecordSub RecordSub T_Var constr
+R24141:24145 PLF.RecordSub RecordSub T_Var constr
+R24177:24186 PLF.Maps <> update_neq thm
+R24177:24186 PLF.Maps <> update_neq thm
+R24177:24186 PLF.Maps <> update_neq thm
+R24177:24186 PLF.Maps <> update_neq thm
+R24265:24272 Stdlib.Strings.String <> eqb_spec thm
+R24299:24303 PLF.RecordSub RecordSub T_Abs constr
+R24265:24272 Stdlib.Strings.String <> eqb_spec thm
+R24299:24303 PLF.RecordSub RecordSub T_Abs constr
+R24299:24303 PLF.RecordSub RecordSub T_Abs constr
+R24359:24371 PLF.Maps <> update_shadow thm
+R24359:24371 PLF.Maps <> update_shadow thm
+R24359:24371 PLF.Maps <> update_shadow thm
+R24450:24463 PLF.Maps <> update_permute thm
+R24450:24463 PLF.Maps <> update_permute thm
+R24450:24463 PLF.Maps <> update_permute thm
+R24450:24463 PLF.Maps <> update_permute thm
+R24553:24559 PLF.RecordSub RecordSub T_RCons constr
+R24553:24559 PLF.RecordSub RecordSub T_RCons constr
+prf 24623:24634 RecordSub preservation
+binder 24645:24645 <> t:184
+binder 24647:24648 <> t':185
+binder 24650:24650 <> T:186
+R24675:24684 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24663:24667 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R24669:24673 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R24658:24662 PLF.Maps <> empty def
+R24668:24668 PLF.RecordSub <> t:184 var
+R24674:24674 PLF.RecordSub <> T:186 var
+R24693:24702 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24686:24690 PLF.RecordSub RecordSub :::x_'-->'_x not
+R24685:24685 PLF.RecordSub <> t:184 var
+R24691:24692 PLF.RecordSub <> t':185 var
+R24708:24712 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R24715:24719 PLF.RecordSub RecordSub :::x_'|--'_x_'\in'_x not
+R24703:24707 PLF.Maps <> empty def
+R24713:24714 PLF.RecordSub <> t':185 var
+R24720:24720 PLF.RecordSub <> T:186 var
+R24797:24801 PLF.Maps <> empty def
+R24797:24801 PLF.Maps <> empty def
+R24985:24993 PLF.RecordSub RecordSub abs_arrow thm
+R24985:24993 PLF.RecordSub RecordSub abs_arrow thm
+R25036:25064 PLF.RecordSub RecordSub substitution_preserves_typing thm
+R25036:25064 PLF.RecordSub RecordSub substitution_preserves_typing thm
+R25135:25155 PLF.RecordSub RecordSub lookup_field_in_value thm
+R25135:25155 PLF.RecordSub RecordSub lookup_field_in_value thm
+R25310:25333 PLF.RecordSub RecordSub step_preserves_record_tm thm
+R25310:25333 PLF.RecordSub RecordSub step_preserves_record_tm thm
+R28252:28260 PLF.RecordSub RecordSub <> mod

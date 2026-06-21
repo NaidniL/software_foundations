@@ -1,0 +1,703 @@
+DIGEST 635ee6b24e680f420f01694eebb6a4da
+FPLF.UseTactics
+R710:714 Stdlib.Arith.Arith <> <> lib
+R735:738 PLF.Maps <> <> lib
+R758:761 PLF.Stlc <> <> lib
+R781:785 PLF.Types <> <> lib
+R805:813 PLF.Smallstep <> <> lib
+R833:842 PLF.LibTactics <> <> lib
+R862:866 PLF.Equiv <> <> lib
+R886:895 PLF.References <> <> lib
+R915:919 PLF.Hoare <> <> lib
+R939:941 PLF.Sub <> <> lib
+R952:961 PLF.LibTactics <> <> mod
+mod 2896:2909 <> IntrovExamples
+R2920:2923 PLF.Maps <> <> mod
+R2933:2935 PLF.Imp <> <> mod
+R2945:2949 PLF.Equiv <> <> mod
+R2959:2962 PLF.Stlc <> <> mod
+prf 3458:3476 IntrovExamples ceval_deterministic
+binder 3486:3486 <> c:1
+binder 3488:3489 <> st:2
+binder 3491:3493 <> st1:3
+binder 3495:3497 <> st2:4
+R3517:3522 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3504:3507 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R3509:3513 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R3508:3508 PLF.UseTactics <> c:1 var
+R3502:3503 PLF.UseTactics <> st:2 var
+R3514:3516 PLF.UseTactics <> st1:3 var
+R3538:3543 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3525:3528 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R3530:3534 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R3529:3529 PLF.UseTactics <> c:1 var
+R3523:3524 PLF.UseTactics <> st:2 var
+R3535:3537 PLF.UseTactics <> st2:4 var
+R3547:3549 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3544:3546 PLF.UseTactics <> st1:3 var
+R3550:3552 PLF.UseTactics <> st2:4 var
+prf 3729:3742 IntrovExamples dist_exists_or
+binder 3754:3754 <> X:5
+R3770:3773 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3769:3769 PLF.UseTactics <> X:5 var
+binder 3763:3763 <> P:6
+binder 3765:3765 <> Q:7
+R3783:3783 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3804:3809 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3784:3790 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3792:3793 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3791:3791 <> x:8
+R3797:3800 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R3794:3794 PLF.UseTactics <> P:6 var
+R3796:3796 PLF.UseTactics <> x:8 var
+R3801:3801 PLF.UseTactics <> Q:7 var
+R3803:3803 PLF.UseTactics <> x:8 var
+R3810:3810 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R3824:3829 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R3843:3843 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R3811:3817 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3819:3820 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3818:3818 <> x:9
+R3821:3821 PLF.UseTactics <> P:6 var
+R3823:3823 PLF.UseTactics <> x:9 var
+R3830:3836 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3838:3839 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3837:3837 <> x:10
+R3840:3840 PLF.UseTactics <> Q:7 var
+R3842:3842 PLF.UseTactics <> x:10 var
+prf 4007:4026 IntrovExamples ceval_deterministic'
+binder 4036:4036 <> c:11
+binder 4038:4039 <> st:12
+binder 4041:4043 <> st1:13
+R4048:4048 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4064:4070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4051:4054 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R4056:4060 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R4055:4055 PLF.UseTactics <> c:11 var
+R4049:4050 PLF.UseTactics <> st:12 var
+R4061:4063 PLF.UseTactics <> st1:13 var
+binder 4078:4080 <> st2:14
+R4085:4085 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4101:4107 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4088:4091 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R4093:4097 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R4092:4092 PLF.UseTactics <> c:11 var
+R4086:4087 PLF.UseTactics <> st:12 var
+R4098:4100 PLF.UseTactics <> st2:14 var
+R4111:4113 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4108:4110 PLF.UseTactics <> st1:13 var
+R4114:4116 PLF.UseTactics <> st2:14 var
+prf 4294:4304 IntrovExamples exists_impl
+binder 4314:4314 <> X:15
+R4322:4325 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4321:4321 PLF.UseTactics <> X:15 var
+binder 4317:4317 <> P:16
+binder 4333:4333 <> Q:17
+binder 4344:4344 <> R:18
+R4357:4357 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4376:4383 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4404:4404 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 4365:4365 <> x:19
+R4371:4374 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4368:4368 PLF.UseTactics <> P:16 var
+R4370:4370 PLF.UseTactics <> x:19 var
+R4375:4375 PLF.UseTactics <> Q:17 var
+R4384:4384 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4398:4402 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4385:4391 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4393:4394 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4392:4392 <> x:20
+R4395:4395 PLF.UseTactics <> P:16 var
+R4397:4397 PLF.UseTactics <> x:20 var
+R4403:4403 PLF.UseTactics <> Q:17 var
+R4690:4703 PLF.UseTactics IntrovExamples <> mod
+mod 4818:4832 <> InvertsExamples
+R4842:4845 PLF.Maps <> <> mod
+R4855:4857 PLF.Imp <> <> mod
+R4867:4871 PLF.Equiv <> <> mod
+prf 5666:5674 InvertsExamples skip_left
+binder 5684:5684 <> c:21
+R5689:5694 PLF.Equiv <> cequiv def
+R5696:5697 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R5705:5706 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R5702:5703 PLF.Imp <> :com:com_scope:x_';'_x not
+R5698:5701 PLF.Imp <> :com:com_scope:'skip' not
+R5704:5704 PLF.UseTactics <> c:21 var
+R5708:5708 PLF.UseTactics <> c:21 var
+prf 5992:6010 InvertsExamples ceval_deterministic
+binder 6020:6020 <> c:22
+binder 6022:6023 <> st:23
+binder 6025:6027 <> st1:24
+binder 6029:6031 <> st2:25
+R6051:6057 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6038:6041 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6043:6047 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6042:6042 PLF.UseTactics <> c:22 var
+R6036:6037 PLF.UseTactics <> st:23 var
+R6048:6050 PLF.UseTactics <> st1:24 var
+R6073:6078 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6060:6063 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6065:6069 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6064:6064 PLF.UseTactics <> c:22 var
+R6058:6059 PLF.UseTactics <> st:23 var
+R6070:6072 PLF.UseTactics <> st2:25 var
+R6082:6084 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6079:6081 PLF.UseTactics <> st1:24 var
+R6085:6087 PLF.UseTactics <> st2:25 var
+prf 6646:6665 InvertsExamples ceval_deterministic'
+binder 6675:6675 <> c:26
+binder 6677:6678 <> st:27
+binder 6680:6682 <> st1:28
+binder 6684:6686 <> st2:29
+R6706:6712 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6693:6696 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6698:6702 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6697:6697 PLF.UseTactics <> c:26 var
+R6691:6692 PLF.UseTactics <> st:27 var
+R6703:6705 PLF.UseTactics <> st1:28 var
+R6728:6733 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6715:6718 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6720:6724 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R6719:6719 PLF.UseTactics <> c:26 var
+R6713:6714 PLF.UseTactics <> st:27 var
+R6725:6727 PLF.UseTactics <> st2:29 var
+R6737:6739 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6734:6736 PLF.UseTactics <> st1:28 var
+R6740:6742 PLF.UseTactics <> st2:29 var
+R7407:7409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7407:7409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+prf 8246:8255 InvertsExamples skip_left'
+binder 8265:8265 <> c:30
+R8270:8275 PLF.Equiv <> cequiv def
+R8277:8279 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R8288:8289 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R8284:8286 PLF.Imp <> :com:com_scope:x_';'_x not
+R8280:8283 PLF.Imp <> :com:com_scope:'skip' not
+R8287:8287 PLF.UseTactics <> c:30 var
+R8291:8291 PLF.UseTactics <> c:30 var
+R8428:8442 PLF.UseTactics InvertsExamples <> mod
+mod 8599:8614 <> InvertsExamples1
+R8624:8628 PLF.Types <> <> mod
+R8638:8641 PLF.Stlc <> <> mod
+R8651:8654 PLF.Stlc STLC <> mod
+R8664:8667 PLF.Maps <> <> mod
+def 8679:8697 InvertsExamples1 typing_nonexample_1
+R8703:8704 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R8705:8711 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R8713:8719 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 8712:8712 <> T:31
+R8720:8722 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8728:8740 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8791:8803 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8805:8807 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8723:8727 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R8741:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:8743 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R8748:8761 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R8742:8742 PLF.Stlc STLC x def
+R8744:8747 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R8762:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:8764 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R8769:8785 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R8763:8763 PLF.Stlc STLC y def
+R8765:8768 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R8786:8786 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R8790:8790 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R8788:8788 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R8787:8787 PLF.Stlc STLC x def
+R8789:8789 PLF.Stlc STLC y def
+R8804:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:8804 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R8804:8804 PLF.UseTactics <> T:31 var
+R9354:9369 PLF.UseTactics InvertsExamples1 <> mod
+mod 10300:10311 <> NaryExamples
+R10323:10332 PLF.References <> <> mod
+R10344:10352 PLF.Smallstep <> <> mod
+R10364:10370 PLF.References STLCRef <> mod
+prf 10711:10721 NaryExamples demo_splits
+binder 10732:10732 <> n:32
+binder 10734:10734 <> m:33
+R10744:10747 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10740:10742 Corelib.Init.Peano <> ::nat_scope:x_'>'_x not
+R10739:10739 PLF.UseTactics <> n:32 var
+R10753:10756 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10749:10751 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R10748:10748 PLF.UseTactics <> n:32 var
+R10752:10752 PLF.UseTactics <> m:33 var
+R10765:10768 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10758:10760 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R10757:10757 PLF.UseTactics <> m:33 var
+R10762:10762 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R10761:10761 PLF.UseTactics <> n:32 var
+R10770:10773 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R10769:10769 PLF.UseTactics <> m:33 var
+prf 11297:11307 NaryExamples demo_branch
+binder 11318:11318 <> n:34
+binder 11320:11320 <> m:35
+R11330:11333 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R11326:11328 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R11325:11325 PLF.UseTactics <> n:34 var
+R11329:11329 PLF.UseTactics <> m:35 var
+R11339:11342 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R11335:11337 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11334:11334 PLF.UseTactics <> n:34 var
+R11338:11338 PLF.UseTactics <> m:35 var
+R11344:11346 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R11343:11343 PLF.UseTactics <> m:35 var
+R11347:11347 PLF.UseTactics <> n:34 var
+R11379:11390 Stdlib.Arith.Compare_dec <> lt_eq_lt_dec def
+R11379:11390 Stdlib.Arith.Compare_dec <> lt_eq_lt_dec def
+R11497:11508 PLF.UseTactics NaryExamples <> mod
+mod 12201:12216 <> EqualityExamples
+prf 12537:12547 EqualityExamples mult_0_plus
+R12564:12566 Corelib.Init.Datatypes <> nat ind
+binder 12558:12558 <> n:36
+binder 12560:12560 <> m:37
+R12582:12584 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12571:12571 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R12577:12580 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R12573:12575 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R12576:12576 PLF.UseTactics <> n:36 var
+R12581:12581 PLF.UseTactics <> m:37 var
+R12586:12588 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R12585:12585 PLF.UseTactics <> n:36 var
+R12589:12589 PLF.UseTactics <> m:37 var
+R12661:12663 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12657:12659 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R12661:12663 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12657:12659 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R12772:12774 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12768:12770 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R12772:12774 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12768:12770 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+prf 13181:13193 EqualityExamples mult_0_plus''
+R13217:13219 Corelib.Init.Datatypes <> nat ind
+binder 13204:13204 <> u:38
+binder 13206:13206 <> v:39
+binder 13208:13208 <> w:40
+binder 13210:13210 <> x:41
+binder 13212:13212 <> y:42
+binder 13214:13214 <> z:43
+R13249:13251 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13224:13224 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13230:13234 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13248:13248 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13226:13228 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R13225:13225 PLF.UseTactics <> u:38 var
+R13229:13229 PLF.UseTactics <> v:39 var
+R13235:13235 Corelib.Init.Datatypes <> S constr
+R13243:13245 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R13239:13241 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13238:13238 PLF.UseTactics <> w:40 var
+R13242:13242 PLF.UseTactics <> x:41 var
+R13246:13246 PLF.UseTactics <> y:42 var
+R13252:13252 PLF.UseTactics <> z:43 var
+binder 13296:13296 <> a:44
+binder 13298:13298 <> b:45
+R13308:13310 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13302:13303 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13307:13307 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13301:13301 PLF.UseTactics <> a:44 var
+R13304:13304 Corelib.Init.Datatypes <> S constr
+R13306:13306 PLF.UseTactics <> b:45 var
+R13314:13314 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R13312:13312 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13311:13311 PLF.UseTactics <> a:44 var
+R13313:13313 PLF.UseTactics <> b:45 var
+R13315:13315 PLF.UseTactics <> a:44 var
+binder 13296:13296 <> a:46
+binder 13298:13298 <> b:47
+R13308:13310 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13302:13303 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13307:13307 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13301:13301 PLF.UseTactics <> a:46 var
+R13304:13304 Corelib.Init.Datatypes <> S constr
+R13306:13306 PLF.UseTactics <> b:47 var
+R13314:13314 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R13312:13312 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R13311:13311 PLF.UseTactics <> a:46 var
+R13313:13313 PLF.UseTactics <> b:47 var
+R13315:13315 PLF.UseTactics <> a:46 var
+prf 14021:14032 EqualityExamples demo_fequals
+R14056:14058 Corelib.Init.Datatypes <> nat ind
+binder 14044:14044 <> a:48
+binder 14046:14046 <> b:49
+binder 14048:14048 <> c:50
+binder 14050:14050 <> d:51
+binder 14052:14052 <> e:52
+R14069:14070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14066:14068 Corelib.Init.Datatypes <> nat ind
+R14074:14075 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14071:14073 Corelib.Init.Datatypes <> nat ind
+R14079:14080 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14076:14078 Corelib.Init.Datatypes <> nat ind
+R14084:14085 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14081:14083 Corelib.Init.Datatypes <> nat ind
+R14086:14088 Corelib.Init.Datatypes <> nat ind
+binder 14062:14062 <> f:53
+R14099:14104 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14095:14097 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14094:14094 PLF.UseTactics <> a:48 var
+R14110:14115 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14106:14108 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14105:14105 PLF.UseTactics <> b:49 var
+R14109:14109 PLF.UseTactics <> e:52 var
+R14121:14126 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14117:14119 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14116:14116 PLF.UseTactics <> e:52 var
+R14136:14138 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14127:14127 PLF.UseTactics <> f:53 var
+R14135:14135 PLF.UseTactics <> d:51 var
+R14133:14133 PLF.UseTactics <> c:50 var
+R14131:14131 PLF.UseTactics <> b:49 var
+R14129:14129 PLF.UseTactics <> a:48 var
+R14139:14139 PLF.UseTactics <> f:53 var
+R14145:14145 PLF.UseTactics <> c:50 var
+ax 14955:14974 EqualityExamples big_expression_using
+R14981:14982 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14978:14980 Corelib.Init.Datatypes <> nat ind
+R14983:14985 Corelib.Init.Datatypes <> nat ind
+prf 15021:15036 EqualityExamples demo_applys_eq_1
+R15053:15054 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15050:15052 Corelib.Init.Datatypes <> nat ind
+R15058:15059 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15055:15057 Corelib.Init.Datatypes <> nat ind
+binder 15048:15048 <> P:56
+binder 15066:15066 <> x:57
+binder 15068:15068 <> y:58
+binder 15070:15070 <> z:59
+R15103:15108 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15075:15075 PLF.UseTactics <> P:56 var
+R15080:15099 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15101:15101 PLF.UseTactics <> z:59 var
+R15077:15077 PLF.UseTactics <> x:57 var
+R15109:15109 PLF.UseTactics <> P:56 var
+R15114:15133 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15135:15135 PLF.UseTactics <> y:58 var
+R15111:15111 PLF.UseTactics <> x:57 var
+R15223:15225 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15201:15220 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15226:15245 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15223:15225 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15201:15220 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15226:15245 PLF.UseTactics EqualityExamples big_expression_using prfax
+prf 15581:15596 EqualityExamples demo_applys_eq_2
+R15613:15614 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15610:15612 Corelib.Init.Datatypes <> nat ind
+R15618:15619 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15615:15617 Corelib.Init.Datatypes <> nat ind
+binder 15608:15608 <> P:60
+binder 15626:15627 <> x1:61
+binder 15629:15630 <> x2:62
+binder 15632:15633 <> y1:63
+binder 15635:15636 <> y2:64
+R15694:15699 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15641:15641 PLF.UseTactics <> P:60 var
+R15670:15689 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15691:15692 PLF.UseTactics <> y2:64 var
+R15644:15663 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15665:15666 PLF.UseTactics <> x2:62 var
+R15700:15700 PLF.UseTactics <> P:60 var
+R15729:15748 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15750:15751 PLF.UseTactics <> y1:63 var
+R15703:15722 PLF.UseTactics EqualityExamples big_expression_using prfax
+R15724:15725 PLF.UseTactics <> x1:61 var
+R15944:15959 PLF.UseTactics EqualityExamples <> mod
+mod 16797:16810 <> UnfoldsExample
+R16822:16826 PLF.Hoare <> <> mod
+prf 16995:17008 UnfoldsExample bexp_eval_true
+binder 17019:17019 <> b:65
+binder 17021:17022 <> st:66
+R17044:17049 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17037:17039 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17027:17031 PLF.Imp <> beval def
+R17033:17034 PLF.UseTactics <> st:66 var
+R17036:17036 PLF.UseTactics <> b:65 var
+R17040:17043 PLF.Imp <> :::'true' not
+R17051:17060 PLF.Hoare <> bassertion def
+R17062:17062 PLF.UseTactics <> b:65 var
+R17065:17066 PLF.UseTactics <> st:66 var
+R17133:17142 PLF.Hoare <> bassertion def
+R17463:17476 PLF.UseTactics UnfoldsExample <> mod
+prf 17918:17927 <> demo_false
+binder 17938:17938 <> n:67
+R17950:17955 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17946:17948 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17943:17943 Corelib.Init.Datatypes <> S constr
+R17945:17945 PLF.UseTactics <> n:67 var
+R17957:17959 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17956:17956 PLF.UseTactics <> n:67 var
+prf 18144:18157 <> demo_false_arg
+R18163:18163 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18188:18194 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 18171:18171 <> n:68
+R18179:18182 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18175:18177 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R18174:18174 PLF.UseTactics <> n:68 var
+R18183:18187 Corelib.Init.Logic <> False ind
+R18200:18205 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18196:18198 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R18207:18209 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+prf 18453:18465 <> demo_tryfalse
+binder 18476:18476 <> n:69
+R18488:18493 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18484:18486 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18481:18481 Corelib.Init.Datatypes <> S constr
+R18483:18483 PLF.UseTactics <> n:69 var
+R18495:18497 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18494:18494 PLF.UseTactics <> n:69 var
+mod 18837:18846 <> GenExample
+R18858:18861 PLF.Stlc <> <> mod
+R18873:18876 PLF.Stlc STLC <> mod
+R18888:18891 PLF.Maps <> <> mod
+prf 18901:18929 GenExample substitution_preserves_typing
+binder 18940:18944 <> Gamma:70
+binder 18946:18946 <> x:71
+binder 18948:18948 <> U:72
+binder 18950:18950 <> t:73
+binder 18952:18952 <> v:74
+binder 18954:18954 <> T:75
+R18992:18997 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18959:18961 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18977:18981 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18983:18987 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18989:18991 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18963:18967 PLF.Maps <> :::x_'|->'_x_';'_x not
+R18969:18971 PLF.Maps <> :::x_'|->'_x_';'_x not
+R18972:18976 PLF.UseTactics <> Gamma:70 var
+R18962:18962 PLF.UseTactics <> x:71 var
+R18968:18968 PLF.UseTactics <> U:72 var
+R18982:18982 PLF.UseTactics <> t:73 var
+R18988:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:18988 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R18988:18988 PLF.UseTactics <> T:75 var
+R19021:19027 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18998:19000 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19006:19010 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19012:19016 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19018:19020 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19001:19005 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R19011:19011 PLF.UseTactics <> v:74 var
+R19017:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:19017 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R19017:19017 PLF.UseTactics <> U:72 var
+R19028:19030 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19036:19040 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19048:19052 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19054:19056 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R19031:19035 PLF.UseTactics <> Gamma:70 var
+R19041:-1 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R0:19044 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R19046:19046 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R19042:19042 PLF.UseTactics <> x:71 var
+R19045:19045 PLF.UseTactics <> v:74 var
+R19047:19047 PLF.UseTactics <> t:73 var
+R19053:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:19053 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R19053:19053 PLF.UseTactics <> T:75 var
+R19444:19453 PLF.UseTactics GenExample <> mod
+mod 19780:19790 <> SkipExample
+prf 20074:20084 SkipExample demo_admits
+R20088:20091 Corelib.Init.Logic <> True ind
+R20127:20129 Corelib.Init.Datatypes <> nat ind
+binder 20121:20121 <> n:76
+binder 20123:20123 <> m:77
+R20143:20145 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20132:20132 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20138:20141 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20134:20136 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20137:20137 PLF.UseTactics <> n:76 var
+R20142:20142 PLF.UseTactics <> m:77 var
+R20147:20149 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20146:20146 PLF.UseTactics <> n:76 var
+R20150:20150 PLF.UseTactics <> m:77 var
+R20127:20129 Corelib.Init.Datatypes <> nat ind
+binder 20121:20121 <> n:78
+binder 20123:20123 <> m:79
+R20143:20145 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20132:20132 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20138:20141 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20134:20136 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20137:20137 PLF.UseTactics <> n:78 var
+R20142:20142 PLF.UseTactics <> m:79 var
+R20147:20149 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20146:20146 PLF.UseTactics <> n:78 var
+R20150:20150 PLF.UseTactics <> m:79 var
+prf 20310:20320 SkipExample mult_plus_0
+R20337:20339 Corelib.Init.Datatypes <> nat ind
+binder 20331:20331 <> n:80
+binder 20333:20333 <> m:81
+R20355:20357 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20344:20344 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20350:20353 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20346:20348 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20345:20345 PLF.UseTactics <> n:80 var
+R20354:20354 PLF.UseTactics <> m:81 var
+R20359:20361 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R20358:20358 PLF.UseTactics <> n:80 var
+R20362:20362 PLF.UseTactics <> m:81 var
+R20437:20439 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20433:20435 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20437:20439 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20433:20435 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20549:20551 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20545:20547 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20549:20551 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20545:20547 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+binder 20726:20726 <> a:82
+R20734:20736 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20730:20732 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20729:20729 PLF.UseTactics <> a:82 var
+R20737:20737 PLF.UseTactics <> a:82 var
+binder 20726:20726 <> a:83
+R20734:20736 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20730:20732 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R20729:20729 PLF.UseTactics <> a:83 var
+R20737:20737 PLF.UseTactics <> a:83 var
+R21283:21285 PLF.Imp <> <> mod
+prf 21296:21314 SkipExample ceval_deterministic
+binder 21324:21324 <> c:84
+binder 21326:21327 <> st:85
+binder 21329:21331 <> st1:86
+binder 21333:21335 <> st2:87
+R21355:21360 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21342:21345 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R21347:21351 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R21346:21346 PLF.UseTactics <> c:84 var
+R21340:21341 PLF.UseTactics <> st:85 var
+R21352:21354 PLF.UseTactics <> st1:86 var
+R21376:21381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21363:21366 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R21368:21372 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R21367:21367 PLF.UseTactics <> c:84 var
+R21361:21362 PLF.UseTactics <> st:85 var
+R21373:21375 PLF.UseTactics <> st2:87 var
+R21385:21387 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21382:21384 PLF.UseTactics <> st1:86 var
+R21388:21390 PLF.UseTactics <> st2:87 var
+R21947:21949 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21947:21949 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22255:22265 PLF.UseTactics SkipExample <> mod
+mod 22377:22388 <> SortExamples
+R22400:22402 PLF.Imp <> <> mod
+prf 22603:22621 SortExamples ceval_deterministic
+binder 22631:22631 <> c:88
+binder 22633:22634 <> st:89
+binder 22636:22638 <> st1:90
+binder 22640:22642 <> st2:91
+R22662:22667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22649:22652 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R22654:22658 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R22653:22653 PLF.UseTactics <> c:88 var
+R22647:22648 PLF.UseTactics <> st:89 var
+R22659:22661 PLF.UseTactics <> st1:90 var
+R22683:22688 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22670:22673 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R22675:22679 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R22674:22674 PLF.UseTactics <> c:88 var
+R22668:22669 PLF.UseTactics <> st:89 var
+R22680:22682 PLF.UseTactics <> st2:91 var
+R22692:22694 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22689:22691 PLF.UseTactics <> st1:90 var
+R22695:22697 PLF.UseTactics <> st2:91 var
+R22922:22933 PLF.UseTactics SortExamples <> mod
+mod 25282:25293 <> ExamplesLets
+R25403:25406 PLF.Maps <> <> mod
+R25416:25426 PLF.Sub STLCSub <> mod
+R25436:25441 Stdlib.Strings.String <> <> mod
+ax 25451:25470 ExamplesLets typing_inversion_var
+binder 25481:25485 <> Gamma:92
+R25490:25495 Stdlib.Strings.String <> string ind
+binder 25488:25488 <> x:93
+binder 25498:25498 <> T:94
+R25526:25531 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25503:25505 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25511:25515 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25517:25521 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25523:25525 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25506:25510 PLF.UseTactics <> Gamma:92 var
+R25516:25516 PLF.UseTactics <> x:93 var
+R25522:-1 PLF.Sub STLCSub :stlc_ty:stlc_scope:x not
+R0:25522 PLF.Sub STLCSub :stlc_ty:stlc_scope:x not
+R25522:25522 PLF.UseTactics <> T:94 var
+R25532:25538 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25540:25545 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25539:25539 <> S:95
+R25562:25565 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R25553:25555 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25546:25550 PLF.UseTactics <> Gamma:92 var
+R25552:25552 PLF.UseTactics <> x:93 var
+R25556:25559 Corelib.Init.Datatypes <> Some constr
+R25561:25561 PLF.UseTactics <> S:95 var
+R25567:25570 PLF.Sub STLCSub :::x_'<:'_x not
+R25566:25566 PLF.UseTactics <> S:95 var
+R25571:25571 PLF.UseTactics <> T:94 var
+prf 25829:25839 ExamplesLets demo_lets_1
+R25853:25859 PLF.Sub STLCSub context def
+binder 25851:25851 <> G:98
+R25865:25870 Stdlib.Strings.String <> string ind
+binder 25863:25863 <> x:99
+R25876:25877 PLF.Sub STLCSub ty ind
+binder 25874:25874 <> T:100
+R25902:25907 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25883:25885 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25887:25891 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25893:25897 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25899:25901 PLF.Sub STLCSub ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25886:25886 PLF.UseTactics <> G:98 var
+R25892:25892 PLF.UseTactics <> x:99 var
+R25898:-1 PLF.Sub STLCSub :stlc_ty:stlc_scope:x not
+R0:25898 PLF.Sub STLCSub :stlc_ty:stlc_scope:x not
+R25898:25898 PLF.UseTactics <> T:100 var
+R25908:25911 Corelib.Init.Logic <> True ind
+R25977:25996 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R25977:25996 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R26087:26106 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R26087:26106 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+prf 26548:26558 ExamplesLets demo_lets_2
+R26572:26578 PLF.Sub STLCSub context def
+binder 26570:26570 <> G:101
+R26584:26589 Stdlib.Strings.String <> string ind
+binder 26582:26582 <> x:102
+R26595:26596 PLF.Sub STLCSub ty ind
+binder 26593:26593 <> T:103
+R26600:26603 Corelib.Init.Logic <> True ind
+R26652:26671 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R26679:26681 PLF.LibTactics <> ::ltac_scope:'___' not
+R26652:26671 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R26679:26681 PLF.LibTactics <> ::ltac_scope:'___' not
+prf 27060:27070 ExamplesLets demo_lets_3
+R27084:27089 Stdlib.Strings.String <> string ind
+binder 27082:27082 <> x:104
+R27093:27096 Corelib.Init.Logic <> True ind
+R27141:27160 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R27164:27166 PLF.LibTactics <> ::ltac_scope:'___' not
+R27141:27160 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R27164:27166 PLF.LibTactics <> ::ltac_scope:'___' not
+prf 27346:27356 ExamplesLets demo_lets_4
+R27360:27363 Corelib.Init.Logic <> True ind
+R27396:27415 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R27417:27419 PLF.LibTactics <> ::ltac_scope:'___' not
+R27396:27415 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R27417:27419 PLF.LibTactics <> ::ltac_scope:'___' not
+prf 27624:27634 ExamplesLets demo_lets_5
+R27638:27641 Corelib.Init.Logic <> True ind
+R27661:27680 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+R27661:27680 PLF.UseTactics ExamplesLets typing_inversion_var prfax
+prf 28117:28136 ExamplesLets demo_lets_underscore
+R28142:28142 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28172:28178 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 28150:28150 <> n:105
+binder 28152:28152 <> m:106
+R28161:28164 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28156:28159 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R28155:28155 PLF.UseTactics <> n:105 var
+R28160:28160 PLF.UseTactics <> m:106 var
+R28166:28168 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R28165:28165 PLF.UseTactics <> n:105 var
+R28170:28170 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R28169:28169 PLF.UseTactics <> m:106 var
+R28179:28182 Corelib.Init.Logic <> True ind
+R28605:28606 PLF.LibTactics <> ::ltac_scope:'__' not
+R28605:28606 PLF.LibTactics <> ::ltac_scope:'__' not
+R29083:29094 PLF.UseTactics ExamplesLets <> mod

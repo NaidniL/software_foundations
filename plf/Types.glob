@@ -1,0 +1,841 @@
+DIGEST 153254c55db972a37882ab740c8058b1
+FPLF.Types
+R686:690 Stdlib.Arith.Arith <> <> lib
+R717:720 PLF.Maps <> <> lib
+R747:755 PLF.Smallstep <> <> lib
+R808:812 PLF.Types <> multi ind
+mod 1774:1775 <> TM
+ind 1789:1790 TM tm
+constr 1806:1808 TM tru
+constr 1819:1821 TM fls
+constr 1832:1834 TM ite
+constr 1863:1865 TM zro
+constr 1876:1878 TM scc
+constr 1895:1897 TM prd
+constr 1914:1918 TM iszro
+R1812:1813 PLF.Types <> tm:1 ind
+R1825:1826 PLF.Types <> tm:1 ind
+R1840:1843 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1838:1839 PLF.Types <> tm:1 ind
+R1846:1849 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1844:1845 PLF.Types <> tm:1 ind
+R1852:1855 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1850:1851 PLF.Types <> tm:1 ind
+R1856:1857 PLF.Types <> tm:1 ind
+R1869:1870 PLF.Types <> tm:1 ind
+R1884:1887 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1882:1883 PLF.Types <> tm:1 ind
+R1888:1889 PLF.Types <> tm:1 ind
+R1903:1906 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1901:1902 PLF.Types <> tm:1 ind
+R1907:1908 PLF.Types <> tm:1 ind
+R1924:1927 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1922:1923 PLF.Types <> tm:1 ind
+R1928:1929 PLF.Types <> tm:1 ind
+scheme 1789:1790 TM tm_rect
+scheme 1789:1790 TM tm_ind
+scheme 1789:1790 TM tm_rec
+scheme 1789:1790 TM tm_sind
+R2004:2007 Corelib.Init.Datatypes <> true constr
+not 1991:1991 TM ::tm_scope:'true'
+R2055:2057 PLF.Types TM tru constr
+not 2042:2042 TM :tm:tm_scope:'true'
+R2120:2124 Corelib.Init.Datatypes <> false constr
+not 2106:2106 TM ::tm_scope:'false'
+R2173:2175 PLF.Types TM fls constr
+not 2159:2159 TM :tm:tm_scope:'false'
+not 2224:2224 TM ::tm_scope:'<{'_x_'}>'
+not 2285:2285 TM :tm:tm_scope:'('_x_')'
+not 2348:2348 TM :tm:tm_scope:x
+R2434:2436 PLF.Types TM zro constr
+not 2424:2424 TM :tm:tm_scope:'0'
+not 2485:2485 TM ::tm_scope:'0'
+R2545:2547 PLF.Types TM scc constr
+not 2530:2530 TM :tm:tm_scope:'succ'_x
+R2639:2641 PLF.Types TM prd constr
+not 2624:2624 TM :tm:tm_scope:'pred'_x
+R2735:2739 PLF.Types TM iszro constr
+not 2718:2718 TM :tm:tm_scope:'iszero'_x
+R2847:2849 PLF.Types TM ite constr
+not 2816:2816 TM :tm:tm_scope:'if'_x_'then'_x_'else'_x
+ind 3103:3108 TM bvalue
+constr 3130:3136 TM bv_true
+constr 3162:3169 TM bv_false
+R3114:3117 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3112:3113 PLF.Types TM tm ind
+R3140:3145 PLF.Types <> bvalue:3 ind
+R3147:3149 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3154:3156 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3150:3153 PLF.Types TM :tm:tm_scope:'true' not
+R3173:3178 PLF.Types <> bvalue:3 ind
+R3180:3182 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3188:3190 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3183:3187 PLF.Types TM :tm:tm_scope:'false' not
+scheme 3103:3108 TM bvalue_ind
+scheme 3103:3108 TM bvalue_sind
+ind 3204:3209 TM nvalue
+constr 3231:3234 TM nv_0
+constr 3257:3263 TM nv_succ
+R3215:3218 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3213:3214 PLF.Types TM tm ind
+R3238:3243 PLF.Types <> nvalue:5 ind
+R3245:3247 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3249:3251 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3248:3248 PLF.Types TM :tm:tm_scope:'0' not
+binder 3274:3274 <> t:7
+R3285:3288 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3277:3282 PLF.Types <> nvalue:5 ind
+R3284:3284 PLF.Types <> t:7 var
+R3289:3294 PLF.Types <> nvalue:5 ind
+R3296:3298 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3305:3307 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R3299:3303 PLF.Types TM :tm:tm_scope:'succ'_x not
+R3304:3304 PLF.Types <> t:7 var
+scheme 3204:3209 TM nvalue_ind
+scheme 3204:3209 TM nvalue_sind
+def 3322:3326 TM value
+R3333:3334 PLF.Types TM tm ind
+binder 3329:3329 <> t:8
+R3348:3351 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R3340:3345 PLF.Types TM bvalue ind
+R3347:3347 PLF.Types <> t:8 var
+R3352:3357 PLF.Types TM nvalue ind
+R3359:3359 PLF.Types <> t:8 var
+R3381:3386 PLF.Types <> bvalue ind
+R3388:3393 PLF.Types <> nvalue ind
+R3415:3419 PLF.Types TM value def
+ind 5227:5230 TM step
+constr 5258:5266 TM ST_IfTrue
+constr 5331:5340 TM ST_IfFalse
+constr 5406:5410 TM ST_If
+constr 5520:5526 TM ST_Succ
+constr 5608:5615 TM ST_Pred0
+constr 5654:5664 TM ST_PredSucc
+constr 5732:5738 TM ST_Pred
+constr 5820:5829 TM ST_IsZero0
+constr 5873:5885 TM ST_IsZeroSucc
+constr 5966:5974 TM ST_IsZero
+R5236:5239 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5234:5235 PLF.Types TM tm ind
+R5242:5245 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5240:5241 PLF.Types TM tm ind
+R6080:6083 PLF.Types <> step:10 ind
+binder 5277:5278 <> t1:11
+binder 5280:5281 <> t2:12
+R5319:5323 PLF.Types TM :::x_'-->'_x not
+R5290:5292 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5316:5318 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5293:5295 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5300:5305 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5308:5313 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5296:5299 PLF.Types TM :tm:tm_scope:'true' not
+R5306:5307 PLF.Types <> t1:11 var
+R5314:5315 PLF.Types <> t2:12 var
+R5324:5325 PLF.Types <> t1:11 var
+binder 5351:5352 <> t1:13
+binder 5354:5355 <> t2:14
+R5394:5398 PLF.Types TM :::x_'-->'_x not
+R5364:5366 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5391:5393 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5367:5369 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5375:5380 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5383:5388 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5370:5374 PLF.Types TM :tm:tm_scope:'false' not
+R5381:5382 PLF.Types <> t1:13 var
+R5389:5390 PLF.Types <> t2:14 var
+R5399:5400 PLF.Types <> t2:14 var
+binder 5421:5421 <> c:15
+binder 5423:5424 <> c':16
+binder 5426:5427 <> t2:17
+binder 5429:5430 <> t3:18
+R5447:5456 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5440:5444 PLF.Types TM :::x_'-->'_x not
+R5439:5439 PLF.Types <> c:15 var
+R5445:5446 PLF.Types <> c':16 var
+R5483:5487 PLF.Types TM :::x_'-->'_x not
+R5457:5459 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5480:5482 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5460:5462 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5464:5469 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5472:5477 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5463:5463 PLF.Types <> c:15 var
+R5470:5471 PLF.Types <> t2:17 var
+R5478:5479 PLF.Types <> t3:18 var
+R5488:5490 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5512:5514 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5491:5493 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5496:5501 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5504:5509 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R5494:5495 PLF.Types <> c':16 var
+R5502:5503 PLF.Types <> t2:17 var
+R5510:5511 PLF.Types <> t3:18 var
+binder 5537:5538 <> t1:19
+binder 5540:5542 <> t1':20
+R5561:5570 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5553:5557 PLF.Types TM :::x_'-->'_x not
+R5551:5552 PLF.Types <> t1:19 var
+R5558:5560 PLF.Types <> t1':20 var
+R5584:5588 PLF.Types TM :::x_'-->'_x not
+R5571:5573 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5581:5583 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5574:5578 PLF.Types TM :tm:tm_scope:'succ'_x not
+R5579:5580 PLF.Types <> t1:19 var
+R5589:5591 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5600:5602 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5592:5596 PLF.Types TM :tm:tm_scope:'succ'_x not
+R5597:5599 PLF.Types <> t1':20 var
+R5637:5641 PLF.Types TM :::x_'-->'_x not
+R5625:5627 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5634:5636 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5628:5632 PLF.Types TM :tm:tm_scope:'pred'_x not
+R5633:5633 PLF.Types TM :tm:tm_scope:'0' not
+R5642:5644 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5646:5648 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5645:5645 PLF.Types TM :tm:tm_scope:'0' not
+binder 5675:5675 <> v:21
+R5692:5701 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5684:5689 PLF.Types TM nvalue ind
+R5691:5691 PLF.Types <> v:21 var
+R5721:5725 PLF.Types TM :::x_'-->'_x not
+R5702:5704 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5718:5720 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5705:5709 PLF.Types TM :tm:tm_scope:'pred'_x not
+R5710:5710 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R5717:5717 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R5711:5715 PLF.Types TM :tm:tm_scope:'succ'_x not
+R5716:5716 PLF.Types <> v:21 var
+R5726:5726 PLF.Types <> v:21 var
+binder 5749:5750 <> t1:22
+binder 5752:5754 <> t1':23
+R5773:5782 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5765:5769 PLF.Types TM :::x_'-->'_x not
+R5763:5764 PLF.Types <> t1:22 var
+R5770:5772 PLF.Types <> t1':23 var
+R5796:5800 PLF.Types TM :::x_'-->'_x not
+R5783:5785 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5793:5795 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5786:5790 PLF.Types TM :tm:tm_scope:'pred'_x not
+R5791:5792 PLF.Types <> t1:22 var
+R5801:5803 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5812:5814 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5804:5808 PLF.Types TM :tm:tm_scope:'pred'_x not
+R5809:5811 PLF.Types <> t1':23 var
+R5853:5857 PLF.Types TM :::x_'-->'_x not
+R5839:5841 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5850:5852 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5842:5848 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R5849:5849 PLF.Types TM :tm:tm_scope:'0' not
+R5858:5860 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5865:5867 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5861:5864 PLF.Types TM :tm:tm_scope:'true' not
+binder 5896:5896 <> v:24
+R5914:5923 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5906:5911 PLF.Types TM nvalue ind
+R5913:5913 PLF.Types <> v:24 var
+R5945:5949 PLF.Types TM :::x_'-->'_x not
+R5924:5926 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5942:5944 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5927:5933 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R5934:5934 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R5941:5941 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R5935:5939 PLF.Types TM :tm:tm_scope:'succ'_x not
+R5940:5940 PLF.Types <> v:24 var
+R5950:5952 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5958:5960 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R5953:5957 PLF.Types TM :tm:tm_scope:'false' not
+binder 5985:5986 <> t1:25
+binder 5988:5990 <> t1':26
+R6009:6018 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6001:6005 PLF.Types TM :::x_'-->'_x not
+R5999:6000 PLF.Types <> t1:25 var
+R6006:6008 PLF.Types <> t1':26 var
+R6034:6038 PLF.Types TM :::x_'-->'_x not
+R6019:6021 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R6031:6033 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R6022:6028 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R6029:6030 PLF.Types <> t1:25 var
+R6039:6041 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R6052:6054 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R6042:6048 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R6049:6051 PLF.Types <> t1':26 var
+scheme 5227:5230 TM step_ind
+scheme 5227:5230 TM step_sind
+R6080:6083 PLF.Types TM step ind
+not 6063:6063 TM :::x_'-->'_x
+R6111:6114 PLF.Types <> step ind
+abbrev 7191:7206 TM step_normal_form
+R7212:7222 PLF.Smallstep <> normal_form def
+R7224:7227 PLF.Types TM step ind
+def 7243:7247 TM stuck
+R7254:7255 PLF.Types TM tm ind
+binder 7250:7250 <> t:27
+R7288:7291 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7270:7285 PLF.Types TM step_normal_form abbrev
+R7287:7287 PLF.Types <> t:27 var
+R7292:7293 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R7294:7298 PLF.Types TM value def
+R7300:7300 PLF.Types <> t:27 var
+R7316:7320 PLF.Types TM stuck def
+def 7400:7417 TM some_term_is_stuck
+R7423:7429 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R7431:7432 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 7430:7430 <> t:28
+R7433:7437 PLF.Types TM stuck def
+R7439:7439 PLF.Types <> t:28 var
+R7459:7461 PLF.Types TM scc constr
+R7463:7465 PLF.Types TM tru constr
+R7459:7461 PLF.Types TM scc constr
+R7463:7465 PLF.Types TM tru constr
+R7478:7482 PLF.Types TM stuck def
+R7503:7518 PLF.Smallstep <> normal_form def
+prf 7979:7989 TM value_is_nf
+binder 8000:8000 <> t:29
+R8012:8015 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8005:8009 PLF.Types TM value def
+R8011:8011 PLF.Types <> t:29 var
+R8016:8031 PLF.Types TM step_normal_form abbrev
+R8033:8033 PLF.Types <> t:29 var
+R8064:8079 PLF.Smallstep <> normal_form def
+prf 8987:9004 TM step_deterministic
+R9009:9021 PLF.Smallstep <> deterministic def
+R9023:9026 PLF.Types TM step ind
+R9056:9068 PLF.Smallstep <> deterministic def
+R9327:9331 PLF.Types TM value def
+R9327:9331 PLF.Types TM value def
+R9367:9377 PLF.Types TM value_is_nf thm
+R9367:9377 PLF.Types TM value_is_nf thm
+R9393:9408 PLF.Smallstep <> normal_form def
+R9411:9421 PLF.Smallstep <> normal_form def
+R9517:9521 PLF.Types TM value def
+R9517:9521 PLF.Types TM value def
+R9559:9569 PLF.Types TM value_is_nf thm
+R9559:9569 PLF.Types TM value_is_nf thm
+R9585:9600 PLF.Smallstep <> normal_form def
+R9603:9613 PLF.Smallstep <> normal_form def
+R9759:9763 PLF.Types TM value def
+R9759:9763 PLF.Types TM value def
+R9799:9809 PLF.Types TM value_is_nf thm
+R9799:9809 PLF.Types TM value_is_nf thm
+R9825:9840 PLF.Smallstep <> normal_form def
+R9843:9853 PLF.Smallstep <> normal_form def
+R9949:9953 PLF.Types TM value def
+R9949:9953 PLF.Types TM value def
+R9990:10000 PLF.Types TM value_is_nf thm
+R9990:10000 PLF.Types TM value_is_nf thm
+R10016:10031 PLF.Smallstep <> normal_form def
+R10034:10044 PLF.Smallstep <> normal_form def
+ind 10658:10659 TM ty
+constr 10675:10678 TM Bool
+constr 10689:10691 TM Nat
+R10682:10683 PLF.Types <> ty:30 ind
+R10695:10696 PLF.Types <> ty:30 ind
+scheme 10658:10659 TM ty_rect
+scheme 10658:10659 TM ty_ind
+scheme 10658:10659 TM ty_rec
+scheme 10658:10659 TM ty_sind
+R12134:12136 PLF.Types TM Nat constr
+not 12123:12123 TM :ty::'Nat'
+R12175:12178 PLF.Types TM Bool constr
+not 12163:12163 TM :ty::'Bool'
+not 12205:12205 TM :ty::x
+ind 12346:12353 TM has_type
+constr 12381:12386 TM T_True
+constr 12425:12431 TM T_False
+constr 12471:12474 TM T_If
+constr 12636:12638 TM T_0
+constr 12673:12678 TM T_Succ
+constr 12761:12766 TM T_Pred
+constr 12849:12856 TM T_Iszero
+R12359:12362 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12357:12358 PLF.Types TM tm ind
+R12365:12368 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12363:12364 PLF.Types TM ty ind
+R12973:12980 PLF.Types <> has_type:33 ind
+R12397:12403 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12408:12412 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12417:12419 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12404:12407 PLF.Types TM :tm:tm_scope:'true' not
+R12413:12416 PLF.Types TM :ty::'Bool' not
+R12442:12448 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12454:12458 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12463:12465 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12449:12453 PLF.Types TM :tm:tm_scope:'false' not
+R12459:12462 PLF.Types TM :ty::'Bool' not
+binder 12485:12486 <> t1:34
+binder 12488:12489 <> t2:35
+binder 12491:12492 <> t3:36
+binder 12494:12494 <> T:37
+R12525:12535 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12504:12510 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12513:12517 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12522:12524 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12511:12512 PLF.Types <> t1:34 var
+R12518:12521 PLF.Types TM :ty::'Bool' not
+R12554:12564 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12536:12542 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12545:12549 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12551:12553 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12543:12544 PLF.Types <> t2:35 var
+R12550:-1 PLF.Types TM :ty::x not
+R0:12550 PLF.Types TM :ty::x not
+R12550:12550 PLF.Types <> T:37 var
+R12583:12593 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12565:12571 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12574:12578 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12580:12582 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12572:12573 PLF.Types <> t3:36 var
+R12579:-1 PLF.Types TM :ty::x not
+R0:12579 PLF.Types TM :ty::x not
+R12579:12579 PLF.Types <> T:37 var
+R12594:12600 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12622:12626 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12628:12630 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12601:12603 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R12606:12611 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R12614:12619 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R12604:12605 PLF.Types <> t1:34 var
+R12612:12613 PLF.Types <> t2:35 var
+R12620:12621 PLF.Types <> t3:36 var
+R12627:-1 PLF.Types TM :ty::x not
+R0:12627 PLF.Types TM :ty::x not
+R12627:12627 PLF.Types <> T:37 var
+R12649:12655 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12657:12661 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12665:12667 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12656:12656 PLF.Types TM :tm:tm_scope:'0' not
+R12662:12664 PLF.Types TM :ty::'Nat' not
+binder 12689:12690 <> t1:38
+R12720:12730 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12700:12706 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12709:12713 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12717:12719 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12707:12708 PLF.Types <> t1:38 var
+R12714:12716 PLF.Types TM :ty::'Nat' not
+R12731:12737 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12745:12749 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12753:12755 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12738:12742 PLF.Types TM :tm:tm_scope:'succ'_x not
+R12743:12744 PLF.Types <> t1:38 var
+R12750:12752 PLF.Types TM :ty::'Nat' not
+binder 12777:12778 <> t1:39
+R12808:12818 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12788:12794 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12797:12801 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12805:12807 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12795:12796 PLF.Types <> t1:39 var
+R12802:12804 PLF.Types TM :ty::'Nat' not
+R12819:12825 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12833:12837 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12841:12843 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12826:12830 PLF.Types TM :tm:tm_scope:'pred'_x not
+R12831:12832 PLF.Types <> t1:39 var
+R12838:12840 PLF.Types TM :ty::'Nat' not
+binder 12867:12868 <> t1:40
+R12898:12908 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12878:12884 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12887:12891 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12895:12897 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12885:12886 PLF.Types <> t1:40 var
+R12892:12894 PLF.Types TM :ty::'Nat' not
+R12909:12915 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12925:12929 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12934:12936 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R12916:12922 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R12923:12924 PLF.Types <> t1:40 var
+R12930:12933 PLF.Types TM :ty::'Bool' not
+scheme 12346:12353 TM has_type_ind
+scheme 12346:12353 TM has_type_sind
+R12973:12980 PLF.Types TM has_type ind
+not 12945:12945 TM :::'<{'_'|--'_x_'\in'_x_'}>'
+R13007:13014 PLF.Types <> has_type ind
+def 13033:13042 TM has_type_1
+R13048:13054 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13084:13088 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13092:13094 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13055:13057 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13063:13068 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13070:13075 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13058:13062 PLF.Types TM :tm:tm_scope:'false' not
+R13069:13069 PLF.Types TM :tm:tm_scope:'0' not
+R13076:13076 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R13083:13083 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R13077:13081 PLF.Types TM :tm:tm_scope:'succ'_x not
+R13082:13082 PLF.Types TM :tm:tm_scope:'0' not
+R13089:13091 PLF.Types TM :ty::'Nat' not
+R13112:13115 PLF.Types TM T_If constr
+R13112:13115 PLF.Types TM T_If constr
+R13128:13134 PLF.Types TM T_False constr
+R13128:13134 PLF.Types TM T_False constr
+R13147:13149 PLF.Types TM T_0 constr
+R13147:13149 PLF.Types TM T_0 constr
+R13162:13167 PLF.Types TM T_Succ constr
+R13162:13167 PLF.Types TM T_Succ constr
+R13176:13178 PLF.Types TM T_0 constr
+R13176:13178 PLF.Types TM T_0 constr
+def 13610:13621 TM not_has_type
+R13627:13628 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13629:13635 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13661:13665 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13670:13672 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13636:13638 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13644:13649 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13651:13656 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13639:13643 PLF.Types TM :tm:tm_scope:'false' not
+R13650:13650 PLF.Types TM :tm:tm_scope:'0' not
+R13657:13660 PLF.Types TM :tm:tm_scope:'true' not
+R13666:13669 PLF.Types TM :ty::'Bool' not
+def 13734:13746 TM not_has_type'
+R13752:13753 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R13754:13760 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13805:13809 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13814:13816 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R13761:13763 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13779:13784 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13795:13800 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R13764:13770 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R13771:13771 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R13778:13778 PLF.Types TM :tm:tm_scope:'('_x_')' not
+R13772:13776 PLF.Types TM :tm:tm_scope:'succ'_x not
+R13777:13777 PLF.Types TM :tm:tm_scope:'0' not
+R13785:13789 PLF.Types TM :tm:tm_scope:'succ'_x not
+R13790:13794 PLF.Types TM :tm:tm_scope:'false' not
+R13801:13804 PLF.Types TM :tm:tm_scope:'true' not
+R13810:13813 PLF.Types TM :ty::'Bool' not
+def 13959:13987 TM succ_hastype_nat__hastype_nat
+binder 13998:13998 <> t:41
+R14028:14033 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14003:14010 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14017:14021 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14025:14027 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14011:14015 PLF.Types TM :tm:tm_scope:'succ'_x not
+R14016:14016 PLF.Types <> t:41 var
+R14022:14024 PLF.Types TM :ty::'Nat' not
+R14034:14040 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14042:14046 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14050:14052 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14041:14041 PLF.Types <> t:41 var
+R14047:14049 PLF.Types TM :ty::'Nat' not
+prf 14387:14400 TM bool_canonical
+binder 14411:14411 <> t:42
+R14436:14439 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14416:14422 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14424:14428 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14433:14435 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14423:14423 PLF.Types <> t:42 var
+R14429:14432 PLF.Types TM :ty::'Bool' not
+R14447:14450 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14440:14444 PLF.Types TM value def
+R14446:14446 PLF.Types <> t:42 var
+R14451:14456 PLF.Types TM bvalue ind
+R14458:14458 PLF.Types <> t:42 var
+prf 14589:14601 TM nat_canonical
+binder 14612:14612 <> t:43
+R14636:14639 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14617:14623 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14625:14629 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14633:14635 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R14624:14624 PLF.Types <> t:43 var
+R14630:14632 PLF.Types TM :ty::'Nat' not
+R14647:14650 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14640:14644 PLF.Types TM value def
+R14646:14646 PLF.Types <> t:43 var
+R14651:14656 PLF.Types TM nvalue ind
+R14658:14658 PLF.Types <> t:43 var
+prf 15170:15177 TM progress
+binder 15188:15188 <> t:44
+binder 15190:15190 <> T:45
+R15212:15217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15195:15201 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R15203:15207 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R15209:15211 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R15202:15202 PLF.Types <> t:44 var
+R15208:-1 PLF.Types TM :ty::x not
+R0:15208 PLF.Types TM :ty::x not
+R15208:15208 PLF.Types <> T:45 var
+R15225:15228 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R15218:15222 PLF.Types TM value def
+R15224:15224 PLF.Types <> t:44 var
+R15229:15235 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R15238:15239 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 15236:15237 <> t':46
+R15241:15245 PLF.Types TM :::x_'-->'_x not
+R15240:15240 PLF.Types <> t:44 var
+R15246:15247 PLF.Types <> t':46 var
+R15711:15724 PLF.Types TM bool_canonical thm
+R15711:15724 PLF.Types TM bool_canonical thm
+R15880:15882 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R15905:15907 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R15883:15885 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R15889:15894 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R15897:15902 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R15880:15882 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R15905:15907 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R15883:15885 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R15889:15894 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R15897:15902 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R16036:16042 PLF.Types TM nv_succ constr
+R16036:16042 PLF.Types TM nv_succ constr
+R16088:16089 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16096:16097 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16090:16094 PLF.Types TM :tm:tm_scope:'succ'_x not
+R16088:16089 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16096:16097 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16090:16094 PLF.Types TM :tm:tm_scope:'succ'_x not
+R16106:16112 PLF.Types TM ST_Succ constr
+R16106:16112 PLF.Types TM ST_Succ constr
+R16234:16235 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16237:16238 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16236:16236 PLF.Types TM :tm:tm_scope:'0' not
+R16234:16235 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16237:16238 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16236:16236 PLF.Types TM :tm:tm_scope:'0' not
+R16247:16254 PLF.Types TM ST_Pred0 constr
+R16247:16254 PLF.Types TM ST_Pred0 constr
+R16282:16292 PLF.Types TM ST_PredSucc constr
+R16282:16292 PLF.Types TM ST_PredSucc constr
+R16340:16341 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16348:16349 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16342:16346 PLF.Types TM :tm:tm_scope:'pred'_x not
+R16340:16341 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16348:16349 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16342:16346 PLF.Types TM :tm:tm_scope:'pred'_x not
+R16358:16364 PLF.Types TM ST_Pred constr
+R16358:16364 PLF.Types TM ST_Pred constr
+R16485:16487 PLF.Types TM tru constr
+R16485:16487 PLF.Types TM tru constr
+R16496:16505 PLF.Types TM ST_IsZero0 constr
+R16496:16505 PLF.Types TM ST_IsZero0 constr
+R16524:16526 PLF.Types TM fls constr
+R16524:16526 PLF.Types TM fls constr
+R16535:16547 PLF.Types TM ST_IsZeroSucc constr
+R16535:16547 PLF.Types TM ST_IsZeroSucc constr
+R16595:16596 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16605:16606 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16597:16603 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R16595:16596 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16605:16606 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R16597:16603 PLF.Types TM :tm:tm_scope:'iszero'_x not
+R16615:16623 PLF.Types TM ST_IsZero constr
+R16615:16623 PLF.Types TM ST_IsZero constr
+def 17738:17778 TM manual_grade_for_finish_progress_informal
+R17782:17787 Corelib.Init.Datatypes <> option ind
+R17793:17793 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R17790:17792 Corelib.Init.Datatypes <> nat ind
+R17794:17799 Stdlib.Strings.String <> string ind
+R17805:17808 Corelib.Init.Datatypes <> None constr
+prf 18298:18307 TM nvalue2nat
+binder 18317:18317 <> n:47
+R18328:18331 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18320:18325 PLF.Types TM nvalue ind
+R18327:18327 PLF.Types <> n:47 var
+R18332:18338 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18340:18344 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18348:18350 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18339:18339 PLF.Types <> n:47 var
+R18345:18347 PLF.Types TM :ty::'Nat' not
+R18399:18401 PLF.Types TM T_0 constr
+R18399:18401 PLF.Types TM T_0 constr
+R18414:18419 PLF.Types TM T_Succ constr
+R18414:18419 PLF.Types TM T_Succ constr
+prf 18511:18522 TM preservation
+binder 18533:18533 <> t:48
+binder 18535:18536 <> t':49
+binder 18538:18538 <> T:50
+R18560:18565 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18543:18549 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18551:18555 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18557:18559 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18550:18550 PLF.Types <> t:48 var
+R18556:-1 PLF.Types TM :ty::x not
+R0:18556 PLF.Types TM :ty::x not
+R18556:18556 PLF.Types <> T:50 var
+R18574:18579 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18567:18571 PLF.Types TM :::x_'-->'_x not
+R18566:18566 PLF.Types <> t:48 var
+R18572:18573 PLF.Types <> t':49 var
+R18580:18586 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18589:18593 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18595:18597 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R18587:18588 PLF.Types <> t':49 var
+R18594:-1 PLF.Types TM :ty::x not
+R0:18594 PLF.Types TM :ty::x not
+R18594:18594 PLF.Types <> T:50 var
+R19168:19171 PLF.Types TM T_If constr
+R19168:19171 PLF.Types TM T_If constr
+R19275:19280 PLF.Types TM T_Succ constr
+R19275:19280 PLF.Types TM T_Succ constr
+R19363:19372 PLF.Types TM nvalue2nat thm
+R19363:19372 PLF.Types TM nvalue2nat thm
+R19401:19406 PLF.Types TM T_Pred constr
+R19401:19406 PLF.Types TM T_Pred constr
+R19475:19480 PLF.Types TM T_True constr
+R19475:19480 PLF.Types TM T_True constr
+R19497:19503 PLF.Types TM T_False constr
+R19497:19503 PLF.Types TM T_False constr
+R19520:19527 PLF.Types TM T_Iszero constr
+R19520:19527 PLF.Types TM T_Iszero constr
+def 20810:20854 TM manual_grade_for_finish_preservation_informal
+R20858:20863 Corelib.Init.Datatypes <> option ind
+R20869:20869 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R20866:20868 Corelib.Init.Datatypes <> nat ind
+R20870:20875 Stdlib.Strings.String <> string ind
+R20881:20884 Corelib.Init.Datatypes <> None constr
+prf 21321:21333 TM preservation'
+binder 21344:21344 <> t:51
+binder 21346:21347 <> t':52
+binder 21349:21349 <> T:53
+R21371:21376 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21354:21360 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21362:21366 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21368:21370 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21361:21361 PLF.Types <> t:51 var
+R21367:-1 PLF.Types TM :ty::x not
+R0:21367 PLF.Types TM :ty::x not
+R21367:21367 PLF.Types <> T:53 var
+R21385:21390 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21378:21382 PLF.Types TM :::x_'-->'_x not
+R21377:21377 PLF.Types <> t:51 var
+R21383:21384 PLF.Types <> t':52 var
+R21391:21397 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21400:21404 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21406:21408 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R21398:21399 PLF.Types <> t':52 var
+R21405:-1 PLF.Types TM :ty::x not
+R0:21405 PLF.Types TM :ty::x not
+R21405:21405 PLF.Types <> T:53 var
+R21539:21548 PLF.Types TM nvalue2nat thm
+R21539:21548 PLF.Types TM nvalue2nat thm
+def 22113:22121 TM multistep
+R22127:22131 PLF.Smallstep <> multi ind
+R22133:22136 PLF.Types TM step ind
+R22168:22176 PLF.Types TM multistep def
+not 22149:22149 TM :::x_'-->*'_x
+prf 22211:22219 TM soundness
+binder 22230:22230 <> t:54
+binder 22232:22233 <> t':55
+binder 22235:22235 <> T:56
+R22257:22262 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22240:22246 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R22248:22252 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R22254:22256 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R22247:22247 PLF.Types <> t:54 var
+R22253:-1 PLF.Types TM :ty::x not
+R0:22253 PLF.Types TM :ty::x not
+R22253:22253 PLF.Types <> T:56 var
+R22272:22277 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22264:22269 PLF.Types TM :::x_'-->*'_x not
+R22263:22263 PLF.Types <> t:54 var
+R22270:22271 PLF.Types <> t':55 var
+R22278:22279 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R22288:22288 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R22280:22284 PLF.Types TM stuck def
+R22286:22287 PLF.Types <> t':55 var
+R22357:22364 PLF.Types TM progress thm
+R22357:22364 PLF.Types TM progress thm
+R22419:22430 PLF.Types TM preservation thm
+R22419:22430 PLF.Types TM preservation thm
+R22466:22470 PLF.Types TM stuck def
+prf 23001:23017 TM subject_expansion
+R23022:23022 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R23089:23097 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+binder 23030:23030 <> t:57
+binder 23032:23033 <> t':58
+binder 23035:23035 <> T:59
+R23068:23071 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23046:23049 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23039:23043 PLF.Types TM :::x_'-->'_x not
+R23038:23038 PLF.Types <> t:57 var
+R23044:23045 PLF.Types <> t':58 var
+R23050:23056 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23059:23063 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23065:23067 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23057:23058 PLF.Types <> t':58 var
+R23064:-1 PLF.Types TM :ty::x not
+R0:23064 PLF.Types TM :ty::x not
+R23064:23064 PLF.Types <> T:59 var
+R23072:23078 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23080:23084 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23086:23088 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23079:23079 PLF.Types <> t:57 var
+R23085:-1 PLF.Types TM :ty::x not
+R0:23085 PLF.Types TM :ty::x not
+R23085:23085 PLF.Types <> T:59 var
+R23098:23100 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R23167:23167 Corelib.Init.Logic <> ::type_scope:'~'_x not
+binder 23108:23108 <> t:60
+binder 23110:23111 <> t':61
+binder 23113:23113 <> T:62
+R23146:23149 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23124:23127 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23117:23121 PLF.Types TM :::x_'-->'_x not
+R23116:23116 PLF.Types <> t:60 var
+R23122:23123 PLF.Types <> t':61 var
+R23128:23134 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23137:23141 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23143:23145 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23135:23136 PLF.Types <> t':61 var
+R23142:-1 PLF.Types TM :ty::x not
+R0:23142 PLF.Types TM :ty::x not
+R23142:23142 PLF.Types <> T:62 var
+R23150:23156 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23158:23162 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23164:23166 PLF.Types TM :::'<{'_'|--'_x_'\in'_x_'}>' not
+R23157:23157 PLF.Types <> t:60 var
+R23163:-1 PLF.Types TM :ty::x not
+R0:23163 PLF.Types TM :ty::x not
+R23163:23163 PLF.Types <> T:62 var
+R23214:23215 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23241:23242 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23216:23218 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23224:23229 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23231:23236 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23219:23223 PLF.Types TM :tm:tm_scope:'false' not
+R23230:23230 PLF.Types TM :tm:tm_scope:'0' not
+R23237:23240 PLF.Types TM :tm:tm_scope:'true' not
+R23244:23245 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23250:23251 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23246:23249 PLF.Types TM :tm:tm_scope:'true' not
+R23253:23256 PLF.Types TM Bool constr
+R23214:23215 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23241:23242 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23216:23218 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23224:23229 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23231:23236 PLF.Types TM :tm:tm_scope:'if'_x_'then'_x_'else'_x not
+R23219:23223 PLF.Types TM :tm:tm_scope:'false' not
+R23230:23230 PLF.Types TM :tm:tm_scope:'0' not
+R23237:23240 PLF.Types TM :tm:tm_scope:'true' not
+R23244:23245 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23250:23251 PLF.Types TM ::tm_scope:'<{'_x_'}>' not
+R23246:23249 PLF.Types TM :tm:tm_scope:'true' not
+R23253:23256 PLF.Types TM Bool constr
+R23267:23278 PLF.Types TM not_has_type ex
+R23267:23278 PLF.Types TM not_has_type ex
+R23307:23316 PLF.Types TM ST_IfFalse constr
+R23307:23316 PLF.Types TM ST_IfFalse constr
+R23329:23334 PLF.Types TM T_True constr
+R23329:23334 PLF.Types TM T_True constr
+def 23995:24021 TM manual_grade_for_variation1
+R24025:24030 Corelib.Init.Datatypes <> option ind
+R24036:24036 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R24033:24035 Corelib.Init.Datatypes <> nat ind
+R24037:24042 Stdlib.Strings.String <> string ind
+R24048:24051 Corelib.Init.Datatypes <> None constr
+def 24487:24513 TM manual_grade_for_variation2
+R24517:24522 Corelib.Init.Datatypes <> option ind
+R24528:24528 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R24525:24527 Corelib.Init.Datatypes <> nat ind
+R24529:24534 Stdlib.Strings.String <> string ind
+R24540:24543 Corelib.Init.Datatypes <> None constr
+def 26762:26790 TM manual_grade_for_remove_pred0
+R26795:26800 Corelib.Init.Datatypes <> option ind
+R26806:26806 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R26803:26805 Corelib.Init.Datatypes <> nat ind
+R26807:26812 Stdlib.Strings.String <> string ind
+R26818:26821 Corelib.Init.Datatypes <> None constr
+def 27349:27382 TM manual_grade_for_prog_pres_bigstep
+R27386:27391 Corelib.Init.Datatypes <> option ind
+R27397:27397 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R27394:27396 Corelib.Init.Datatypes <> nat ind
+R27398:27403 Stdlib.Strings.String <> string ind
+R27409:27412 Corelib.Init.Datatypes <> None constr
+R27429:27430 PLF.Types TM <> mod

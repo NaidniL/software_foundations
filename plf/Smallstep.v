@@ -202,7 +202,8 @@ Example test_step_2 :
           (C 2)
           (C 4)).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  apply ST_P2. apply ST_P2. apply ST_PCC.
+Qed.
 (** [] *)
 
 End SimpleArith1.
@@ -464,7 +465,16 @@ Inductive step : tm -> tm -> Prop :=
 Theorem step_deterministic :
   deterministic step.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold deterministic.
+  intros x y1 y2 Hy1.
+  generalize dependent y2.
+  induction Hy1; intros y2 Hy2; inversion Hy2; subst; try solve_by_invert.
+  - reflexivity.
+  - apply IHHy1 in H2. rewrite H2. reflexivity.
+  - inversion H1; subst; clear H1. inversion Hy1.
+  - inversion H; subst; clear H. inversion H3.
+  - apply IHHy1 in H4. rewrite H4. reflexivity.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -617,7 +627,13 @@ Inductive step : tm -> tm -> Prop :=
 Lemma value_not_same_as_normal_form :
   exists v, value v /\ ~ normal_form step v.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists (P (P(C 0)(C 0))(C 0)). split.
+  - apply v_funny.
+  - unfold not. intros H.
+    unfold normal_form in H. apply H.
+    exists (P(C 0)(C 0)). apply ST_P1. apply ST_PCC.
+Qed.
+
 End Temp1.
 
 (** [] *)
@@ -652,7 +668,11 @@ Inductive step : tm -> tm -> Prop :=
 Lemma value_not_same_as_normal_form :
   exists v, value v /\ ~ normal_form step v.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists (C 0). split.
+  - apply v_C.
+  - intros H. unfold normal_form in H. apply H. exists (P(C 0)(C 0)). apply ST_Funny.
+Qed.
+
 
 End Temp2.
 (** [] *)
@@ -687,7 +707,10 @@ Inductive step : tm -> tm -> Prop :=
 Lemma value_not_same_as_normal_form :
   exists t, ~ value t /\ normal_form step t.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists (P(C 0)(P(C 0)(C 0))). split.
+  - intros H. inversion H.
+  - unfold normal_form. intros H. inversion H; subst. inversion H0; subst. inversion H4.
+Qed.
 
 End Temp3.
 (** [] *)
@@ -769,13 +792,30 @@ Definition manual_grade_for_smallstep_bools : option (nat*string) := None.
 Theorem strong_progress_bool : forall t,
   value t \/ (exists t', t --> t').
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t. induction t.
+  - left. apply v_tru.
+  - left. apply v_fls.
+  - right. destruct IHt1 as [Ht1 | [t' H']].
+    + inversion Ht1; subst.
+      -- exists t2. apply ST_IfTrue.
+      -- exists t3. apply ST_IfFalse.
+    + exists (test t' t2 t3). apply ST_If. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (step_deterministic) *)
 Theorem step_deterministic : deterministic step.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold deterministic.
+  intros x y1 y2 Hy1.
+  generalize dependent y2.
+  induction Hy1; intros y2 H; inversion H; subst; try solve_by_invert.
+  - reflexivity.
+  - reflexivity.
+  - apply IHHy1 in H4. rewrite H4. reflexivity.
+Qed.
+
+
 (** [] *)
 
 Module Temp5.
@@ -811,7 +851,9 @@ Inductive step : tm -> tm -> Prop :=
   | ST_If : forall t1 t1' t2 t3,
       t1 --> t1' ->
       test t1 t2 t3 --> test t1' t2 t3
-  (* FILL IN HERE *)
+  | ST_ShortCircuit : forall t1 v,
+    value v ->
+    test t1 v v --> v
 
   where " t '-->' t' " := (step t t').
 
@@ -826,7 +868,10 @@ Definition bool_step_prop4 :=
 Example bool_step_prop4_holds :
   bool_step_prop4.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold bool_step_prop4.
+  apply ST_ShortCircuit.
+  apply v_fls.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (properties_of_altered_step)
@@ -1011,7 +1056,8 @@ Qed.
 Lemma test_multistep_2:
   C 3 -->* C 3.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  apply multi_refl.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard, optional (test_multistep_3) *)
@@ -1020,7 +1066,8 @@ Lemma test_multistep_3:
    -->*
       P (C 0) (C 3).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  apply multi_refl.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (test_multistep_4) *)
@@ -1035,7 +1082,16 @@ Lemma test_multistep_4:
         (C 0)
         (C (2 + (0 + 3))).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  eapply multi_step.
+  - apply ST_P2.
+    + apply v_C.
+    + apply ST_P2.
+      -- apply v_C.
+      -- apply ST_PCC.
+  - apply multi_R. apply ST_P2.
+    + apply v_C.
+    + apply ST_PCC.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1064,7 +1120,16 @@ Proof.
   intros x y1 y2 P1 P2.
   destruct P1 as [P11 P12].
   destruct P2 as [P21 P22].
-  (* FILL IN HERE *) Admitted.
+  unfold normal_form in P12, P22. unfold not in P12, P22.
+  induction P11; subst.
+    - inversion P21; subst.
+      + reflexivity.
+      + exfalso. apply P12. exists y. apply H.
+    - inversion P21; subst.
+      + exfalso. apply P22. exists y. apply H.
+      + assert (H3 : y = y0). { eapply step_deterministic. apply H. apply H0. }
+        apply IHP11. apply P12. rewrite H3. apply H1.
+Qed.
 (** [] *)
 
 (** Indeed, something stronger is true for this language (though
@@ -1100,7 +1165,15 @@ Lemma multistep_congr_2 : forall v1 t2 t2',
      t2 -->* t2' ->
      P v1 t2 -->* P v1 t2'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros v1 t2 t2'. intros Hv H2.
+  induction H2.
+  - apply multi_refl.
+  - apply multi_step with (P v1 y).
+    + apply ST_P2.
+      -- apply Hv.
+      -- apply H.
+    + apply IHmulti.
+Qed.
 (** [] *)
 
 (** With these lemmas in hand, the main proof is a straightforward
@@ -1213,7 +1286,14 @@ Theorem eval__multistep : forall t n,
     includes [-->]). *)
 
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t n H.
+  induction H.
+    - apply multi_refl.
+    - assert (H1 : P t1 t2 -->* P (C n1) t2). { apply multistep_congr_1. assumption. }
+      assert (H2 : P (C n1) t2 -->* P (C n1) (C n2)). { apply multistep_congr_2. apply v_C. assumption. }
+      assert (H3 : P (C n1) (C n2) -->* C (n1 + n2)). { apply multi_R. apply ST_PCC. }
+      eapply multi_trans. apply H1. eapply multi_trans. apply H2. apply H3.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced, optional (eval__multistep_inf)
@@ -1237,7 +1317,15 @@ Lemma step__eval : forall t t' n,
      t  ==> n.
 Proof.
   intros t t' n Hs. generalize dependent n.
-  (* FILL IN HERE *) Admitted.
+  induction Hs; intros n Hn.
+  - inversion Hn; subst. apply E_P; apply E_C.
+  - inversion Hn; subst. apply E_P.
+    + apply IHHs. apply H1.
+    + apply H3.
+  - inversion Hn; subst. apply E_P.
+    + apply H2.
+    + apply IHHs. apply H4.
+Qed.
 (** [] *)
 
 (** The fact that small-step reduction implies big-step evaluation is now
@@ -1253,7 +1341,19 @@ Proof.
 Theorem multistep__eval : forall t t',
   normal_form_of step t t' -> exists n, t' = C n /\ t ==> n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t t' Hnormal.
+  inversion Hnormal; subst.
+  induction H as [x|x y z Hxy Hyz IH].
+  - apply nf_is_value in H0. inversion H0; subst. exists n. split.
+    + reflexivity.
+    + apply E_C.
+  - destruct IH as [n [Hz Hy]].
+    + split; assumption.
+    + assumption.
+    + exists n. split.
+      -- assumption.
+      -- apply step__eval with y; assumption.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1270,7 +1370,18 @@ Proof.
 Theorem evalF_eval : forall t n,
   evalF t = n <-> t ==> n.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t.
+  induction t.
+  - split; intros H; simpl in H.
+    + rewrite <- H. apply E_C.
+    + simpl. inversion H; subst. reflexivity.
+  - split; intros H; simpl in H.
+    + rewrite <- H. apply E_P.
+      -- apply IHt1. reflexivity.
+      -- apply IHt2. reflexivity.
+    + simpl. inversion H; subst. apply IHt1 in H2. apply IHt2 in H4.
+      rewrite H2, H4. reflexivity.
+Qed.
 (** [] *)
 
 (** We've considered arithmetic and conditional expressions
@@ -1324,7 +1435,22 @@ Inductive step : tm -> tm -> Prop :=
 (** **** Exercise: 3 stars, standard (combined_step_deterministic) *)
 Theorem combined_step_deterministic: (deterministic step) \/ ~ (deterministic step).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  left. intros x y1 y2 H1. generalize dependent y2.
+  induction H1; intros y2 H2; inversion H2; subst; try (auto).
+  - inversion H3.
+  - inversion H4.
+  - inversion H1.
+  - assert (H : t1' = t1'0). { apply IHstep. assumption. } rewrite H. reflexivity.
+  - inversion H3; subst; inversion H1.
+  - inversion H1.
+  - inversion H; subst; inversion H5.
+  - assert (H' : t2' = t2'0). { apply IHstep. assumption. } rewrite H'. reflexivity.
+  - inversion H4.
+  - inversion H4.
+  - inversion H1.
+  - inversion H1.
+  - assert (H : t1' = t1'0). { apply IHstep. assumption. } rewrite H. reflexivity.
+Qed.
 
 (** [] *)
 
@@ -1333,7 +1459,14 @@ Theorem combined_strong_progress :
   (forall t, value t \/ (exists t', t --> t'))
   \/ ~ (forall t, value t \/ (exists t', t --> t')).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  right. intros H.
+  assert (H1 : ~ value(P tru tru)). { intros H0. inversion H0. }
+  assert (H2 : ~ (exists t': tm, P tru tru --> t')).
+  { intros H0. inversion H0; subst. inversion H2; subst. inversion H6; subst. inversion H7. }
+  specialize (H (P tru tru)). destruct H.
+  - apply H1. apply H.
+  - apply H2. apply H.
+Qed.
 (** [] *)
 
 End Combined.
@@ -1703,7 +1836,28 @@ Lemma par_body_n__Sn : forall n st,
   st X = n /\ st Y = 0 ->
   par_loop / st -->* par_loop / (X !-> S n ; st).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros n st [Hx Hy].
+  unfold par_loop.
+  eapply multi_step.
+  - apply CS_Par2. apply CS_While.
+  - eapply multi_step.
+    + apply CS_Par2. apply CS_IfStep. apply BS_Eq1. apply AS_Id.
+    + rewrite Hy. eapply multi_step.
+      -- apply CS_Par2. apply CS_IfStep. apply BS_Eq.
+      -- simpl. eapply multi_step.
+        ++ apply CS_Par2. apply CS_IfTrue.
+        ++ eapply multi_step.  apply CS_Par2. apply CS_SeqStep.
+          --- apply CS_AsgnStep. apply AS_P1. apply AS_Id.
+          --- eapply multi_step. apply CS_Par2. apply CS_SeqStep. rewrite Hx.
+            +++ apply CS_AsgnStep. apply AS_P.
+            +++ eapply multi_step.
+              ---- apply CS_Par2. apply CS_SeqStep. apply CS_Asgn.
+              ---- eapply multi_step. apply CS_Par2.
+                +++++ apply CS_SeqFinish.
+                +++++ replace (n + 1) with (S n) by (lia). apply multi_refl.
+Qed.
+
+
 (** [] *)
 
 (** **** Exercise: 3 stars, standard, optional (par_body_n) *)
@@ -1712,7 +1866,22 @@ Lemma par_body_n : forall n st,
   exists st',
     par_loop / st -->*  par_loop / st' /\ st' X = n /\ st' Y = 0.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros n. induction n.
+  - intros st [Hx Hy]. exists st. split.
+    + apply multi_refl.
+    + split; assumption.
+  - intros st H. destruct (IHn st H) as [st' [Hsteps [HX HY]]].
+    exists ((X !-> S n ; st')). split.
+    + eapply multi_trans.
+      -- apply Hsteps.
+      -- apply par_body_n__Sn. split; assumption.
+    + split.
+      -- apply t_update_eq.
+      -- rewrite t_update_neq.
+        ++ assumption.
+        ++ unfold not. intros contra. inversion contra.
+Qed.
+
 (** [] *)
 
 (** ... the above loop can exit with [X] having any value
@@ -1795,13 +1964,73 @@ Definition stack_multistep st := multi (stack_step st).
     stack machine small step semantics, and then prove it. *)
 
 (* ...Put your definition of s_compile here... *)
+Fixpoint s_compile (e : aexp) : list sinstr :=
+  match e with
+  | ANum n => [SPush n]
+  | AId x => [SLoad x]
+  | APlus a1 a2 => s_compile a1 ++ s_compile a2 ++ [SPlus]
+  | AMinus a1 a2 => s_compile a1 ++ s_compile a2 ++ [SMinus]
+  | AMult a1 a2 => s_compile a1 ++ s_compile a2 ++ [SMult]
+  end.
 
-Definition compiler_is_correct_statement : Prop
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+
+
+Definition compiler_is_correct_statement : Prop :=
+  forall (st : state) (e : aexp),
+    stack_multistep st
+      (s_compile e, [])
+      ([], [aeval st e]).
+
+Lemma compiler_is_correct_aux : forall st e p stk,
+  stack_multistep st
+    (s_compile e ++ p, stk)
+    (p, aeval st e :: stk).
+Proof.
+  intros st e.
+  induction e; intros p stk; simpl.
+  - eapply multi_step.
+    + apply SS_Push.
+    + apply multi_refl.
+  - eapply multi_step.
+    + apply SS_Load.
+    + apply multi_refl.
+  - rewrite app_assoc.
+    eapply multi_trans.
+    + repeat (rewrite <- app_assoc). apply IHe1.
+    + rewrite app_assoc.
+      eapply multi_trans.
+      -- rewrite <- app_assoc. apply IHe2.
+      -- eapply multi_step.
+        ++ apply SS_P.
+        ++ apply multi_refl.
+  - rewrite app_assoc.
+    eapply multi_trans.
+    + repeat (rewrite <- app_assoc). apply IHe1.
+    + rewrite app_assoc.
+      eapply multi_trans.
+      -- rewrite <- app_assoc. apply IHe2.
+      -- eapply multi_step.
+        ++ apply SS_Minus.
+        ++ apply multi_refl.
+  - rewrite app_assoc.
+    eapply multi_trans.
+    + repeat (rewrite <- app_assoc). apply IHe1.
+    + rewrite app_assoc.
+      eapply multi_trans.
+      -- rewrite <- app_assoc. apply IHe2.
+      -- eapply multi_step.
+        ++ apply SS_Mult.
+        ++ apply multi_refl.
+Qed.
+
 
 Theorem compiler_is_correct : compiler_is_correct_statement.
 Proof.
-(* FILL IN HERE *) Admitted.
+  unfold compiler_is_correct_statement.
+  intros st e.
+  replace (s_compile e) with (s_compile e ++ []) by (rewrite app_nil_r; reflexivity).
+  apply compiler_is_correct_aux.
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -1891,7 +2120,10 @@ Theorem normalize_ex : exists e',
   (P (C 3) (P (C 2) (C 1)))
   -->* e' /\ value e'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  eexists. split.
+  - normalize.
+  - apply v_C.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard, optional (normalize_ex')
@@ -1902,7 +2134,14 @@ Theorem normalize_ex' : exists e',
   (P (C 3) (P (C 2) (C 1)))
   -->* e' /\ value e'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists (C 6). split.
+  - apply multi_step with (P(C 3)(C 3)).
+    + auto.
+    + apply multi_step with (C 6).
+      -- auto.
+      -- apply multi_refl.
+  - apply v_C.
+Qed.
 (** [] *)
 
 (* 2026-01-07 13:33 *)

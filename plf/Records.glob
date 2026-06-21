@@ -1,0 +1,1410 @@
+DIGEST 878690121e62c9275e0d87410d44e9b7
+FPLF.Records
+R149:162 Stdlib.Strings.String <> <> lib
+R189:192 PLF.Maps <> <> lib
+R219:227 PLF.Smallstep <> <> lib
+R254:257 PLF.Stlc <> <> lib
+mod 2447:2465 <> STLCExtendedRecords
+mod 2681:2688 <> STLCExtendedRecords.FirstTry
+def 2703:2707 STLCExtendedRecords.FirstTry alist
+binder 2710:2710 <> X:1
+R2723:2726 Corelib.Init.Datatypes <> list ind
+R2735:2737 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2729:2734 Stdlib.Strings.String <> string ind
+R2738:2738 PLF.Records <> X:1 var
+ind 2753:2754 STLCExtendedRecords.FirstTry ty
+constr 2770:2773 STLCExtendedRecords.FirstTry Base
+constr 2798:2802 STLCExtendedRecords.FirstTry Arrow
+constr 2828:2831 STLCExtendedRecords.FirstTry TRcd
+R2787:2790 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2781:2786 Stdlib.Strings.String <> string ind
+R2791:2792 PLF.Records <> ty:2 ind
+R2811:2814 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2809:2810 PLF.Records <> ty:2 ind
+R2817:2820 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2815:2816 PLF.Records <> ty:2 ind
+R2821:2822 PLF.Records <> ty:2 ind
+R2839:2839 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2848:2852 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2840:2844 PLF.Records STLCExtendedRecords.FirstTry alist def
+R2846:2847 PLF.Records <> ty:2 ind
+R2853:2854 PLF.Records <> ty:2 ind
+scheme 2753:2754 STLCExtendedRecords.FirstTry ty_rect
+scheme 2753:2754 STLCExtendedRecords.FirstTry ty_ind
+scheme 2753:2754 STLCExtendedRecords.FirstTry ty_rec
+scheme 2753:2754 STLCExtendedRecords.FirstTry ty_sind
+R3477:3484 PLF.Records STLCExtendedRecords.FirstTry <> mod
+ind 4046:4047 STLCExtendedRecords ty
+constr 4063:4069 STLCExtendedRecords Ty_Base
+constr 4090:4097 STLCExtendedRecords Ty_Arrow
+constr 4120:4126 STLCExtendedRecords Ty_RNil
+constr 4137:4144 STLCExtendedRecords Ty_RCons
+R4079:4082 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4073:4078 Stdlib.Strings.String <> string ind
+R4083:4084 PLF.Records <> ty:4 ind
+R4103:4106 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4101:4102 PLF.Records <> ty:4 ind
+R4109:4112 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4107:4108 PLF.Records <> ty:4 ind
+R4113:4114 PLF.Records <> ty:4 ind
+R4130:4131 PLF.Records <> ty:4 ind
+R4154:4157 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4148:4153 Stdlib.Strings.String <> string ind
+R4160:4163 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4158:4159 PLF.Records <> ty:4 ind
+R4166:4169 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4164:4165 PLF.Records <> ty:4 ind
+R4170:4171 PLF.Records <> ty:4 ind
+scheme 4046:4047 STLCExtendedRecords ty_rect
+scheme 4046:4047 STLCExtendedRecords ty_ind
+scheme 4046:4047 STLCExtendedRecords ty_rec
+scheme 4046:4047 STLCExtendedRecords ty_sind
+ind 4360:4361 STLCExtendedRecords tm
+constr 4377:4382 STLCExtendedRecords tm_var
+constr 4403:4408 STLCExtendedRecords tm_app
+constr 4431:4436 STLCExtendedRecords tm_abs
+constr 4485:4492 STLCExtendedRecords tm_rproj
+constr 4519:4525 STLCExtendedRecords tm_rnil
+constr 4537:4544 STLCExtendedRecords tm_rcons
+R4392:4395 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4386:4391 Stdlib.Strings.String <> string ind
+R4396:4397 PLF.Records <> tm:6 ind
+R4414:4417 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4412:4413 PLF.Records <> tm:6 ind
+R4420:4423 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4418:4419 PLF.Records <> tm:6 ind
+R4424:4425 PLF.Records <> tm:6 ind
+R4446:4449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4440:4445 Stdlib.Strings.String <> string ind
+R4452:4455 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4450:4451 PLF.Records STLCExtendedRecords ty ind
+R4458:4461 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4456:4457 PLF.Records <> tm:6 ind
+R4462:4463 PLF.Records <> tm:6 ind
+R4498:4501 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4496:4497 PLF.Records <> tm:6 ind
+R4508:4511 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4502:4507 Stdlib.Strings.String <> string ind
+R4512:4513 PLF.Records <> tm:6 ind
+R4530:4531 PLF.Records <> tm:6 ind
+R4554:4557 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4548:4553 Stdlib.Strings.String <> string ind
+R4560:4563 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4558:4559 PLF.Records <> tm:6 ind
+R4566:4569 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4564:4565 PLF.Records <> tm:6 ind
+R4570:4571 PLF.Records <> tm:6 ind
+scheme 4360:4361 STLCExtendedRecords tm_rect
+scheme 4360:4361 STLCExtendedRecords tm_ind
+scheme 4360:4361 STLCExtendedRecords tm_rec
+scheme 4360:4361 STLCExtendedRecords tm_sind
+not 4584:4584 STLCExtendedRecords :stlc_ty:stlc_scope:x
+not 4658:4658 STLCExtendedRecords :::'<{{'_x_'}}>'
+not 4705:4705 STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')'
+R4803:4810 PLF.Records STLCExtendedRecords Ty_Arrow constr
+not 4790:4790 STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x
+not 4894:4894 STLCExtendedRecords :stlc_ty:stlc_scope:'$('_x_')'
+not 4973:4973 STLCExtendedRecords :stlc_tm:stlc_scope:'$('_x_')'
+not 5065:5065 STLCExtendedRecords :stlc_tm:stlc_scope:x
+not 5149:5149 STLCExtendedRecords ::stlc_scope:'<{'_x_'}>'
+not 5219:5219 STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')'
+R5315:5320 PLF.Records STLCExtendedRecords tm_app constr
+not 5305:5305 STLCExtendedRecords :stlc_tm:stlc_scope:x_x
+R5422:5427 PLF.Records STLCExtendedRecords tm_abs constr
+not 5402:5402 STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x
+R5612:5642 PLF.Records STLCExtendedRecords tm_var constr
+R5655:5660 PLF.Records STLCExtendedRecords tm_var constr
+R5655:5660 PLF.Records STLCExtendedRecords tm_var constr
+R5698:5704 PLF.Records STLCExtendedRecords Ty_Base constr
+not 5683:5683 STLCExtendedRecords :stlc_ty:stlc_scope:'Base'_x
+R5811:5818 PLF.Records STLCExtendedRecords Ty_RCons constr
+not 5785:5785 STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x
+R5954:5961 PLF.Records STLCExtendedRecords tm_rcons constr
+not 5931:5931 STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x
+R6046:6052 PLF.Records STLCExtendedRecords Ty_RNil constr
+not 6034:6034 STLCExtendedRecords :stlc_ty::'nil'
+R6097:6103 PLF.Records STLCExtendedRecords tm_rnil constr
+not 6085:6085 STLCExtendedRecords :stlc_tm::'nil'
+R6150:6157 PLF.Records STLCExtendedRecords tm_rproj constr
+not 6136:6136 STLCExtendedRecords :stlc_tm::x_'-->'_x
+abbrev 6279:6279 STLCExtendedRecords a
+abbrev 6298:6298 STLCExtendedRecords f
+abbrev 6317:6317 STLCExtendedRecords g
+abbrev 6336:6336 STLCExtendedRecords l
+abbrev 6355:6355 STLCExtendedRecords A
+R6360:6363 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6372:6375 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6364:6368 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'Base'_x not
+abbrev 6387:6387 STLCExtendedRecords B
+R6392:6395 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6404:6407 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6396:6400 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'Base'_x not
+abbrev 6419:6419 STLCExtendedRecords k
+abbrev 6438:6439 STLCExtendedRecords i1
+abbrev 6459:6460 STLCExtendedRecords i2
+R6722:6725 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6736:6739 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6729:6732 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R6726:6728 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+R6733:6735 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+def 6946:6955 STLCExtendedRecords weird_type
+R6960:6964 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6976:6979 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R6965:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:6968 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R6970:6974 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R6965:6965 PLF.Records STLCExtendedRecords a abbrev
+R6969:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:6969 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R6969:6969 PLF.Records STLCExtendedRecords A abbrev
+R6975:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:6975 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R6975:6975 PLF.Records STLCExtendedRecords B abbrev
+ind 7478:7486 STLCExtendedRecords record_ty
+constr 7508:7512 STLCExtendedRecords RTnil
+constr 7550:7555 STLCExtendedRecords RTcons
+R7492:7495 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7490:7491 PLF.Records STLCExtendedRecords ty ind
+R7524:7532 PLF.Records <> record_ty:8 ind
+R7534:7537 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7541:7544 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7538:7540 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+binder 7566:7566 <> i:10
+binder 7568:7569 <> T1:11
+binder 7571:7572 <> T2:12
+R7583:7591 PLF.Records <> record_ty:8 ind
+R7593:7596 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7609:7612 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7597:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:7600 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R7603:7606 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R7597:7597 PLF.Records <> i:10 var
+R7601:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:7602 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R7601:7602 PLF.Records <> T1:11 var
+R7607:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:7608 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R7607:7608 PLF.Records <> T2:12 var
+scheme 7478:7486 STLCExtendedRecords record_ty_ind
+scheme 7478:7486 STLCExtendedRecords record_ty_sind
+ind 7678:7691 STLCExtendedRecords well_formed_ty
+constr 7713:7718 STLCExtendedRecords wfBase
+constr 7785:7791 STLCExtendedRecords wfArrow
+constr 7911:7916 STLCExtendedRecords wfRNil
+constr 7959:7965 STLCExtendedRecords wfRCons
+R7697:7700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7695:7696 PLF.Records STLCExtendedRecords ty ind
+R7734:7739 Stdlib.Strings.String <> string ind
+binder 7730:7730 <> i:15
+R7751:7764 PLF.Records <> well_formed_ty:13 ind
+R7766:7769 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7776:7779 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7770:7774 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'Base'_x not
+R7775:7775 PLF.Records <> i:15 var
+binder 7802:7803 <> T1:16
+binder 7805:7806 <> T2:17
+R7834:7845 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7817:7830 PLF.Records <> well_formed_ty:13 ind
+R7832:7833 PLF.Records <> T1:16 var
+R7863:7874 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7846:7859 PLF.Records <> well_formed_ty:13 ind
+R7861:7862 PLF.Records <> T2:17 var
+R7875:7888 PLF.Records <> well_formed_ty:13 ind
+R7890:7893 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7902:7905 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7896:7899 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R7894:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:7895 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R7894:7895 PLF.Records <> T1:16 var
+R7900:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:7901 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R7900:7901 PLF.Records <> T2:17 var
+R7928:7941 PLF.Records <> well_formed_ty:13 ind
+R7943:7946 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7950:7953 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R7947:7949 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+binder 7976:7976 <> i:18
+binder 7978:7979 <> T1:19
+binder 7981:7982 <> T2:20
+R8010:8021 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7993:8006 PLF.Records <> well_formed_ty:13 ind
+R8008:8009 PLF.Records <> T1:19 var
+R8039:8050 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8022:8035 PLF.Records <> well_formed_ty:13 ind
+R8037:8038 PLF.Records <> T2:20 var
+R8063:8074 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8051:8059 PLF.Records STLCExtendedRecords record_ty ind
+R8061:8062 PLF.Records <> T2:20 var
+R8075:8088 PLF.Records <> well_formed_ty:13 ind
+R8090:8093 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R8106:8109 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R8094:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:8097 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8100:8103 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8094:8094 PLF.Records <> i:18 var
+R8098:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8099 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8098:8099 PLF.Records <> T1:19 var
+R8104:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8105 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8104:8105 PLF.Records <> T2:20 var
+scheme 7678:7691 STLCExtendedRecords well_formed_ty_ind
+scheme 7678:7691 STLCExtendedRecords well_formed_ty_sind
+R8131:8139 PLF.Records <> record_ty ind
+R8141:8154 PLF.Records <> well_formed_ty ind
+prf 8829:8841 STLCExtendedRecords wf_ty_example
+R8844:8857 PLF.Records STLCExtendedRecords well_formed_ty ind
+R8859:8863 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R8902:8905 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R8864:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:8868 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8877:8881 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8864:8865 PLF.Records STLCExtendedRecords i1 abbrev
+R8869:8869 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R8876:8876 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R8871:8874 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R8870:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8870 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8870:8870 PLF.Records STLCExtendedRecords A abbrev
+R8875:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8875 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8875:8875 PLF.Records STLCExtendedRecords A abbrev
+R8882:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:8886 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8895:8898 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R8882:8883 PLF.Records STLCExtendedRecords i2 abbrev
+R8887:8887 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R8894:8894 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R8889:8892 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R8888:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8888 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8888:8888 PLF.Records STLCExtendedRecords B abbrev
+R8893:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:8893 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R8893:8893 PLF.Records STLCExtendedRecords B abbrev
+R8899:8901 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+ind 8939:8947 STLCExtendedRecords record_tm
+constr 8969:8973 STLCExtendedRecords rtnil
+constr 9009:9014 STLCExtendedRecords rtcons
+R8953:8956 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8951:8952 PLF.Records STLCExtendedRecords tm ind
+R8985:8993 PLF.Records <> record_tm:21 ind
+R8995:8997 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9001:9003 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R8998:9000 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+binder 9025:9025 <> i:23
+binder 9027:9028 <> t1:24
+binder 9030:9031 <> t2:25
+R9042:9050 PLF.Records <> record_tm:21 ind
+R9052:9054 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9068:9070 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9056:9059 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9062:9065 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9055:9055 PLF.Records <> i:23 var
+R9060:9061 PLF.Records <> t1:24 var
+R9066:9067 PLF.Records <> t2:25 var
+scheme 8939:8947 STLCExtendedRecords record_tm_ind
+scheme 8939:8947 STLCExtendedRecords record_tm_sind
+R9092:9100 PLF.Records <> record_tm ind
+def 9413:9417 STLCExtendedRecords subst
+R9424:9429 Stdlib.Strings.String <> string ind
+binder 9420:9420 <> x:26
+R9437:9438 PLF.Records STLCExtendedRecords tm ind
+binder 9433:9433 <> s:27
+R9446:9447 PLF.Records STLCExtendedRecords tm ind
+binder 9442:9442 <> t:28
+R9452:9453 PLF.Records STLCExtendedRecords tm ind
+R9854:9858 PLF.Records <> subst:29 def
+R9466:9466 PLF.Records <> t:28 var
+R9477:9482 PLF.Records STLCExtendedRecords tm_var constr
+R9498:9507 Stdlib.Strings.String <> eqb def
+R9509:9509 PLF.Records <> x:26 var
+R9525:9525 PLF.Records <> t:28 var
+R9518:9518 PLF.Records <> s:27 var
+R9531:9532 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9541:9542 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9533:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:9535 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R9537:9538 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R9536:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:9536 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R9556:9565 Stdlib.Strings.String <> eqb def
+R9567:9567 PLF.Records <> x:26 var
+R9583:9584 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9600:9601 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9585:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:9587 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R9589:9590 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R9588:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:9588 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R9591:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9594 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9596:9597 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9592:9592 PLF.Records <> x:26 var
+R9595:9595 PLF.Records <> s:27 var
+R9576:9576 PLF.Records <> t:28 var
+R9607:9608 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9614:9615 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9611:9611 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R9626:9627 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9651:9652 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9639:9639 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R9628:9628 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9638:9638 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9629:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9632 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9634:9635 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9630:9630 PLF.Records <> x:26 var
+R9633:9633 PLF.Records <> s:27 var
+R9640:9640 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9650:9650 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9641:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9644 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9646:9647 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9642:9642 PLF.Records <> x:26 var
+R9645:9645 PLF.Records <> s:27 var
+R9658:9660 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9669:9671 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9663:9667 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R9682:9684 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9705:9707 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9699:9703 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R9685:9686 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9698:9698 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9687:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9692 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9694:9695 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9688:9688 PLF.Records <> x:26 var
+R9693:9693 PLF.Records <> s:27 var
+R9713:9715 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9719:9721 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9716:9718 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+R9732:9734 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9738:9740 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9735:9737 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+R9746:9748 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9762:9764 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9750:9753 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9756:9759 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9774:9776 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9812:9814 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R9778:9782 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9794:9797 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R9783:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9788 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9790:9791 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9784:9784 PLF.Records <> x:26 var
+R9789:9789 PLF.Records <> s:27 var
+R9798:9799 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9811:9811 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R9800:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:9805 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9807:9808 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R9801:9801 PLF.Records <> x:26 var
+R9806:9806 PLF.Records <> s:27 var
+R9854:9858 PLF.Records STLCExtendedRecords subst def
+not 9829:9829 STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x
+ind 10047:10051 STLCExtendedRecords value
+constr 10073:10077 STLCExtendedRecords v_abs
+constr 10133:10138 STLCExtendedRecords v_rnil
+constr 10162:10168 STLCExtendedRecords v_rcons
+R10057:10060 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10055:10056 PLF.Records STLCExtendedRecords tm ind
+binder 10088:10088 <> x:33
+binder 10090:10091 <> T2:34
+binder 10093:10094 <> t1:35
+R10103:10107 PLF.Records <> value:31 ind
+R10110:10112 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10125:10127 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10113:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:10118 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R10121:10122 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R10115:10115 PLF.Records <> x:33 var
+R10119:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:10120 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R10119:10120 PLF.Records <> T2:34 var
+R10123:10124 PLF.Records <> t1:35 var
+R10142:10146 PLF.Records <> value:31 ind
+R10148:10150 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10154:10156 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10151:10153 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+binder 10179:10179 <> i:36
+binder 10181:10182 <> v1:37
+binder 10184:10185 <> vr:38
+R10202:10211 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10194:10198 PLF.Records <> value:31 ind
+R10200:10201 PLF.Records <> v1:37 var
+R10220:10229 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10212:10216 PLF.Records <> value:31 ind
+R10218:10219 PLF.Records <> vr:38 var
+R10230:10234 PLF.Records <> value:31 ind
+R10236:10238 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10252:10254 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10240:10243 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R10246:10249 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R10239:10239 PLF.Records <> i:36 var
+R10244:10245 PLF.Records <> v1:37 var
+R10250:10251 PLF.Records <> vr:38 var
+scheme 10047:10051 STLCExtendedRecords value_ind
+scheme 10047:10051 STLCExtendedRecords value_sind
+R10276:10280 PLF.Records <> value ind
+def 10406:10412 STLCExtendedRecords tlookup
+R10417:10422 Stdlib.Strings.String <> string ind
+binder 10415:10415 <> i:39
+R10429:10430 PLF.Records STLCExtendedRecords tm ind
+binder 10426:10427 <> tr:40
+R10435:10440 Corelib.Init.Datatypes <> option ind
+R10442:10443 PLF.Records STLCExtendedRecords tm ind
+R10456:10457 PLF.Records <> tr:40 var
+R10468:10470 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10485:10486 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10473:10476 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R10478:10481 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R10494:10503 Stdlib.Strings.String <> eqb def
+R10505:10505 PLF.Records <> i:39 var
+R10527:10533 PLF.Records <> tlookup:41 def
+R10535:10535 PLF.Records <> i:39 var
+R10515:10518 Corelib.Init.Datatypes <> Some constr
+R10550:10553 Corelib.Init.Datatypes <> None constr
+ind 10713:10716 STLCExtendedRecords step
+constr 10744:10752 STLCExtendedRecords ST_AppAbs
+constr 10848:10854 STLCExtendedRecords ST_App1
+constr 10937:10943 STLCExtendedRecords ST_App2
+constr 11048:11055 STLCExtendedRecords ST_Proj1
+constr 11145:11154 STLCExtendedRecords ST_ProjRcd
+constr 11262:11272 STLCExtendedRecords ST_Rcd_Head
+constr 11378:11388 STLCExtendedRecords ST_Rcd_Tail
+R10722:10725 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10720:10721 PLF.Records STLCExtendedRecords tm ind
+R10728:10731 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10726:10727 PLF.Records STLCExtendedRecords tm ind
+R11537:11540 PLF.Records <> step:44 ind
+binder 10763:10763 <> x:45
+binder 10765:10766 <> T2:46
+binder 10768:10769 <> t1:47
+binder 10771:10772 <> v2:48
+R10792:10804 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10784:10788 PLF.Records STLCExtendedRecords value ind
+R10790:10791 PLF.Records <> v2:48 var
+R10823:10827 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R10805:10806 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10821:10822 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10818:10818 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R10807:10807 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R10817:10817 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R10808:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:10810 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R10813:10814 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R10809:10809 PLF.Records <> x:45 var
+R10811:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:10812 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R10811:10812 PLF.Records <> T2:46 var
+R10815:10816 PLF.Records <> t1:47 var
+R10819:10820 PLF.Records <> v2:48 var
+R10828:10830 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10840:10842 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10831:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:10834 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R10837:10837 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R10832:10832 PLF.Records <> x:45 var
+R10835:10836 PLF.Records <> v2:48 var
+R10838:10839 PLF.Records <> t1:47 var
+binder 10865:10866 <> t1:49
+binder 10868:10870 <> t1':50
+binder 10872:10873 <> t2:51
+R10895:10907 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10887:10891 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R10885:10886 PLF.Records <> t1:49 var
+R10892:10894 PLF.Records <> t1':50 var
+R10917:10921 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R10908:10909 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10915:10916 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10912:10912 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R10910:10911 PLF.Records <> t1:49 var
+R10913:10914 PLF.Records <> t2:51 var
+R10922:10923 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10930:10931 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R10927:10927 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R10924:10926 PLF.Records <> t1':50 var
+R10928:10929 PLF.Records <> t2:51 var
+binder 10954:10955 <> v1:52
+binder 10957:10958 <> t2:53
+binder 10960:10962 <> t2':54
+R10982:10994 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10974:10978 PLF.Records STLCExtendedRecords value ind
+R10980:10981 PLF.Records <> v1:52 var
+R11005:11017 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10997:11001 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R10995:10996 PLF.Records <> t2:53 var
+R11002:11004 PLF.Records <> t2':54 var
+R11027:11031 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11018:11019 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11025:11026 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11022:11022 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R11020:11021 PLF.Records <> v1:52 var
+R11023:11024 PLF.Records <> t2:53 var
+R11032:11033 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11041:11042 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11036:11037 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R11034:11035 PLF.Records <> v1:52 var
+R11038:11040 PLF.Records <> t2':54 var
+binder 11066:11067 <> t1:55
+binder 11069:11071 <> t1':56
+binder 11073:11073 <> i:57
+R11094:11105 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11086:11090 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11084:11085 PLF.Records <> t1:55 var
+R11091:11093 PLF.Records <> t1':56 var
+R11120:11124 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11106:11108 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11117:11119 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11111:11115 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R11109:11110 PLF.Records <> t1:55 var
+R11116:11116 PLF.Records <> i:57 var
+R11125:11127 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11137:11139 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11131:11135 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R11128:11130 PLF.Records <> t1':56 var
+R11136:11136 PLF.Records <> i:57 var
+binder 11165:11166 <> tr:58
+binder 11168:11168 <> i:59
+binder 11170:11171 <> vi:60
+R11190:11201 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11182:11186 PLF.Records STLCExtendedRecords value ind
+R11188:11189 PLF.Records <> tr:58 var
+R11224:11235 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11214:11216 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11202:11208 PLF.Records STLCExtendedRecords tlookup def
+R11210:11210 PLF.Records <> i:59 var
+R11212:11213 PLF.Records <> tr:58 var
+R11217:11220 Corelib.Init.Datatypes <> Some constr
+R11222:11223 PLF.Records <> vi:60 var
+R11250:11254 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11236:11238 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11247:11249 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11241:11245 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R11239:11240 PLF.Records <> tr:58 var
+R11246:11246 PLF.Records <> i:59 var
+R11255:11256 PLF.Records <> vi:60 var
+binder 11283:11283 <> i:61
+binder 11285:11286 <> t1:62
+binder 11288:11290 <> t1':63
+binder 11292:11294 <> tr2:64
+R11315:11326 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11307:11311 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11305:11306 PLF.Records <> t1:62 var
+R11312:11314 PLF.Records <> t1':63 var
+R11347:11351 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11327:11329 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11344:11346 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11331:11334 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11337:11340 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11330:11330 PLF.Records <> i:61 var
+R11335:11336 PLF.Records <> t1:62 var
+R11341:11343 PLF.Records <> tr2:64 var
+R11352:11354 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11370:11372 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11356:11359 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11363:11366 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11355:11355 PLF.Records <> i:61 var
+R11360:11362 PLF.Records <> t1':63 var
+R11367:11369 PLF.Records <> tr2:64 var
+binder 11399:11399 <> i:65
+binder 11401:11402 <> v1:66
+binder 11404:11406 <> tr2:67
+binder 11408:11411 <> tr2':68
+R11430:11441 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11422:11426 PLF.Records STLCExtendedRecords value ind
+R11428:11429 PLF.Records <> v1:66 var
+R11454:11465 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11445:11449 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11442:11444 PLF.Records <> tr2:67 var
+R11450:11453 PLF.Records <> tr2':68 var
+R11486:11490 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R11466:11468 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11483:11485 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11470:11473 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11476:11479 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11469:11469 PLF.Records <> i:65 var
+R11474:11475 PLF.Records <> v1:66 var
+R11480:11482 PLF.Records <> tr2:67 var
+R11491:11493 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11509:11511 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R11495:11498 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11501:11504 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R11494:11494 PLF.Records <> i:65 var
+R11499:11500 PLF.Records <> v1:66 var
+R11505:11508 PLF.Records <> tr2':68 var
+scheme 10713:10716 STLCExtendedRecords step_ind
+scheme 10713:10716 STLCExtendedRecords step_sind
+R11537:11540 PLF.Records STLCExtendedRecords step ind
+not 11520:11520 STLCExtendedRecords :::x_'-->'_x
+abbrev 11559:11567 STLCExtendedRecords multistep
+R11573:11577 PLF.Smallstep <> multi ind
+R11579:11582 PLF.Records STLCExtendedRecords step ind
+R11614:11622 PLF.Records STLCExtendedRecords multistep abbrev
+not 11595:11595 STLCExtendedRecords :::x_'-->*'_x
+R11665:11668 PLF.Records <> step ind
+def 12966:12972 STLCExtendedRecords Tlookup
+R12977:12982 Stdlib.Strings.String <> string ind
+binder 12975:12975 <> i:69
+R12989:12990 PLF.Records STLCExtendedRecords ty ind
+binder 12986:12987 <> Tr:70
+R12995:13000 Corelib.Init.Datatypes <> option ind
+R13002:13003 PLF.Records STLCExtendedRecords ty ind
+R13016:13017 PLF.Records <> Tr:70 var
+R13028:13031 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R13045:13048 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R13032:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:13036 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R13038:13041 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R13037:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13037 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13042:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13044 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13062:13071 Stdlib.Strings.String <> eqb def
+R13073:13073 PLF.Records <> i:69 var
+R13095:13101 PLF.Records <> Tlookup:71 def
+R13103:13103 PLF.Records <> i:69 var
+R13083:13086 Corelib.Init.Datatypes <> Some constr
+R13118:13121 Corelib.Init.Datatypes <> None constr
+def 13142:13148 STLCExtendedRecords context
+R13153:13163 PLF.Maps <> partial_map def
+R13165:13166 PLF.Records STLCExtendedRecords ty ind
+R13202:13207 PLF.Maps <> update def
+not 13179:13179 STLCExtendedRecords :stlc_tm:stlc_scope:x_'|->'_x_';'_x
+R13351:13356 PLF.Maps <> update def
+R13358:13362 PLF.Maps <> empty def
+not 13334:13334 STLCExtendedRecords :stlc_tm:stlc_scope:x_'|->'_x
+R13478:13482 PLF.Maps <> empty def
+not 13465:13465 STLCExtendedRecords :stlc_tm:stlc_scope:'empty'
+ind 13675:13682 STLCExtendedRecords has_type
+constr 13727:13731 STLCExtendedRecords T_Var
+constr 13833:13837 STLCExtendedRecords T_Abs
+constr 13994:13998 STLCExtendedRecords T_App
+constr 14157:14162 STLCExtendedRecords T_Proj
+constr 14293:14298 STLCExtendedRecords T_RNil
+constr 14340:14346 STLCExtendedRecords T_RCons
+R13693:13699 PLF.Records STLCExtendedRecords context def
+binder 13685:13689 <> Gamma:73
+R13705:13708 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13703:13704 PLF.Records STLCExtendedRecords tm ind
+R13711:13714 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13709:13710 PLF.Records STLCExtendedRecords ty ind
+R14577:14584 PLF.Records <> has_type:75 ind
+binder 13742:13742 <> x:76
+binder 13744:13744 <> T:77
+R13769:13778 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13760:13762 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13753:13757 PLF.Records <> Gamma:73 var
+R13759:13759 PLF.Records <> x:76 var
+R13763:13766 Corelib.Init.Datatypes <> Some constr
+R13768:13768 PLF.Records <> T:77 var
+R13795:13804 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13779:13792 PLF.Records STLCExtendedRecords well_formed_ty ind
+R13794:13794 PLF.Records <> T:77 var
+R13805:13807 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13813:13817 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13819:13823 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13825:13827 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13808:13812 PLF.Records <> Gamma:73 var
+R13818:13818 PLF.Records <> x:76 var
+R13824:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13824 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13824:13824 PLF.Records <> T:77 var
+binder 13848:13848 <> x:78
+binder 13850:13852 <> T11:79
+binder 13854:13856 <> T12:80
+binder 13858:13860 <> t12:81
+R13887:13896 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13869:13882 PLF.Records STLCExtendedRecords well_formed_ty ind
+R13884:13886 PLF.Records <> T11:79 var
+R13935:13944 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13897:13899 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13916:13920 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13924:13928 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13932:13934 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13901:13905 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13909:13910 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13911:13915 PLF.Records <> Gamma:73 var
+R13900:13900 PLF.Records <> x:78 var
+R13906:13908 PLF.Records <> T11:79 var
+R13921:13923 PLF.Records <> t12:81 var
+R13929:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13931 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13929:13931 PLF.Records <> T12:80 var
+R13945:13947 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13953:13957 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13971:13975 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13986:13988 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13948:13952 PLF.Records <> Gamma:73 var
+R13958:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:13962 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R13966:13967 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R13959:13959 PLF.Records <> x:78 var
+R13963:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13965 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13963:13965 PLF.Records <> T11:79 var
+R13968:13970 PLF.Records <> t12:81 var
+R13979:13982 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R13976:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13978 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13976:13978 PLF.Records <> T11:79 var
+R13983:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:13985 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R13983:13985 PLF.Records <> T12:80 var
+binder 14009:14010 <> T1:82
+binder 14012:14013 <> T2:83
+binder 14015:14016 <> t1:84
+binder 14018:14019 <> t2:85
+R14059:14068 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14028:14030 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14036:14040 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14043:14047 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14056:14058 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14031:14035 PLF.Records <> Gamma:73 var
+R14041:14042 PLF.Records <> t1:84 var
+R14050:14053 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R14048:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14049 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14048:14049 PLF.Records <> T1:82 var
+R14054:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14055 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14054:14055 PLF.Records <> T2:83 var
+R14094:14103 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14069:14071 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14077:14081 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14084:14088 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14091:14093 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14072:14076 PLF.Records <> Gamma:73 var
+R14082:14083 PLF.Records <> t2:85 var
+R14089:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14090 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14089:14090 PLF.Records <> T1:82 var
+R14104:14106 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14112:14116 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14125:14129 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14132:14134 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14107:14111 PLF.Records <> Gamma:73 var
+R14117:14118 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14124:14124 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14121:14121 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R14119:14120 PLF.Records <> t1:84 var
+R14122:14123 PLF.Records <> t2:85 var
+R14130:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14131 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14130:14131 PLF.Records <> T2:83 var
+binder 14173:14173 <> i:86
+binder 14175:14175 <> t:87
+binder 14177:14178 <> Ti:88
+binder 14180:14181 <> Tr:89
+R14214:14223 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14190:14192 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14198:14202 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14204:14208 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14211:14213 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14193:14197 PLF.Records <> Gamma:73 var
+R14203:14203 PLF.Records <> t:87 var
+R14209:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14210 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14209:14210 PLF.Records <> Tr:89 var
+R14246:14255 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14236:14238 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14224:14230 PLF.Records STLCExtendedRecords Tlookup def
+R14232:14232 PLF.Records <> i:86 var
+R14234:14235 PLF.Records <> Tr:89 var
+R14239:14242 Corelib.Init.Datatypes <> Some constr
+R14244:14245 PLF.Records <> Ti:88 var
+R14256:14258 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14264:14268 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14278:14282 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14285:14287 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14259:14263 PLF.Records <> Gamma:73 var
+R14269:14269 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14277:14277 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14271:14275 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R14270:14270 PLF.Records <> t:87 var
+R14276:14276 PLF.Records <> i:86 var
+R14283:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14284 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14283:14284 PLF.Records <> Ti:88 var
+R14308:14310 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14316:14320 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14324:14328 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14332:14334 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14311:14315 PLF.Records <> Gamma:73 var
+R14321:14323 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+R14329:14331 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+binder 14357:14357 <> i:90
+binder 14359:14359 <> t:91
+binder 14361:14361 <> T:92
+binder 14363:14364 <> tr:93
+binder 14366:14367 <> Tr:94
+R14399:14408 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14376:14378 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14384:14388 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14390:14394 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14396:14398 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14379:14383 PLF.Records <> Gamma:73 var
+R14389:14389 PLF.Records <> t:91 var
+R14395:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14395 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14395:14395 PLF.Records <> T:92 var
+R14434:14443 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14409:14411 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14417:14421 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14424:14428 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14431:14433 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14412:14416 PLF.Records <> Gamma:73 var
+R14422:14423 PLF.Records <> tr:93 var
+R14429:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14430 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14429:14430 PLF.Records <> Tr:94 var
+R14456:14465 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14444:14452 PLF.Records STLCExtendedRecords record_ty ind
+R14454:14455 PLF.Records <> Tr:94 var
+R14478:14487 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14466:14474 PLF.Records STLCExtendedRecords record_tm ind
+R14476:14477 PLF.Records <> tr:93 var
+R14488:14490 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14496:14500 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14516:14520 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14532:14534 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14491:14495 PLF.Records <> Gamma:73 var
+R14501:14502 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14515:14515 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R14504:14507 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R14509:14512 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R14503:14503 PLF.Records <> i:90 var
+R14508:14508 PLF.Records <> t:91 var
+R14513:14514 PLF.Records <> tr:93 var
+R14521:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:14524 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R14526:14529 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R14521:14521 PLF.Records <> i:90 var
+R14525:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14525 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14525:14525 PLF.Records <> T:92 var
+R14530:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:14531 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R14530:14531 PLF.Records <> Tr:94 var
+scheme 13675:13682 STLCExtendedRecords has_type_ind
+scheme 13675:13682 STLCExtendedRecords has_type_sind
+R14577:14584 PLF.Records STLCExtendedRecords has_type ind
+not 14543:14543 STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>'
+R14617:14624 PLF.Records <> has_type ind
+prf 15213:15228 STLCExtendedRecords typing_example_2
+R15234:15236 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15242:15246 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15366:15371 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15378:15380 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15237:15241 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R15304:15316 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R15247:15247 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15303:15303 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15248:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:15252 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15293:15294 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15249:15249 PLF.Records STLCExtendedRecords a abbrev
+R15253:15254 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15292:15292 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15255:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:15259 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15268:15271 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15255:15256 PLF.Records STLCExtendedRecords i1 abbrev
+R15260:15260 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15267:15267 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15262:15265 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R15261:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15261 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15261:15261 PLF.Records STLCExtendedRecords A abbrev
+R15266:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15266 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15266:15266 PLF.Records STLCExtendedRecords A abbrev
+R15272:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:15276 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15285:15288 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15272:15273 PLF.Records STLCExtendedRecords i2 abbrev
+R15277:15277 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15284:15284 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15279:15282 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R15278:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15278 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15278:15278 PLF.Records STLCExtendedRecords B abbrev
+R15283:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15283 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15283:15283 PLF.Records STLCExtendedRecords B abbrev
+R15289:15291 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+R15296:15300 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R15295:15295 PLF.Records STLCExtendedRecords a abbrev
+R15301:15302 PLF.Records STLCExtendedRecords i2 abbrev
+R15317:15318 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15364:15365 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15321:15324 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15336:15339 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15319:15320 PLF.Records STLCExtendedRecords i1 abbrev
+R15325:15325 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15335:15335 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15326:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:15330 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15332:15333 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15327:15327 PLF.Records STLCExtendedRecords a abbrev
+R15331:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15331 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15331:15331 PLF.Records STLCExtendedRecords A abbrev
+R15334:15334 PLF.Records STLCExtendedRecords a abbrev
+R15342:15345 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15357:15360 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15340:15341 PLF.Records STLCExtendedRecords i2 abbrev
+R15346:15346 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15355:15356 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15347:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:15351 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15353:15353 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15348:15348 PLF.Records STLCExtendedRecords a abbrev
+R15352:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15352 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15352:15352 PLF.Records STLCExtendedRecords B abbrev
+R15354:15354 PLF.Records STLCExtendedRecords a abbrev
+R15361:15363 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+R15373:15376 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R15372:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15372 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15372:15372 PLF.Records STLCExtendedRecords B abbrev
+R15377:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15377 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15377:15377 PLF.Records STLCExtendedRecords B abbrev
+def 15430:15446 STLCExtendedRecords typing_nonexample
+R15452:15453 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R15454:15460 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R15462:15468 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 15461:15461 <> T:95
+R15469:15471 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15511:15522 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15549:15568 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15570:15572 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15472:15472 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15510:15510 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15474:15478 PLF.Maps <> :::x_'|->'_x not
+R15473:15473 PLF.Records STLCExtendedRecords a abbrev
+R15479:15483 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R15504:15509 PLF.Records STLCExtendedRecords :::'<{{'_x_'}}>' not
+R15484:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:15488 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15497:15500 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15484:15485 PLF.Records STLCExtendedRecords i2 abbrev
+R15489:15489 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15496:15496 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15491:15494 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x_'->'_x not
+R15490:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15490 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15490:15490 PLF.Records STLCExtendedRecords A abbrev
+R15495:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15495 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15495:15495 PLF.Records STLCExtendedRecords A abbrev
+R15501:15503 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+R15523:15524 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15547:15548 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15527:15530 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15542:15545 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15525:15526 PLF.Records STLCExtendedRecords i1 abbrev
+R15531:15531 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15541:15541 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15532:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:15536 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15538:15539 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15533:15533 PLF.Records STLCExtendedRecords a abbrev
+R15537:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15537 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15537:15537 PLF.Records STLCExtendedRecords B abbrev
+R15540:15540 PLF.Records STLCExtendedRecords a abbrev
+R15546:15546 PLF.Records STLCExtendedRecords a abbrev
+R15569:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15569 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15569:15569 PLF.Records <> T:95 var
+def 15622:15640 STLCExtendedRecords typing_nonexample_2
+binder 15651:15651 <> y:96
+R15656:15657 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R15658:15664 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R15666:15670 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 15665:15665 <> T:97
+R15671:15673 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15683:15692 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15765:15770 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15772:15774 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R15674:15674 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15682:15682 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15676:15680 PLF.Maps <> :::x_'|->'_x not
+R15675:15675 PLF.Records <> y:96 var
+R15681:15681 PLF.Records STLCExtendedRecords A abbrev
+R15729:15735 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R15693:15693 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15727:15728 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15694:-1 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R0:15698 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15717:15718 PLF.Records STLCExtendedRecords :stlc_tm::'\'_x_':'_x_','_x not
+R15695:15695 PLF.Records STLCExtendedRecords a abbrev
+R15699:15700 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15715:15716 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:'('_x_')' not
+R15701:-1 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R0:15705 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15707:15711 PLF.Records STLCExtendedRecords :stlc_ty::x_':'_x_'::'_x not
+R15701:15702 PLF.Records STLCExtendedRecords i1 abbrev
+R15706:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15706 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15706:15706 PLF.Records STLCExtendedRecords A abbrev
+R15712:15714 PLF.Records STLCExtendedRecords :stlc_ty::'nil' not
+R15720:15724 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R15719:15719 PLF.Records STLCExtendedRecords a abbrev
+R15725:15726 PLF.Records STLCExtendedRecords i1 abbrev
+R15736:15737 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15763:15764 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'('_x_')' not
+R15740:15743 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15745:15748 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15738:15739 PLF.Records STLCExtendedRecords i1 abbrev
+R15744:15744 PLF.Records <> y:96 var
+R15751:15754 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15756:15759 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R15749:15750 PLF.Records STLCExtendedRecords i2 abbrev
+R15755:15755 PLF.Records <> y:96 var
+R15760:15762 PLF.Records STLCExtendedRecords :stlc_tm::'nil' not
+R15771:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:15771 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R15771:15771 PLF.Records <> T:97 var
+prf 16239:16251 STLCExtendedRecords wf_rcd_lookup
+binder 16262:16262 <> i:98
+binder 16264:16264 <> T:99
+binder 16266:16267 <> Ti:100
+R16288:16293 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16272:16285 PLF.Records STLCExtendedRecords well_formed_ty ind
+R16287:16287 PLF.Records <> T:99 var
+R16315:16320 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16305:16307 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16294:16300 PLF.Records STLCExtendedRecords Tlookup def
+R16302:16302 PLF.Records <> i:98 var
+R16304:16304 PLF.Records <> T:99 var
+R16308:16311 Corelib.Init.Datatypes <> Some constr
+R16313:16314 PLF.Records <> Ti:100 var
+R16321:16334 PLF.Records STLCExtendedRecords well_formed_ty ind
+R16336:16337 PLF.Records <> Ti:100 var
+R16463:16469 PLF.Records STLCExtendedRecords Tlookup def
+R16492:16501 Stdlib.Strings.String <> eqb def
+R16492:16501 Stdlib.Strings.String <> eqb def
+prf 16551:16574 STLCExtendedRecords step_preserves_record_tm
+binder 16585:16586 <> tr:101
+binder 16588:16590 <> tr':102
+R16607:16612 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16595:16603 PLF.Records STLCExtendedRecords record_tm ind
+R16605:16606 PLF.Records <> tr:101 var
+R16623:16628 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16615:16619 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R16613:16614 PLF.Records <> tr:101 var
+R16620:16622 PLF.Records <> tr':102 var
+R16629:16637 PLF.Records STLCExtendedRecords record_tm ind
+R16639:16641 PLF.Records <> tr':102 var
+prf 16742:16753 STLCExtendedRecords has_type__wf
+binder 16764:16768 <> Gamma:103
+binder 16770:16770 <> t:104
+binder 16772:16772 <> T:105
+R16800:16803 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16777:16779 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R16785:16789 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R16791:16795 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R16797:16799 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R16780:16784 PLF.Records <> Gamma:103 var
+R16790:16790 PLF.Records <> t:104 var
+R16796:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:16796 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R16796:16796 PLF.Records <> T:105 var
+R16804:16817 PLF.Records STLCExtendedRecords well_formed_ty ind
+R16819:16819 PLF.Records <> T:105 var
+R16954:16966 PLF.Records STLCExtendedRecords wf_rcd_lookup thm
+R16954:16966 PLF.Records STLCExtendedRecords wf_rcd_lookup thm
+prf 18136:18156 STLCExtendedRecords lookup_field_in_value
+binder 18167:18167 <> v:106
+binder 18169:18169 <> T:107
+binder 18171:18171 <> i:108
+binder 18173:18174 <> Ti:109
+R18186:18191 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18179:18183 PLF.Records STLCExtendedRecords value ind
+R18185:18185 PLF.Records <> v:106 var
+R18215:18220 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18192:18194 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18200:18204 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18206:18210 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18212:18214 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18195:18199 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R18205:18205 PLF.Records <> v:106 var
+R18211:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:18211 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R18211:18211 PLF.Records <> T:107 var
+R18242:18247 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18232:18234 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18221:18227 PLF.Records STLCExtendedRecords Tlookup def
+R18229:18229 PLF.Records <> i:108 var
+R18231:18231 PLF.Records <> T:107 var
+R18235:18238 Corelib.Init.Datatypes <> Some constr
+R18240:18241 PLF.Records <> Ti:109 var
+R18248:18254 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R18257:18258 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 18255:18256 <> ti:110
+R18280:18283 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R18270:18272 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18259:18265 PLF.Records STLCExtendedRecords tlookup def
+R18267:18267 PLF.Records <> i:108 var
+R18269:18269 PLF.Records <> v:106 var
+R18273:18276 Corelib.Init.Datatypes <> Some constr
+R18278:18279 PLF.Records <> ti:110 var
+R18284:18286 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18292:18296 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18299:18303 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18306:18308 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18287:18291 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R18297:18298 PLF.Records <> ti:110 var
+R18304:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:18305 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R18304:18305 PLF.Records <> Ti:109 var
+R18374:18378 PLF.Maps <> empty def
+R18374:18378 PLF.Maps <> empty def
+R18492:18501 Stdlib.Strings.String <> eqb def
+R18492:18501 Stdlib.Strings.String <> eqb def
+prf 18796:18803 STLCExtendedRecords progress
+binder 18814:18814 <> t:111
+binder 18816:18816 <> T:112
+R18847:18855 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18824:18826 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18832:18836 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18838:18842 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18844:18846 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18827:18831 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R18837:18837 PLF.Records <> t:111 var
+R18843:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:18843 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R18843:18843 PLF.Records <> T:112 var
+R18863:18866 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R18856:18860 PLF.Records STLCExtendedRecords value ind
+R18862:18862 PLF.Records <> t:111 var
+R18867:18873 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R18876:18877 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 18874:18875 <> t':113
+R18879:18883 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R18878:18878 PLF.Records <> t:111 var
+R18884:18885 PLF.Records <> t':113 var
+R19105:19109 PLF.Maps <> empty def
+R19105:19109 PLF.Maps <> empty def
+R20248:20250 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20260:20262 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20251:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:20254 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R20257:20257 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R20248:20250 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20260:20262 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20251:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:20254 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R20257:20257 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R20432:20434 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20441:20443 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20437:20437 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R20432:20434 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20441:20443 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20437:20437 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R20593:20595 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20602:20604 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20599:20599 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R20593:20595 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20602:20604 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R20599:20599 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:x_x not
+R21086:21106 PLF.Records STLCExtendedRecords lookup_field_in_value thm
+R21086:21106 PLF.Records STLCExtendedRecords lookup_field_in_value thm
+R21335:21337 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R21346:21348 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R21340:21344 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R21335:21337 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R21346:21348 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R21340:21344 PLF.Records STLCExtendedRecords :stlc_tm::x_'-->'_x not
+R22155:22157 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22171:22172 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22159:22162 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22164:22167 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22155:22157 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22171:22172 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22159:22162 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22164:22167 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22353:22355 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22369:22371 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22357:22360 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22363:22366 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22353:22355 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22369:22371 PLF.Records STLCExtendedRecords ::stlc_scope:'<{'_x_'}>' not
+R22357:22360 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+R22363:22366 PLF.Records STLCExtendedRecords :stlc_tm::x_':='_x_'::'_x not
+prf 22537:22545 STLCExtendedRecords weakening
+binder 22556:22560 <> Gamma:114
+binder 22562:22567 <> Gamma':115
+binder 22569:22569 <> t:116
+binder 22571:22571 <> T:117
+R22602:22610 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22579:22588 PLF.Maps <> includedin def
+R22596:22601 PLF.Records <> Gamma':115 var
+R22590:22594 PLF.Records <> Gamma:114 var
+R22635:22643 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22611:22613 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22619:22624 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22626:22630 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22632:22634 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22614:22618 PLF.Records <> Gamma:114 var
+R22625:22625 PLF.Records <> t:116 var
+R22631:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:22631 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R22631:22631 PLF.Records <> T:117 var
+R22644:22646 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22653:22657 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22659:22663 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22665:22667 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22647:22652 PLF.Records <> Gamma':115 var
+R22658:22658 PLF.Records <> t:116 var
+R22664:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:22664 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R22664:22664 PLF.Records <> T:117 var
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+R22768:22784 PLF.Maps <> includedin_update thm
+prf 22799:22813 STLCExtendedRecords weakening_empty
+binder 22824:22828 <> Gamma:118
+binder 22830:22830 <> t:119
+binder 22832:22832 <> T:120
+R22863:22871 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22840:22842 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22848:22852 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22854:22858 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22860:22862 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22843:22847 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R22853:22853 PLF.Records <> t:119 var
+R22859:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:22859 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R22859:22859 PLF.Records <> T:120 var
+R22872:22874 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22880:22884 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22886:22890 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22892:22894 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22875:22879 PLF.Records <> Gamma:118 var
+R22885:22885 PLF.Records <> t:119 var
+R22891:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:22891 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R22891:22891 PLF.Records <> T:120 var
+R22933:22941 PLF.Records STLCExtendedRecords weakening thm
+R22933:22941 PLF.Records STLCExtendedRecords weakening thm
+prf 23369:23397 STLCExtendedRecords substitution_preserves_typing
+binder 23408:23412 <> Gamma:121
+binder 23414:23414 <> x:122
+binder 23416:23416 <> U:123
+binder 23418:23418 <> t:124
+binder 23420:23420 <> v:125
+binder 23422:23422 <> T:126
+R23460:23465 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23427:23429 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23445:23449 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23451:23455 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23457:23459 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23431:23435 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23437:23439 PLF.Maps <> :::x_'|->'_x_';'_x not
+R23440:23444 PLF.Records <> Gamma:121 var
+R23430:23430 PLF.Records <> x:122 var
+R23436:23436 PLF.Records <> U:123 var
+R23450:23450 PLF.Records <> t:124 var
+R23456:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:23456 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R23456:23456 PLF.Records <> T:126 var
+R23489:23495 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R23466:23468 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23474:23478 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23480:23484 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23486:23488 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23469:23473 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R23479:23479 PLF.Records <> v:125 var
+R23485:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:23485 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R23485:23485 PLF.Records <> U:123 var
+R23496:23498 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23504:23508 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23516:23520 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23522:23524 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R23499:23503 PLF.Records <> Gamma:121 var
+R23509:-1 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R0:23512 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R23514:23514 PLF.Records STLCExtendedRecords :stlc_tm::'['_x_':='_x_']'_x not
+R23510:23510 PLF.Records <> x:122 var
+R23513:23513 PLF.Records <> v:125 var
+R23515:23515 PLF.Records <> t:124 var
+R23521:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:23521 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R23521:23521 PLF.Records <> T:126 var
+R23808:23815 Stdlib.Strings.String <> eqb_spec thm
+R23808:23815 Stdlib.Strings.String <> eqb_spec thm
+R23860:23868 PLF.Maps <> update_eq thm
+R23860:23868 PLF.Maps <> update_eq thm
+R23860:23868 PLF.Maps <> update_eq thm
+R23922:23936 PLF.Records STLCExtendedRecords weakening_empty thm
+R23922:23936 PLF.Records STLCExtendedRecords weakening_empty thm
+R23980:23984 PLF.Records STLCExtendedRecords T_Var constr
+R23980:23984 PLF.Records STLCExtendedRecords T_Var constr
+R23995:24004 PLF.Maps <> update_neq thm
+R23995:24004 PLF.Maps <> update_neq thm
+R23995:24004 PLF.Maps <> update_neq thm
+R23995:24004 PLF.Maps <> update_neq thm
+R24090:24097 Stdlib.Strings.String <> eqb_spec thm
+R24118:24122 PLF.Records STLCExtendedRecords T_Abs constr
+R24090:24097 Stdlib.Strings.String <> eqb_spec thm
+R24118:24122 PLF.Records STLCExtendedRecords T_Abs constr
+R24118:24122 PLF.Records STLCExtendedRecords T_Abs constr
+R24171:24183 PLF.Maps <> update_shadow thm
+R24171:24183 PLF.Maps <> update_shadow thm
+R24171:24183 PLF.Maps <> update_shadow thm
+R24252:24265 PLF.Maps <> update_permute thm
+R24252:24265 PLF.Maps <> update_permute thm
+R24252:24265 PLF.Maps <> update_permute thm
+R24252:24265 PLF.Maps <> update_permute thm
+R24350:24356 PLF.Records STLCExtendedRecords T_RCons constr
+R24350:24356 PLF.Records STLCExtendedRecords T_RCons constr
+prf 24419:24430 STLCExtendedRecords preservation
+binder 24441:24441 <> t:127
+binder 24443:24444 <> t':128
+binder 24446:24446 <> T:129
+R24474:24480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24451:24453 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24459:24463 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24465:24469 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24471:24473 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24454:24458 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R24464:24464 PLF.Records <> t:127 var
+R24470:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:24470 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R24470:24470 PLF.Records <> T:129 var
+R24489:24495 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24482:24486 PLF.Records STLCExtendedRecords :::x_'-->'_x not
+R24481:24481 PLF.Records <> t:127 var
+R24487:24488 PLF.Records <> t':128 var
+R24496:24498 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24504:24508 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24511:24515 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24517:24519 PLF.Records STLCExtendedRecords :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24499:24503 PLF.Records STLCExtendedRecords :stlc_tm:stlc_scope:'empty' not
+R24509:24510 PLF.Records <> t':128 var
+R24516:-1 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R0:24516 PLF.Records STLCExtendedRecords :stlc_ty:stlc_scope:x not
+R24516:24516 PLF.Records <> T:129 var
+R24596:24600 PLF.Maps <> empty def
+R24596:24600 PLF.Maps <> empty def
+R24779:24807 PLF.Records STLCExtendedRecords substitution_preserves_typing thm
+R24779:24807 PLF.Records STLCExtendedRecords substitution_preserves_typing thm
+R25483:25503 PLF.Records STLCExtendedRecords lookup_field_in_value thm
+R25483:25503 PLF.Records STLCExtendedRecords lookup_field_in_value thm
+R26071:26077 PLF.Records STLCExtendedRecords T_RCons constr
+R26071:26077 PLF.Records STLCExtendedRecords T_RCons constr
+R26089:26112 PLF.Records STLCExtendedRecords step_preserves_record_tm thm
+R26089:26112 PLF.Records STLCExtendedRecords step_preserves_record_tm thm
+R26127:26145 PLF.Records STLCExtendedRecords <> mod

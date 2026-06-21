@@ -339,9 +339,32 @@ Fixpoint type_check (Gamma : context) (t : tm) : option ty :=
   (* Complete the following cases. *)
 
   (* sums *)
-  (* FILL IN HERE *)
+  | <{ inl T2 t1 }> =>
+      T1 <- type_check Gamma t1 ;;
+      return <{{T1 + T2}}>
+  | <{ inr T1 t2 }> =>
+      T2 <- type_check Gamma t2 ;;
+      return <{{T1 + T2}}>
+  | <{ case t0 of | inl x1 => t1 | inr x2 => t2 }> =>
+      T0 <- type_check Gamma t0 ;;
+      match T0 with
+      | <{{T1 + T2}}> =>
+          T3 <- type_check (x1 |-> T1 ; Gamma) t1 ;;
+          T4 <- type_check (x2 |-> T2 ; Gamma) t2 ;;
+          if eqb_ty T3 T4 then return T3 else fail
+      | _ => fail
+      end
   (* lists (the [tm_lcase] is given for free) *)
-  (* FILL IN HERE *)
+  | <{ nil T }> =>
+      return <{{List T}}>
+  | <{ t1 :: t2 }> =>
+      T1 <- type_check Gamma t1 ;;
+      T2 <- type_check Gamma t2 ;;
+      match T2 with
+      | <{{List T}}> =>
+          if eqb_ty T1 T then return <{{List T}}> else fail
+      | _ => fail
+      end
   | <{ case t0 of | nil => t1 | x21 :: x22 => t2 }> =>
       T0 <- type_check Gamma t0 ;;
       match T0 with
@@ -352,14 +375,37 @@ Fixpoint type_check (Gamma : context) (t : tm) : option ty :=
       | _ => fail
       end
   (* unit *)
-  (* FILL IN HERE *)
+  | <{ unit }> =>
+      return <{{Unit}}>
   (* pairs *)
-  (* FILL IN HERE *)
+  | <{ (t1, t2) }> =>
+      T1 <- type_check Gamma t1 ;;
+      T2 <- type_check Gamma t2 ;;
+      return <{{T1 * T2}}>
+  | <{ t1.fst }> =>
+      T1 <- type_check Gamma t1 ;;
+      match T1 with
+      | <{{T11 * T12}}> => return T11
+      | _ => fail
+      end
+  | <{ t1.snd }> =>
+      T1 <- type_check Gamma t1 ;;
+      match T1 with
+      | <{{T11 * T12}}> => return T12
+      | _ => fail
+      end
   (* let *)
-  (* FILL IN HERE *)
+  | <{ let x = t1 in t2 }> =>
+      T1 <- type_check Gamma t1 ;;
+      type_check (x |-> T1 ; Gamma) t2
   (* fix *)
-  (* FILL IN HERE *)
-  | _ => None  (* ... and delete this line when you complete the exercise. *)
+  | <{ fix t1 }> =>
+      T1 <- type_check Gamma t1 ;;
+      match T1 with
+      | <{{T11 -> T12}}> =>
+          if eqb_ty T11 T12 then return T11 else fail
+      | _ => fail
+      end
   end.
 (* Do not modify the following line: *)
 Definition manual_grade_for_type_check_defn : option (nat*string) := None.
@@ -425,9 +471,25 @@ Proof with eauto.
     case_equality T2 T3.
   (* Complete the following cases. *)
   (* sums *)
-  (* FILL IN HERE *)
+  - (* inl *)
+    invert_typecheck Gamma t0 T1.
+  - (* inr *)
+    invert_typecheck Gamma t0 T2.
+  - (* tcase *)
+    rename s into x1, s0 into x2.
+    fully_invert_typecheck Gamma t1 T0 T11 T12.
+    remember (x1 |-> T11 ; Gamma) as Gamma'1.
+    invert_typecheck Gamma'1 t2 T3.
+    remember (x2 |-> T12 ; Gamma) as Gamma'2.
+    invert_typecheck Gamma'2 t3 T4.
+    case_equality T3 T4.
   (* lists (the [tm_lcase] is given for free) *)
-  (* FILL IN HERE *)
+  - (* nil *)
+    inversion H0. subst...
+  - (* cons *)
+    invert_typecheck Gamma t1 T1.
+    fully_invert_typecheck Gamma t2 T2 T21 T22.
+    case_equality T1 T21.
   - (* tlcase *)
     rename s into x31, s0 into x32.
     fully_invert_typecheck Gamma t1 T1 T11 T12.
@@ -436,14 +498,28 @@ Proof with eauto.
     invert_typecheck Gamma'2 t3 T3.
     case_equality T2 T3.
   (* unit *)
-  (* FILL IN HERE *)
+  - (* unit *)
+    inversion H0. subst...
   (* pairs *)
-  (* FILL IN HERE *)
+  - (* pair *)
+    invert_typecheck Gamma t1 T1.
+    invert_typecheck Gamma t2 T2.
+  - (* fst *)
+    rename t into t1.
+    fully_invert_typecheck Gamma t1 T1 T11 T12.
+  - (* snd *)
+    rename t into t1.
+    fully_invert_typecheck Gamma t1 T1 T11 T12.
   (* let *)
-  (* FILL IN HERE *)
+  - (* let *)
+    rename s into x.
+    invert_typecheck Gamma t1 T1.
   (* fix *)
-  (* FILL IN HERE *)
-  (* FILL IN HERE *) Admitted.
+  - (* fix *)
+    invert_typecheck Gamma t T1.
+    analyze T1 T11 T12.
+    case_equality T11 T12.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (ext_type_checking_complete) *)

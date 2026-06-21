@@ -1,0 +1,542 @@
+DIGEST a44b33c3efa97404cc3e848d0a883abe
+FPLF.HoareAsLogic
+R1067:1070 PLF.Maps <> <> lib
+R1097:1101 PLF.Hoare <> <> lib
+R1123:1127 PLF.HoareAsLogic <> ceval ind
+def 1997:2001 <> valid
+R2008:2016 PLF.Hoare <> Assertion def
+binder 2004:2004 <> P:1
+R2024:2026 PLF.Imp <> com ind
+binder 2020:2020 <> c:2
+R2034:2042 PLF.Hoare <> Assertion def
+binder 2030:2030 <> Q:3
+binder 2064:2065 <> st:4
+binder 2067:2069 <> st':5
+R2092:2101 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2079:2082 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R2084:2088 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R2083:2083 PLF.HoareAsLogic <> c:2 var
+R2077:2078 PLF.HoareAsLogic <> st:4 var
+R2089:2091 PLF.HoareAsLogic <> st':5 var
+R2106:2115 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2102:2102 PLF.HoareAsLogic <> P:1 var
+R2104:2105 PLF.HoareAsLogic <> st:4 var
+R2116:2116 PLF.HoareAsLogic <> Q:3 var
+R2118:2120 PLF.HoareAsLogic <> st':5 var
+ind 6579:6587 <> derivable
+constr 6636:6641 <> H_Skip
+constr 6688:6693 <> H_Asgn
+constr 6762:6766 <> H_Seq
+constr 6858:6861 <> H_If
+constr 7055:7061 <> H_While
+constr 7217:7229 <> H_Consequence
+R6600:6603 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6591:6599 PLF.Hoare <> Assertion def
+R6607:6610 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6604:6606 PLF.Imp <> com ind
+R6620:6623 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6611:6619 PLF.Hoare <> Assertion def
+binder 6652:6652 <> P:8
+R6661:6669 PLF.HoareAsLogic <> derivable:6 ind
+R6682:6682 PLF.HoareAsLogic <> P:8 var
+R6673:6674 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6679:6680 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6675:6678 PLF.Imp <> :com:com_scope:'skip' not
+R6671:6671 PLF.HoareAsLogic <> P:8 var
+binder 6704:6704 <> Q:9
+binder 6706:6706 <> V:10
+binder 6708:6708 <> a:11
+R6717:6725 PLF.HoareAsLogic <> derivable:6 ind
+R6756:6756 PLF.HoareAsLogic <> Q:9 var
+R6745:6746 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6753:6754 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6748:6751 PLF.Imp <> :com:com_scope:x_':='_x not
+R6747:6747 PLF.HoareAsLogic <> V:10 var
+R6752:6752 PLF.HoareAsLogic <> a:11 var
+R6728:6729 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R6741:6742 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R6730:-1 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R0:6729 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R6731:6738 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R6740:6740 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R6733:6733 PLF.HoareAsLogic <> V:10 var
+R6739:6739 PLF.HoareAsLogic <> a:11 var
+R6730:6730 PLF.HoareAsLogic <> Q:9 var
+binder 6777:6777 <> P:12
+binder 6779:6779 <> c:13
+binder 6781:6781 <> Q:14
+binder 6783:6783 <> d:15
+binder 6785:6785 <> R:16
+R6809:6812 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6794:6802 PLF.HoareAsLogic <> derivable:6 ind
+R6808:6808 PLF.HoareAsLogic <> R:16 var
+R6806:6806 PLF.HoareAsLogic <> d:15 var
+R6804:6804 PLF.HoareAsLogic <> Q:14 var
+R6828:6831 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6813:6821 PLF.HoareAsLogic <> derivable:6 ind
+R6827:6827 PLF.HoareAsLogic <> Q:14 var
+R6825:6825 PLF.HoareAsLogic <> c:13 var
+R6823:6823 PLF.HoareAsLogic <> P:12 var
+R6832:6840 PLF.HoareAsLogic <> derivable:6 ind
+R6852:6852 PLF.HoareAsLogic <> R:16 var
+R6844:6845 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6849:6850 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R6847:6847 PLF.Imp <> :com:com_scope:x_';'_x not
+R6846:6846 PLF.HoareAsLogic <> c:13 var
+R6848:6848 PLF.HoareAsLogic <> d:15 var
+R6842:6842 PLF.HoareAsLogic <> P:12 var
+binder 6872:6872 <> P:17
+binder 6874:6874 <> Q:18
+binder 6876:6876 <> b:19
+binder 6878:6879 <> c1:20
+binder 6881:6882 <> c2:21
+R6939:6946 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6889:6897 PLF.HoareAsLogic <> derivable:6 ind
+R6938:6938 PLF.HoareAsLogic <> Q:18 var
+R6935:6936 PLF.HoareAsLogic <> c1:20 var
+binder 6904:6905 <> st:22
+R6914:6917 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6910:6910 PLF.HoareAsLogic <> P:17 var
+R6912:6913 PLF.HoareAsLogic <> st:22 var
+R6918:6927 PLF.Hoare <> bassertion def
+R6929:6929 PLF.HoareAsLogic <> b:19 var
+R6931:6932 PLF.HoareAsLogic <> st:22 var
+R7000:7007 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6947:6955 PLF.HoareAsLogic <> derivable:6 ind
+R6999:6999 PLF.HoareAsLogic <> Q:18 var
+R6996:6997 PLF.HoareAsLogic <> c2:21 var
+binder 6962:6963 <> st:23
+R6972:6975 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6968:6968 PLF.HoareAsLogic <> P:17 var
+R6970:6971 PLF.HoareAsLogic <> st:23 var
+R6976:6977 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R6993:6993 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R6978:6987 PLF.Hoare <> bassertion def
+R6989:6989 PLF.HoareAsLogic <> b:19 var
+R6991:6992 PLF.HoareAsLogic <> st:23 var
+R7008:7016 PLF.HoareAsLogic <> derivable:6 ind
+R7049:7049 PLF.HoareAsLogic <> Q:18 var
+R7020:7021 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R7046:7047 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R7022:7024 PLF.Imp <> :com:com_scope:'if'_x_'then'_x_'else'_x_'end' not
+R7026:7031 PLF.Imp <> :com:com_scope:'if'_x_'then'_x_'else'_x_'end' not
+R7034:7039 PLF.Imp <> :com:com_scope:'if'_x_'then'_x_'else'_x_'end' not
+R7042:7045 PLF.Imp <> :com:com_scope:'if'_x_'then'_x_'else'_x_'end' not
+R7025:7025 PLF.HoareAsLogic <> b:19 var
+R7032:7033 PLF.HoareAsLogic <> c1:20 var
+R7040:7041 PLF.HoareAsLogic <> c2:21 var
+R7018:7018 PLF.HoareAsLogic <> P:17 var
+binder 7072:7072 <> P:24
+binder 7074:7074 <> b:25
+binder 7076:7076 <> c:26
+R7132:7139 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7083:7091 PLF.HoareAsLogic <> derivable:6 ind
+R7131:7131 PLF.HoareAsLogic <> P:24 var
+R7129:7129 PLF.HoareAsLogic <> c:26 var
+binder 7098:7099 <> st:27
+R7108:7111 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7104:7104 PLF.HoareAsLogic <> P:24 var
+R7106:7107 PLF.HoareAsLogic <> st:27 var
+R7112:7121 PLF.Hoare <> bassertion def
+R7123:7123 PLF.HoareAsLogic <> b:25 var
+R7125:7126 PLF.HoareAsLogic <> st:27 var
+R7140:7148 PLF.HoareAsLogic <> derivable:6 ind
+binder 7178:7179 <> st:28
+R7188:7191 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7184:7184 PLF.HoareAsLogic <> P:24 var
+R7186:7187 PLF.HoareAsLogic <> st:28 var
+R7192:7194 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R7210:7210 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R7195:7204 PLF.Hoare <> bassertion def
+R7206:7206 PLF.HoareAsLogic <> b:25 var
+R7208:7209 PLF.HoareAsLogic <> st:28 var
+R7152:7153 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R7170:7171 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R7154:7159 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R7161:7164 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R7166:7169 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R7160:7160 PLF.HoareAsLogic <> b:25 var
+R7165:7165 PLF.HoareAsLogic <> c:26 var
+R7150:7150 PLF.HoareAsLogic <> P:24 var
+R7253:7261 PLF.Hoare <> Assertion def
+binder 7241:7241 <> P:29
+binder 7243:7243 <> Q:30
+binder 7245:7246 <> P':31
+binder 7248:7249 <> Q':32
+binder 7264:7264 <> c:33
+R7288:7295 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7271:7279 PLF.HoareAsLogic <> derivable:6 ind
+R7286:7287 PLF.HoareAsLogic <> Q':32 var
+R7284:7284 PLF.HoareAsLogic <> c:33 var
+R7281:7282 PLF.HoareAsLogic <> P':31 var
+R7296:7296 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7321:7329 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 7304:7305 <> st:34
+R7312:7315 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7308:7308 PLF.HoareAsLogic <> P:29 var
+R7310:7311 PLF.HoareAsLogic <> st:34 var
+R7316:7317 PLF.HoareAsLogic <> P':31 var
+R7319:7320 PLF.HoareAsLogic <> st:34 var
+R7330:7330 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7355:7363 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 7338:7339 <> st:35
+R7347:7350 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7342:7343 PLF.HoareAsLogic <> Q':32 var
+R7345:7346 PLF.HoareAsLogic <> st:35 var
+R7351:7351 PLF.HoareAsLogic <> Q:30 var
+R7353:7354 PLF.HoareAsLogic <> st:35 var
+R7364:7372 PLF.HoareAsLogic <> derivable:6 ind
+R7378:7378 PLF.HoareAsLogic <> Q:30 var
+R7376:7376 PLF.HoareAsLogic <> c:33 var
+R7374:7374 PLF.HoareAsLogic <> P:29 var
+scheme 6579:6587 <> derivable_rect
+scheme 6579:6587 <> derivable_ind
+scheme 6579:6587 <> derivable_rec
+scheme 6579:6587 <> derivable_sind
+prf 7563:7579 <> H_Consequence_pre
+R7599:7607 PLF.Hoare <> Assertion def
+binder 7591:7591 <> P:36
+binder 7593:7593 <> Q:37
+binder 7595:7596 <> P':38
+binder 7610:7610 <> c:39
+R7633:7640 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7617:7625 PLF.HoareAsLogic <> derivable ind
+R7627:7628 PLF.HoareAsLogic <> P':38 var
+R7630:7630 PLF.HoareAsLogic <> c:39 var
+R7632:7632 PLF.HoareAsLogic <> Q:37 var
+R7641:7641 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7666:7674 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 7649:7650 <> st:40
+R7657:7660 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7653:7653 PLF.HoareAsLogic <> P:36 var
+R7655:7656 PLF.HoareAsLogic <> st:40 var
+R7661:7662 PLF.HoareAsLogic <> P':38 var
+R7664:7665 PLF.HoareAsLogic <> st:40 var
+R7675:7683 PLF.HoareAsLogic <> derivable ind
+R7685:7685 PLF.HoareAsLogic <> P:36 var
+R7687:7687 PLF.HoareAsLogic <> c:39 var
+R7689:7689 PLF.HoareAsLogic <> Q:37 var
+R7711:7723 PLF.HoareAsLogic <> H_Consequence constr
+R7711:7723 PLF.HoareAsLogic <> H_Consequence constr
+prf 7738:7755 <> H_Consequence_post
+R7777:7785 PLF.Hoare <> Assertion def
+binder 7768:7768 <> P:41
+binder 7770:7770 <> Q:42
+binder 7772:7773 <> Q':43
+binder 7788:7788 <> c:44
+R7811:7818 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7795:7803 PLF.HoareAsLogic <> derivable ind
+R7805:7805 PLF.HoareAsLogic <> P:41 var
+R7807:7807 PLF.HoareAsLogic <> c:44 var
+R7809:7810 PLF.HoareAsLogic <> Q':43 var
+R7819:7819 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7844:7852 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 7827:7828 <> st:45
+R7836:7839 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7831:7832 PLF.HoareAsLogic <> Q':43 var
+R7834:7835 PLF.HoareAsLogic <> st:45 var
+R7840:7840 PLF.HoareAsLogic <> Q:42 var
+R7842:7843 PLF.HoareAsLogic <> st:45 var
+R7853:7861 PLF.HoareAsLogic <> derivable ind
+R7863:7863 PLF.HoareAsLogic <> P:41 var
+R7865:7865 PLF.HoareAsLogic <> c:44 var
+R7867:7867 PLF.HoareAsLogic <> Q:42 var
+R7889:7901 PLF.HoareAsLogic <> H_Consequence constr
+R7889:7901 PLF.HoareAsLogic <> H_Consequence constr
+def 8072:8083 <> sample_proof
+R8089:8097 PLF.HoareAsLogic <> derivable ind
+R8104:8106 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R8163:8165 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R8107:-1 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R0:8106 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8149:8156 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8162:8162 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8151:8151 PLF.Imp <> X def
+R8158:8160 PLF.Imp <> :com::x_'+'_x not
+R8157:8157 PLF.Imp <> X def
+R8107:-1 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R0:8106 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8134:8142 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8148:8148 PLF.Hoare <> :assn:assertion_scope:x_'['_x_'|->'_x_']' not
+R8137:8137 PLF.Imp <> X def
+R8144:8146 PLF.Imp <> :com::x_'+'_x not
+R8143:8143 PLF.Imp <> X def
+R8107:8108 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R8133:8133 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R8116:8120 PLF.Imp <> state def
+binder 8113:8114 <> st:46
+R8129:8131 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8125:8126 PLF.HoareAsLogic <> st:46 var
+R8128:8128 PLF.Imp <> X def
+R8172:8174 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R8197:8198 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R8185:8186 PLF.Imp <> :com:com_scope:x_';'_x not
+R8176:8179 PLF.Imp <> :com:com_scope:x_':='_x not
+R8175:8175 PLF.Imp <> X def
+R8181:8183 PLF.Imp <> :com::x_'+'_x not
+R8180:8180 PLF.Imp <> X def
+R8188:8191 PLF.Imp <> :com:com_scope:x_':='_x not
+R8187:8187 PLF.Imp <> X def
+R8193:8195 PLF.Imp <> :com::x_'+'_x not
+R8192:8192 PLF.Imp <> X def
+R8212:8216 PLF.Imp <> state def
+binder 8209:8210 <> st:47
+R8225:8227 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8221:8222 PLF.HoareAsLogic <> st:47 var
+R8224:8224 PLF.Imp <> X def
+R8248:8252 PLF.HoareAsLogic <> H_Seq constr
+R8248:8252 PLF.HoareAsLogic <> H_Seq constr
+R8265:8270 PLF.HoareAsLogic <> H_Asgn constr
+R8265:8270 PLF.HoareAsLogic <> H_Asgn constr
+R8283:8288 PLF.HoareAsLogic <> H_Asgn constr
+R8283:8288 PLF.HoareAsLogic <> H_Asgn constr
+prf 8675:8692 <> provable_true_post
+binder 8703:8703 <> c:48
+binder 8705:8705 <> P:49
+R8712:8720 PLF.HoareAsLogic <> derivable ind
+R8722:8722 PLF.HoareAsLogic <> P:49 var
+R8724:8724 PLF.HoareAsLogic <> c:48 var
+R8726:8729 PLF.Hoare <> :::'True' not
+R8775:8792 PLF.HoareAsLogic <> H_Consequence_post thm
+R8775:8792 PLF.HoareAsLogic <> H_Consequence_post thm
+R8807:8812 PLF.HoareAsLogic <> H_Skip constr
+R8807:8812 PLF.HoareAsLogic <> H_Skip constr
+R8840:8840 Corelib.Init.Logic <> I constr
+R8840:8840 Corelib.Init.Logic <> I constr
+R8854:8870 PLF.HoareAsLogic <> H_Consequence_pre thm
+R8854:8870 PLF.HoareAsLogic <> H_Consequence_pre thm
+R8885:8890 PLF.HoareAsLogic <> H_Asgn constr
+R8885:8890 PLF.HoareAsLogic <> H_Asgn constr
+R8918:8918 Corelib.Init.Logic <> I constr
+R8918:8918 Corelib.Init.Logic <> I constr
+R8932:8936 PLF.HoareAsLogic <> H_Seq constr
+R8932:8936 PLF.HoareAsLogic <> H_Seq constr
+R8985:8988 PLF.HoareAsLogic <> H_If constr
+R8985:8988 PLF.HoareAsLogic <> H_If constr
+R9038:9050 PLF.HoareAsLogic <> H_Consequence constr
+R9038:9050 PLF.HoareAsLogic <> H_Consequence constr
+R9065:9071 PLF.HoareAsLogic <> H_While constr
+R9065:9071 PLF.HoareAsLogic <> H_While constr
+R9110:9110 Corelib.Init.Logic <> I constr
+R9110:9110 Corelib.Init.Logic <> I constr
+R9138:9138 Corelib.Init.Logic <> I constr
+R9138:9138 Corelib.Init.Logic <> I constr
+prf 9347:9364 <> provable_false_pre
+binder 9375:9375 <> c:50
+binder 9377:9377 <> Q:51
+R9384:9392 PLF.HoareAsLogic <> derivable ind
+R9394:9398 PLF.Hoare <> :::'False' not
+R9400:9400 PLF.HoareAsLogic <> c:50 var
+R9402:9402 PLF.HoareAsLogic <> Q:51 var
+R9448:9465 PLF.HoareAsLogic <> H_Consequence_post thm
+R9448:9465 PLF.HoareAsLogic <> H_Consequence_post thm
+R9480:9485 PLF.HoareAsLogic <> H_Skip constr
+R9480:9485 PLF.HoareAsLogic <> H_Skip constr
+R9548:9564 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9548:9564 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9579:9584 PLF.HoareAsLogic <> H_Asgn constr
+R9579:9584 PLF.HoareAsLogic <> H_Asgn constr
+R9647:9651 PLF.HoareAsLogic <> H_Seq constr
+R9647:9651 PLF.HoareAsLogic <> H_Seq constr
+R9700:9703 PLF.HoareAsLogic <> H_If constr
+R9700:9703 PLF.HoareAsLogic <> H_If constr
+R9719:9735 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9719:9735 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9836:9852 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9836:9852 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9951:9963 PLF.HoareAsLogic <> H_Consequence constr
+R9951:9963 PLF.HoareAsLogic <> H_Consequence constr
+R9978:9984 PLF.HoareAsLogic <> H_While constr
+R9978:9984 PLF.HoareAsLogic <> H_While constr
+R9994:10010 PLF.HoareAsLogic <> H_Consequence_pre thm
+R9994:10010 PLF.HoareAsLogic <> H_Consequence_pre thm
+prf 11366:11376 <> hoare_sound
+binder 11387:11387 <> P:52
+binder 11389:11389 <> c:53
+binder 11391:11391 <> Q:54
+R11411:11414 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11396:11404 PLF.HoareAsLogic <> derivable ind
+R11406:11406 PLF.HoareAsLogic <> P:52 var
+R11408:11408 PLF.HoareAsLogic <> c:53 var
+R11410:11410 PLF.HoareAsLogic <> Q:54 var
+R11415:11419 PLF.HoareAsLogic <> valid def
+R11421:11421 PLF.HoareAsLogic <> P:52 var
+R11423:11423 PLF.HoareAsLogic <> c:53 var
+R11425:11425 PLF.HoareAsLogic <> Q:54 var
+R11478:11487 PLF.Hoare <> hoare_skip thm
+R11478:11487 PLF.Hoare <> hoare_skip thm
+R11500:11509 PLF.Hoare <> hoare_asgn thm
+R11500:11509 PLF.Hoare <> hoare_asgn thm
+R11523:11531 PLF.Hoare <> hoare_seq thm
+R11523:11531 PLF.Hoare <> hoare_seq thm
+R11596:11603 PLF.Hoare <> hoare_if thm
+R11596:11603 PLF.Hoare <> hoare_if thm
+R11668:11678 PLF.Hoare <> hoare_while thm
+R11668:11678 PLF.Hoare <> hoare_while thm
+R11711:11727 PLF.Hoare <> hoare_consequence thm
+R11711:11727 PLF.Hoare <> hoare_consequence thm
+R11768:11772 PLF.Hoare <> assert_implies def
+R11797:11801 PLF.Hoare <> assert_implies def
+def 12419:12420 <> wp
+R12425:12427 PLF.Imp <> com ind
+binder 12423:12423 <> c:55
+R12433:12441 PLF.Hoare <> Assertion def
+binder 12431:12431 <> Q:56
+R12446:12454 PLF.Hoare <> Assertion def
+binder 12465:12465 <> s:57
+binder 12477:12478 <> s':58
+R12494:12497 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12482:12485 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R12487:12491 PLF.Imp <> :::x_'=['_x_']=>'_x not
+R12486:12486 PLF.HoareAsLogic <> c:55 var
+R12481:12481 PLF.HoareAsLogic <> s:57 var
+R12492:12493 PLF.HoareAsLogic <> s':58 var
+R12498:12498 PLF.HoareAsLogic <> Q:56 var
+R12500:12501 PLF.HoareAsLogic <> s':58 var
+R12517:12518 PLF.HoareAsLogic <> wp def
+prf 12636:12653 <> wp_is_precondition
+binder 12664:12664 <> c:59
+binder 12666:12666 <> Q:60
+R12671:12672 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12682:12684 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12686:12688 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12690:12691 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12673:12674 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R12681:12681 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R12675:12676 PLF.HoareAsLogic <> wp def
+R12678:12678 PLF.HoareAsLogic <> c:59 var
+R12680:12680 PLF.HoareAsLogic <> Q:60 var
+R12685:12685 PLF.HoareAsLogic <> c:59 var
+R12689:12689 PLF.HoareAsLogic <> Q:60 var
+prf 12721:12733 <> wp_is_weakest
+binder 12744:12744 <> c:61
+binder 12746:12746 <> Q:62
+binder 12748:12749 <> P':63
+R12770:12777 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12756:12757 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12760:12762 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12764:12766 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12768:12769 PLF.Hoare <> ::hoare_spec_scope:'{{'_x_'}}'_x_'{{'_x_'}}' not
+R12758:12759 PLF.HoareAsLogic <> P':63 var
+R12763:12763 PLF.HoareAsLogic <> c:61 var
+R12767:12767 PLF.HoareAsLogic <> Q:62 var
+R12780:12785 PLF.Hoare <> ::hoare_spec_scope:x_'->>'_x not
+R12792:12792 PLF.Hoare <> ::hoare_spec_scope:x_'->>'_x not
+R12778:12779 PLF.HoareAsLogic <> P':63 var
+R12786:12787 PLF.HoareAsLogic <> wp def
+R12789:12789 PLF.HoareAsLogic <> c:61 var
+R12791:12791 PLF.HoareAsLogic <> Q:62 var
+prf 13252:13257 <> wp_seq
+binder 13268:13268 <> P:64
+binder 13270:13270 <> Q:65
+binder 13272:13273 <> c1:66
+binder 13275:13276 <> c2:67
+R13307:13310 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13283:13291 PLF.HoareAsLogic <> derivable ind
+R13293:13293 PLF.HoareAsLogic <> P:64 var
+R13295:13296 PLF.HoareAsLogic <> c1:66 var
+R13299:13300 PLF.HoareAsLogic <> wp def
+R13302:13303 PLF.HoareAsLogic <> c2:67 var
+R13305:13305 PLF.HoareAsLogic <> Q:65 var
+R13335:13338 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13311:13319 PLF.HoareAsLogic <> derivable ind
+R13322:13323 PLF.HoareAsLogic <> wp def
+R13325:13326 PLF.HoareAsLogic <> c2:67 var
+R13328:13328 PLF.HoareAsLogic <> Q:65 var
+R13331:13332 PLF.HoareAsLogic <> c2:67 var
+R13334:13334 PLF.HoareAsLogic <> Q:65 var
+R13339:13347 PLF.HoareAsLogic <> derivable ind
+R13349:13349 PLF.HoareAsLogic <> P:64 var
+R13351:13352 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13359:13360 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13355:13356 PLF.Imp <> :com:com_scope:x_';'_x not
+R13353:13354 PLF.HoareAsLogic <> c1:66 var
+R13357:13358 PLF.HoareAsLogic <> c2:67 var
+R13362:13362 PLF.HoareAsLogic <> Q:65 var
+R13407:13411 PLF.HoareAsLogic <> H_Seq constr
+R13407:13411 PLF.HoareAsLogic <> H_Seq constr
+prf 13713:13724 <> wp_invariant
+binder 13735:13735 <> b:68
+binder 13737:13737 <> c:69
+binder 13739:13739 <> Q:70
+R13746:13750 PLF.HoareAsLogic <> valid def
+R13753:13754 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R13788:13789 PLF.Hoare <> ::assertion_scope:'{{'_x_'}}' not
+R13783:13786 PLF.Hoare <> :assn:assertion_scope:x_'/\'_x not
+R13755:13756 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R13782:13782 PLF.Hoare <> :assn:assertion_scope:'$'_x not
+R13757:13758 PLF.HoareAsLogic <> wp def
+R13760:13761 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13778:13779 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13762:13767 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13769:13772 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13774:13777 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13768:13768 PLF.HoareAsLogic <> b:68 var
+R13773:13773 PLF.HoareAsLogic <> c:69 var
+R13781:13781 PLF.HoareAsLogic <> Q:70 var
+R13787:13787 PLF.HoareAsLogic <> b:68 var
+R13792:13792 PLF.HoareAsLogic <> c:69 var
+R13795:13796 PLF.HoareAsLogic <> wp def
+R13798:13799 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13816:13817 PLF.Imp <> ::com_scope:'<{'_x_'}>' not
+R13800:13805 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13807:13810 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13812:13815 PLF.Imp <> :com:com_scope:'while'_x_'do'_x_'end' not
+R13806:13806 PLF.HoareAsLogic <> b:68 var
+R13811:13811 PLF.HoareAsLogic <> c:69 var
+R13819:13819 PLF.HoareAsLogic <> Q:70 var
+R13853:13857 PLF.HoareAsLogic <> valid def
+R13894:13895 PLF.HoareAsLogic <> wp def
+R13905:13906 PLF.HoareAsLogic <> wp def
+R13966:13976 PLF.Imp <> E_WhileTrue constr
+R13966:13976 PLF.Imp <> E_WhileTrue constr
+prf 14441:14454 <> hoare_complete
+binder 14464:14464 <> P:71
+binder 14466:14466 <> c:72
+binder 14468:14468 <> Q:73
+R14484:14487 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14473:14477 PLF.HoareAsLogic <> valid def
+R14479:14479 PLF.HoareAsLogic <> P:71 var
+R14481:14481 PLF.HoareAsLogic <> c:72 var
+R14483:14483 PLF.HoareAsLogic <> Q:73 var
+R14488:14496 PLF.HoareAsLogic <> derivable ind
+R14498:14498 PLF.HoareAsLogic <> P:71 var
+R14500:14500 PLF.HoareAsLogic <> c:72 var
+R14502:14502 PLF.HoareAsLogic <> Q:73 var
+R14521:14525 PLF.HoareAsLogic <> valid def
+R14605:14622 PLF.HoareAsLogic <> H_Consequence_post thm
+R14605:14622 PLF.HoareAsLogic <> H_Consequence_post thm
+R14637:14642 PLF.HoareAsLogic <> H_Skip constr
+R14637:14642 PLF.HoareAsLogic <> H_Skip constr
+R14690:14695 PLF.Imp <> E_Skip constr
+R14690:14695 PLF.Imp <> E_Skip constr
+R14728:14744 PLF.HoareAsLogic <> H_Consequence_pre thm
+R14728:14744 PLF.HoareAsLogic <> H_Consequence_pre thm
+R14759:14764 PLF.HoareAsLogic <> H_Asgn constr
+R14759:14764 PLF.HoareAsLogic <> H_Asgn constr
+R14812:14817 PLF.Imp <> E_Asgn constr
+R14812:14817 PLF.Imp <> E_Asgn constr
+R14861:14866 PLF.HoareAsLogic <> wp_seq thm
+R14861:14866 PLF.HoareAsLogic <> wp_seq thm
+R14921:14922 PLF.HoareAsLogic <> wp def
+R14963:14967 PLF.Imp <> E_Seq constr
+R14963:14967 PLF.Imp <> E_Seq constr
+R15105:15108 PLF.HoareAsLogic <> H_If constr
+R15105:15108 PLF.HoareAsLogic <> H_If constr
+R15173:15180 PLF.Imp <> E_IfTrue constr
+R15173:15180 PLF.Imp <> E_IfTrue constr
+R15301:15309 PLF.Imp <> E_IfFalse constr
+R15301:15309 PLF.Imp <> E_IfFalse constr
+R15331:15335 PLF.Imp <> beval def
+R15331:15335 PLF.Imp <> beval def
+R15462:15474 PLF.HoareAsLogic <> H_Consequence constr
+R15462:15474 PLF.HoareAsLogic <> H_Consequence constr
+R15489:15495 PLF.HoareAsLogic <> H_While constr
+R15489:15495 PLF.HoareAsLogic <> H_While constr
+R15515:15526 PLF.HoareAsLogic <> wp_invariant thm
+R15515:15526 PLF.HoareAsLogic <> wp_invariant thm
+R15556:15557 PLF.HoareAsLogic <> wp def
+R15695:15706 PLF.Imp <> E_WhileFalse constr
+R15695:15706 PLF.Imp <> E_WhileFalse constr
+R15725:15729 PLF.Imp <> beval def
+R15725:15729 PLF.Imp <> beval def

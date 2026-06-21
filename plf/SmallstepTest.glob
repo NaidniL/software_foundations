@@ -1,0 +1,389 @@
+DIGEST aa8246909a1f00888d56bf9a6686f462
+FPLF.SmallstepTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:113 PLF.Smallstep <> <> lib
+ax 127:133 <> MISSING
+mod 150:154 <> Check
+R220:226 PLF.SmallstepTest <> MISSING defax
+R220:226 PLF.SmallstepTest <> MISSING defax
+R419:422 Corelib.Init.Datatypes <> Some constr
+R419:422 Corelib.Init.Datatypes <> Some constr
+R602:605 Corelib.Init.Datatypes <> None constr
+R602:605 Corelib.Init.Datatypes <> None constr
+R687:691 PLF.SmallstepTest Check <> mod
+R719:727 PLF.Smallstep <> <> lib
+R737:741 PLF.SmallstepTest Check <> mod
+def 745:753 <> Unnamed_thm
+R750:753 Corelib.Init.Logic <> True ind
+R910:933 PLF.Smallstep SimpleArith1 test_step_2 ex
+R938:954 PLF.Smallstep SimpleArith1 step ind
+R957:957 PLF.Smallstep <> P constr
+R960:960 PLF.Smallstep <> C constr
+R966:966 PLF.Smallstep <> P constr
+R969:969 PLF.Smallstep <> C constr
+R975:975 PLF.Smallstep <> P constr
+R978:978 PLF.Smallstep <> C constr
+R984:984 PLF.Smallstep <> C constr
+R996:996 PLF.Smallstep <> P constr
+R999:999 PLF.Smallstep <> C constr
+R1005:1005 PLF.Smallstep <> P constr
+R1008:1008 PLF.Smallstep <> C constr
+R1014:1014 PLF.Smallstep <> C constr
+R910:933 PLF.Smallstep SimpleArith1 test_step_2 ex
+R938:954 PLF.Smallstep SimpleArith1 step ind
+R957:957 PLF.Smallstep <> P constr
+R960:960 PLF.Smallstep <> C constr
+R966:966 PLF.Smallstep <> P constr
+R969:969 PLF.Smallstep <> C constr
+R975:975 PLF.Smallstep <> P constr
+R978:978 PLF.Smallstep <> C constr
+R984:984 PLF.Smallstep <> C constr
+R996:996 PLF.Smallstep <> P constr
+R999:999 PLF.Smallstep <> C constr
+R1005:1005 PLF.Smallstep <> P constr
+R1008:1008 PLF.Smallstep <> C constr
+R1014:1014 PLF.Smallstep <> C constr
+R1071:1094 PLF.Smallstep SimpleArith1 test_step_2 ex
+def 1097:1105 <> Unnamed_thm
+R1102:1105 Corelib.Init.Logic <> True ind
+R1272:1289 PLF.Smallstep <> step_deterministic thm
+R1294:1306 PLF.Smallstep <> deterministic def
+R1308:1309 PLF.Smallstep <> tm ind
+R1311:1314 PLF.Smallstep <> step ind
+R1272:1289 PLF.Smallstep <> step_deterministic thm
+R1294:1306 PLF.Smallstep <> deterministic def
+R1308:1309 PLF.Smallstep <> tm ind
+R1311:1314 PLF.Smallstep <> step ind
+R1366:1383 PLF.Smallstep <> step_deterministic thm
+def 1386:1394 <> Unnamed_thm
+R1391:1394 Corelib.Init.Logic <> True ind
+R1583:1615 PLF.Smallstep Temp4.Temp5 bool_step_prop4_holds ex
+R1583:1615 PLF.Smallstep Temp4.Temp5 bool_step_prop4_holds ex
+R1618:1644 PLF.Smallstep Temp4.Temp5 bool_step_prop4 def
+R1695:1727 PLF.Smallstep Temp4.Temp5 bool_step_prop4_holds ex
+def 1730:1738 <> Unnamed_thm
+R1735:1738 Corelib.Init.Logic <> True ind
+R1903:1918 PLF.Smallstep <> test_multistep_4 thm
+R1924:1928 PLF.Smallstep <> multi ind
+R1930:1931 PLF.Smallstep <> tm ind
+R1933:1936 PLF.Smallstep <> step ind
+R1939:1939 PLF.Smallstep <> P constr
+R1942:1942 PLF.Smallstep <> C constr
+R1948:1948 PLF.Smallstep <> P constr
+R1951:1951 PLF.Smallstep <> C constr
+R1957:1957 PLF.Smallstep <> P constr
+R1960:1960 PLF.Smallstep <> C constr
+R1966:1966 PLF.Smallstep <> C constr
+R1978:1978 PLF.Smallstep <> P constr
+R1981:1981 PLF.Smallstep <> C constr
+R1987:1987 PLF.Smallstep <> C constr
+R1990:1996 Corelib.Init.Nat <> add def
+R2001:2007 Corelib.Init.Nat <> add def
+R1903:1918 PLF.Smallstep <> test_multistep_4 thm
+R1924:1928 PLF.Smallstep <> multi ind
+R1930:1931 PLF.Smallstep <> tm ind
+R1933:1936 PLF.Smallstep <> step ind
+R1939:1939 PLF.Smallstep <> P constr
+R1942:1942 PLF.Smallstep <> C constr
+R1948:1948 PLF.Smallstep <> P constr
+R1951:1951 PLF.Smallstep <> C constr
+R1957:1957 PLF.Smallstep <> P constr
+R1960:1960 PLF.Smallstep <> C constr
+R1966:1966 PLF.Smallstep <> C constr
+R1978:1978 PLF.Smallstep <> P constr
+R1981:1981 PLF.Smallstep <> C constr
+R1987:1987 PLF.Smallstep <> C constr
+R1990:1996 Corelib.Init.Nat <> add def
+R2001:2007 Corelib.Init.Nat <> add def
+R2067:2082 PLF.Smallstep <> test_multistep_4 thm
+def 2085:2093 <> Unnamed_thm
+R2090:2093 Corelib.Init.Logic <> True ind
+R2260:2276 PLF.Smallstep <> multistep_congr_2 thm
+R2301:2302 PLF.Smallstep <> tm ind
+binder 2289:2290 <> v1:3
+binder 2292:2293 <> t2:4
+binder 2295:2297 <> t2':5
+R2310:2314 PLF.Smallstep <> value ind
+R2316:2317 PLF.SmallstepTest <> v1:3 var
+R2326:2330 PLF.Smallstep <> multi ind
+R2332:2333 PLF.Smallstep <> tm ind
+R2335:2338 PLF.Smallstep <> step ind
+R2340:2341 PLF.SmallstepTest <> t2:4 var
+R2343:2345 PLF.SmallstepTest <> t2':5 var
+R2351:2355 PLF.Smallstep <> multi ind
+R2357:2358 PLF.Smallstep <> tm ind
+R2360:2363 PLF.Smallstep <> step ind
+R2366:2366 PLF.Smallstep <> P constr
+R2368:2369 PLF.SmallstepTest <> v1:3 var
+R2371:2372 PLF.SmallstepTest <> t2:4 var
+R2376:2376 PLF.Smallstep <> P constr
+R2378:2379 PLF.SmallstepTest <> v1:3 var
+R2381:2383 PLF.SmallstepTest <> t2':5 var
+R2260:2276 PLF.Smallstep <> multistep_congr_2 thm
+R2301:2302 PLF.Smallstep <> tm ind
+binder 2289:2290 <> v1:6
+binder 2292:2293 <> t2:7
+binder 2295:2297 <> t2':8
+R2310:2314 PLF.Smallstep <> value ind
+R2316:2317 PLF.SmallstepTest <> v1:6 var
+R2326:2330 PLF.Smallstep <> multi ind
+R2332:2333 PLF.Smallstep <> tm ind
+R2335:2338 PLF.Smallstep <> step ind
+R2340:2341 PLF.SmallstepTest <> t2:7 var
+R2343:2345 PLF.SmallstepTest <> t2':8 var
+R2351:2355 PLF.Smallstep <> multi ind
+R2357:2358 PLF.Smallstep <> tm ind
+R2360:2363 PLF.Smallstep <> step ind
+R2366:2366 PLF.Smallstep <> P constr
+R2368:2369 PLF.SmallstepTest <> v1:6 var
+R2371:2372 PLF.SmallstepTest <> t2:7 var
+R2376:2376 PLF.Smallstep <> P constr
+R2378:2379 PLF.SmallstepTest <> v1:6 var
+R2381:2383 PLF.SmallstepTest <> t2':8 var
+R2436:2452 PLF.Smallstep <> multistep_congr_2 thm
+def 2455:2463 <> Unnamed_thm
+R2460:2463 Corelib.Init.Logic <> True ind
+R2626:2640 PLF.Smallstep <> eval__multistep thm
+R2657:2658 PLF.Smallstep <> tm ind
+binder 2653:2653 <> t:9
+R2666:2668 Corelib.Init.Datatypes <> nat ind
+binder 2662:2662 <> n:10
+R2676:2679 PLF.Smallstep <> eval ind
+R2681:2681 PLF.SmallstepTest <> t:9 var
+R2683:2683 PLF.SmallstepTest <> n:10 var
+R2688:2692 PLF.Smallstep <> multi ind
+R2694:2695 PLF.Smallstep <> tm ind
+R2697:2700 PLF.Smallstep <> step ind
+R2702:2702 PLF.SmallstepTest <> t:9 var
+R2705:2705 PLF.Smallstep <> C constr
+R2707:2707 PLF.SmallstepTest <> n:10 var
+R2626:2640 PLF.Smallstep <> eval__multistep thm
+R2657:2658 PLF.Smallstep <> tm ind
+binder 2653:2653 <> t:11
+R2666:2668 Corelib.Init.Datatypes <> nat ind
+binder 2662:2662 <> n:12
+R2676:2679 PLF.Smallstep <> eval ind
+R2681:2681 PLF.SmallstepTest <> t:11 var
+R2683:2683 PLF.SmallstepTest <> n:12 var
+R2688:2692 PLF.Smallstep <> multi ind
+R2694:2695 PLF.Smallstep <> tm ind
+R2697:2700 PLF.Smallstep <> step ind
+R2702:2702 PLF.SmallstepTest <> t:11 var
+R2705:2705 PLF.Smallstep <> C constr
+R2707:2707 PLF.SmallstepTest <> n:12 var
+R2760:2774 PLF.Smallstep <> eval__multistep thm
+def 2777:2785 <> Unnamed_thm
+R2782:2785 Corelib.Init.Logic <> True ind
+R2938:2947 PLF.Smallstep <> step__eval thm
+R2967:2968 PLF.Smallstep <> tm ind
+binder 2960:2960 <> t:13
+binder 2962:2963 <> t':14
+R2976:2978 Corelib.Init.Datatypes <> nat ind
+binder 2972:2972 <> n:15
+R2986:2989 PLF.Smallstep <> step ind
+R2991:2991 PLF.SmallstepTest <> t:13 var
+R2993:2994 PLF.SmallstepTest <> t':14 var
+R3002:3005 PLF.Smallstep <> eval ind
+R3007:3008 PLF.SmallstepTest <> t':14 var
+R3010:3010 PLF.SmallstepTest <> n:15 var
+R3014:3017 PLF.Smallstep <> eval ind
+R3019:3019 PLF.SmallstepTest <> t:13 var
+R3021:3021 PLF.SmallstepTest <> n:15 var
+R2938:2947 PLF.Smallstep <> step__eval thm
+R2967:2968 PLF.Smallstep <> tm ind
+binder 2960:2960 <> t:16
+binder 2962:2963 <> t':17
+R2976:2978 Corelib.Init.Datatypes <> nat ind
+binder 2972:2972 <> n:18
+R2986:2989 PLF.Smallstep <> step ind
+R2991:2991 PLF.SmallstepTest <> t:16 var
+R2993:2994 PLF.SmallstepTest <> t':17 var
+R3002:3005 PLF.Smallstep <> eval ind
+R3007:3008 PLF.SmallstepTest <> t':17 var
+R3010:3010 PLF.SmallstepTest <> n:18 var
+R3014:3017 PLF.Smallstep <> eval ind
+R3019:3019 PLF.SmallstepTest <> t:16 var
+R3021:3021 PLF.SmallstepTest <> n:18 var
+R3073:3082 PLF.Smallstep <> step__eval thm
+def 3085:3093 <> Unnamed_thm
+R3090:3093 Corelib.Init.Logic <> True ind
+R3256:3270 PLF.Smallstep <> multistep__eval thm
+R3290:3291 PLF.Smallstep <> tm ind
+binder 3283:3283 <> t:19
+binder 3285:3286 <> t':20
+R3300:3313 PLF.Smallstep <> normal_form_of def
+R3315:3316 PLF.Smallstep <> tm ind
+R3318:3321 PLF.Smallstep <> step ind
+R3323:3323 PLF.SmallstepTest <> t:19 var
+R3325:3326 PLF.SmallstepTest <> t':20 var
+R3332:3333 Corelib.Init.Logic <> ex ind
+R3335:3337 Corelib.Init.Datatypes <> nat ind
+R3348:3350 Corelib.Init.Datatypes <> nat ind
+binder 3344:3344 <> n:21
+R3355:3357 Corelib.Init.Logic <> and ind
+R3378:3381 PLF.Smallstep <> eval ind
+R3383:3383 PLF.SmallstepTest <> t:19 var
+R3385:3385 PLF.SmallstepTest <> n:21 var
+R3361:3362 Corelib.Init.Logic <> eq ind
+R3364:3365 PLF.Smallstep <> tm ind
+R3367:3368 PLF.SmallstepTest <> t':20 var
+R3371:3371 PLF.Smallstep <> C constr
+R3373:3373 PLF.SmallstepTest <> n:21 var
+R3256:3270 PLF.Smallstep <> multistep__eval thm
+R3290:3291 PLF.Smallstep <> tm ind
+binder 3283:3283 <> t:22
+binder 3285:3286 <> t':23
+R3300:3313 PLF.Smallstep <> normal_form_of def
+R3315:3316 PLF.Smallstep <> tm ind
+R3318:3321 PLF.Smallstep <> step ind
+R3323:3323 PLF.SmallstepTest <> t:22 var
+R3325:3326 PLF.SmallstepTest <> t':23 var
+R3332:3333 Corelib.Init.Logic <> ex ind
+R3335:3337 Corelib.Init.Datatypes <> nat ind
+R3348:3350 Corelib.Init.Datatypes <> nat ind
+binder 3344:3344 <> n:24
+R3355:3357 Corelib.Init.Logic <> and ind
+R3378:3381 PLF.Smallstep <> eval ind
+R3383:3383 PLF.SmallstepTest <> t:22 var
+R3385:3385 PLF.SmallstepTest <> n:24 var
+R3361:3362 Corelib.Init.Logic <> eq ind
+R3364:3365 PLF.Smallstep <> tm ind
+R3367:3368 PLF.SmallstepTest <> t':23 var
+R3371:3371 PLF.Smallstep <> C constr
+R3373:3373 PLF.SmallstepTest <> n:24 var
+R3439:3453 PLF.Smallstep <> multistep__eval thm
+def 3456:3464 <> Unnamed_thm
+R3461:3464 Corelib.Init.Logic <> True ind
+R3660:3695 PLF.Smallstep Combined combined_step_deterministic thm
+R3700:3701 Corelib.Init.Logic <> or ind
+R3750:3752 Corelib.Init.Logic <> not def
+R3756:3768 PLF.Smallstep <> deterministic def
+R3770:3780 PLF.Smallstep Combined tm ind
+R3782:3794 PLF.Smallstep Combined step ind
+R3705:3717 PLF.Smallstep <> deterministic def
+R3719:3729 PLF.Smallstep Combined tm ind
+R3731:3743 PLF.Smallstep Combined step ind
+R3660:3695 PLF.Smallstep Combined combined_step_deterministic thm
+R3700:3701 Corelib.Init.Logic <> or ind
+R3750:3752 Corelib.Init.Logic <> not def
+R3756:3768 PLF.Smallstep <> deterministic def
+R3770:3780 PLF.Smallstep Combined tm ind
+R3782:3794 PLF.Smallstep Combined step ind
+R3705:3717 PLF.Smallstep <> deterministic def
+R3719:3729 PLF.Smallstep Combined tm ind
+R3731:3743 PLF.Smallstep Combined step ind
+R3848:3883 PLF.Smallstep Combined combined_step_deterministic thm
+def 3886:3894 <> Unnamed_thm
+R3891:3894 Corelib.Init.Logic <> True ind
+R4084:4116 PLF.Smallstep Combined combined_strong_progress thm
+R4121:4122 Corelib.Init.Logic <> or ind
+R4252:4254 Corelib.Init.Logic <> not def
+R4274:4284 PLF.Smallstep Combined tm ind
+binder 4270:4270 <> t:25
+R4294:4295 Corelib.Init.Logic <> or ind
+R4327:4328 Corelib.Init.Logic <> ex ind
+R4330:4340 PLF.Smallstep Combined tm ind
+R4352:4362 PLF.Smallstep Combined tm ind
+binder 4347:4348 <> t':26
+R4367:4379 PLF.Smallstep Combined step ind
+R4381:4381 PLF.SmallstepTest <> t:25 var
+R4383:4384 PLF.SmallstepTest <> t':26 var
+R4298:4311 PLF.Smallstep Combined value ind
+R4313:4313 PLF.SmallstepTest <> t:25 var
+R4139:4149 PLF.Smallstep Combined tm ind
+binder 4135:4135 <> t:27
+R4156:4157 Corelib.Init.Logic <> or ind
+R4186:4187 Corelib.Init.Logic <> ex ind
+R4189:4199 PLF.Smallstep Combined tm ind
+R4211:4221 PLF.Smallstep Combined tm ind
+binder 4206:4207 <> t':28
+R4226:4238 PLF.Smallstep Combined step ind
+R4240:4240 PLF.SmallstepTest <> t:27 var
+R4242:4243 PLF.SmallstepTest <> t':28 var
+R4160:4173 PLF.Smallstep Combined value ind
+R4175:4175 PLF.SmallstepTest <> t:27 var
+R4084:4116 PLF.Smallstep Combined combined_strong_progress thm
+R4121:4122 Corelib.Init.Logic <> or ind
+R4252:4254 Corelib.Init.Logic <> not def
+R4274:4284 PLF.Smallstep Combined tm ind
+binder 4270:4270 <> t:29
+R4294:4295 Corelib.Init.Logic <> or ind
+R4327:4328 Corelib.Init.Logic <> ex ind
+R4330:4340 PLF.Smallstep Combined tm ind
+R4352:4362 PLF.Smallstep Combined tm ind
+binder 4347:4348 <> t':30
+R4367:4379 PLF.Smallstep Combined step ind
+R4381:4381 PLF.SmallstepTest <> t:29 var
+R4383:4384 PLF.SmallstepTest <> t':30 var
+R4298:4311 PLF.Smallstep Combined value ind
+R4313:4313 PLF.SmallstepTest <> t:29 var
+R4139:4149 PLF.Smallstep Combined tm ind
+binder 4135:4135 <> t:31
+R4156:4157 Corelib.Init.Logic <> or ind
+R4186:4187 Corelib.Init.Logic <> ex ind
+R4189:4199 PLF.Smallstep Combined tm ind
+R4211:4221 PLF.Smallstep Combined tm ind
+binder 4206:4207 <> t':32
+R4226:4238 PLF.Smallstep Combined step ind
+R4240:4240 PLF.SmallstepTest <> t:31 var
+R4242:4243 PLF.SmallstepTest <> t':32 var
+R4160:4173 PLF.Smallstep Combined value ind
+R4175:4175 PLF.SmallstepTest <> t:31 var
+R4440:4472 PLF.Smallstep Combined combined_strong_progress thm
+def 4475:4483 <> Unnamed_thm
+R4480:4483 Corelib.Init.Logic <> True ind
+R4672:4690 PLF.Smallstep <> compiler_is_correct thm
+R4672:4690 PLF.Smallstep <> compiler_is_correct thm
+R4693:4721 PLF.Smallstep <> compiler_is_correct_statement def
+R4772:4790 PLF.Smallstep <> compiler_is_correct thm
+def 4793:4801 <> Unnamed_thm
+R4798:4801 Corelib.Init.Logic <> True ind
+R4958:4969 PLF.Smallstep <> normalize_ex thm
+R4975:4976 Corelib.Init.Logic <> ex ind
+R4978:4979 PLF.Smallstep <> tm ind
+R4994:4995 PLF.Smallstep <> tm ind
+binder 4989:4990 <> e':33
+R5004:5006 Corelib.Init.Logic <> and ind
+R5055:5059 PLF.Smallstep <> value ind
+R5061:5062 PLF.SmallstepTest <> e':33 var
+R5010:5014 PLF.Smallstep <> multi ind
+R5016:5017 PLF.Smallstep <> tm ind
+R5019:5022 PLF.Smallstep <> step ind
+R5025:5025 PLF.Smallstep <> P constr
+R5028:5028 PLF.Smallstep <> C constr
+R5034:5034 PLF.Smallstep <> P constr
+R5037:5037 PLF.Smallstep <> C constr
+R5043:5043 PLF.Smallstep <> C constr
+R5050:5051 PLF.SmallstepTest <> e':33 var
+R4958:4969 PLF.Smallstep <> normalize_ex thm
+R4975:4976 Corelib.Init.Logic <> ex ind
+R4978:4979 PLF.Smallstep <> tm ind
+R4994:4995 PLF.Smallstep <> tm ind
+binder 4989:4990 <> e':34
+R5004:5006 Corelib.Init.Logic <> and ind
+R5055:5059 PLF.Smallstep <> value ind
+R5061:5062 PLF.SmallstepTest <> e':34 var
+R5010:5014 PLF.Smallstep <> multi ind
+R5016:5017 PLF.Smallstep <> tm ind
+R5019:5022 PLF.Smallstep <> step ind
+R5025:5025 PLF.Smallstep <> P constr
+R5028:5028 PLF.Smallstep <> C constr
+R5034:5034 PLF.Smallstep <> P constr
+R5037:5037 PLF.Smallstep <> C constr
+R5043:5043 PLF.Smallstep <> C constr
+R5050:5051 PLF.SmallstepTest <> e':34 var
+R5116:5127 PLF.Smallstep <> normalize_ex thm
+def 5130:5138 <> Unnamed_thm
+R5135:5138 Corelib.Init.Logic <> True ind
+R6104:6127 PLF.Smallstep SimpleArith1 test_step_2 ex
+R6197:6214 PLF.Smallstep <> step_deterministic thm
+R6299:6331 PLF.Smallstep Temp4.Temp5 bool_step_prop4_holds ex
+R6399:6414 PLF.Smallstep <> test_multistep_4 thm
+R6483:6499 PLF.Smallstep <> multistep_congr_2 thm
+R6566:6580 PLF.Smallstep <> eval__multistep thm
+R6642:6651 PLF.Smallstep <> step__eval thm
+R6718:6732 PLF.Smallstep <> multistep__eval thm
+R6820:6855 PLF.Smallstep Combined combined_step_deterministic thm
+R6940:6972 PLF.Smallstep Combined combined_strong_progress thm
+R7036:7047 PLF.Smallstep <> normalize_ex thm
+R7168:7186 PLF.Smallstep <> compiler_is_correct thm

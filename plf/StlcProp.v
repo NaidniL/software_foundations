@@ -144,9 +144,18 @@ Theorem progress' : forall t T,
      <{ empty |-- t \in T }> ->
      value t \/ exists t', t --> t'.
 Proof.
-  intros t.
-  induction t; intros T Ht; auto.
-  (* FILL IN HERE *) Admitted.
+  induction t; intros T HT; inversion HT; subst; eauto.
+  - discriminate H1.
+  - right. destruct (IHt1 _ H2) as [Hv1 | [t1' Hstep1]].
+    + destruct (IHt2 _ H4) as [Hv2 | [t2' Hstep2]].
+      -- destruct (canonical_forms_fun t1 T2 T H2 Hv1) as [x [u Heq]]. subst. eauto.
+      -- eauto.
+    + eauto.
+  - right. destruct (IHt1 _ H3) as [Hv1 | [t1' Hstep1]].
+    + destruct (canonical_forms_bool t1 H3 Hv1) as [Heq | Heq]; subst; eauto.
+    + eauto.
+Qed.
+
 (** [] *)
 
 (* ################################################################# *)
@@ -332,7 +341,17 @@ Proof.
   remember (x |-> U; Gamma) as Gamma'.
   generalize dependent Gamma.
   induction Ht; intros Gamma' G; simpl; eauto.
- (* FILL IN HERE *) Admitted.
+  - destruct (eqb_spec x x0); subst.
+    + rewrite update_eq in H.
+      injection H as H; subst.
+      apply weakening_empty. assumption.
+    + apply T_Var.
+      rewrite update_neq in H; auto.
+  - destruct (eqb_spec x x0); subst; apply T_Abs.
+    + rewrite update_shadow in Ht. assumption.
+    + apply IHHt.
+      rewrite update_permute; auto.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -420,10 +439,14 @@ Qed.
 Theorem not_subject_expansion:
   exists t t' T, t --> t' /\ <{ empty |-- t' \in T }> /\ ~ <{ empty |-- t \in T }>.
 Proof.
-  (* Note: Write "exists <{ ... }>" to use STLC term notation and
-     exists <{{ ... }}> to use STCL type notation.
-   *)
-  (* FILL IN HERE *) Admitted.
+  exists <{(\x:Bool, x) (\x:Bool, x)}>. exists <{\x:Bool, x}>. exists <{{Bool -> Bool}}>.
+  split.
+  - apply ST_AppAbs. apply v_abs.
+  - split.
+    + apply T_Abs. apply T_Var. apply update_eq.
+    + intros H. inversion H; subst; clear H. inversion H3; subst; clear H3.
+      inversion H5; subst; clear H5.
+Qed.
 
 (* Do not modify the following line: *)
 Definition manual_grade_for_subject_expansion_stlc : option (nat*string) := None.
@@ -445,10 +468,17 @@ Corollary type_soundness : forall t t' T,
   t -->* t' ->
   ~(stuck t').
 Proof.
-  intros t t' T Hhas_type Hmulti. unfold stuck.
-  intros [Hnf Hnot_val]. unfold normal_form in Hnf.
-  induction Hmulti.
-  (* FILL IN HERE *) Admitted.
+  intros t t' T Hhas_type Hmulti.
+  generalize dependent T.
+  induction Hmulti; intros T Hhas_type Hstuck.
+  - unfold stuck in Hstuck.
+    destruct Hstuck as [Hnf Hnot_val].
+    unfold normal_form in Hnf.
+    destruct (progress _ T Hhas_type) as [Hv | [t'' Hstep]].
+    + apply Hnot_val. assumption.
+    + apply Hnf. exists t''. assumption.
+  - exact (IHHmulti T (preservation _ _ _ Hhas_type H) Hstuck).
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -464,7 +494,13 @@ Theorem unique_types : forall Gamma e T T',
   <{ Gamma |-- e \in T' }> ->
   T = T'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros Gamma e T T' HT.
+  generalize dependent T'.
+  induction HT; intros T' HT'; inversion HT'; subst; eauto.
+  - rewrite H in H2. inversion H2. reflexivity.
+  - f_equal. eauto.
+  - specialize (IHHT1 _ H2). inversion IHHT1. reflexivity.
+Qed.
 (** [] *)
 
 (* ################################################################# *)

@@ -1,0 +1,17 @@
+DIGEST c83645145adc21c8b2e994d0c87502cb
+FPLF.LibTacticsTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:114 PLF.LibTactics <> <> lib
+ax 128:134 <> MISSING
+mod 151:155 <> Check
+R221:227 PLF.LibTacticsTest <> MISSING defax
+R221:227 PLF.LibTacticsTest <> MISSING defax
+R420:423 Corelib.Init.Datatypes <> Some constr
+R420:423 Corelib.Init.Datatypes <> Some constr
+R603:606 Corelib.Init.Datatypes <> None constr
+R603:606 Corelib.Init.Datatypes <> None constr
+R688:692 PLF.LibTacticsTest Check <> mod
+R720:729 PLF.LibTactics <> <> lib
+R739:743 PLF.LibTacticsTest Check <> mod
+def 747:755 <> Unnamed_thm
+R752:755 Corelib.Init.Logic <> True ind

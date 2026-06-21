@@ -515,15 +515,54 @@ where "'[' x ':=' s ']' t" := (subst x s t) (in custom stlc_tm).
 Inductive substi (s : tm) (x : string) : tm -> tm -> Prop :=
   | s_var1 :
       substi s x (tm_var x) s
-  (* FILL IN HERE *)
-.
+  | s_var2:
+      forall y, x <> y -> substi s x (tm_var y) (tm_var y)
+  | s_func1:
+      forall T t, substi s x <{\x:T, t}>  <{\x:T, t}>
+  | s_func2:
+      forall y T t1 t2, x<>y -> substi s x t1 t2 -> substi s x <{\y:T, t1}>  <{\y:T, t2}>
+  | s_app:
+      forall t1 t1' t2 t2', substi s x t1 t1' -> substi s x t2 t2' -> substi s x <{t1 t2}> <{t1' t2'}>
+  | s_true:
+      substi s x <{true}> <{true}>
+  | s_false:
+      substi s x <{false}> <{false}>
+  | s_if:
+      forall t1 t1' t2 t2' t3 t3', substi s x t1 t1' -> substi s x t2 t2' -> substi s x t3 t3'
+      -> substi s x <{if t1 then t2 else t3}> <{if t1' then t2' else t3'}>.
 
 Hint Constructors substi : core.
 
 Theorem substi_correct : forall s x t t',
   <{ [x:=s]t }> = t' <-> substi s x t t'.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros s x t t'.
+  split.
+  - generalize dependent t'. induction t as [y | t1 IHt1 t2 IHt2 | y T t IHt | | | ]; intros t' H; simpl in H; subst.
+    + destruct (x=?y)%string eqn:H0.
+      -- apply eqb_eq in H0; subst. apply s_var1.
+      -- apply eqb_neq in H0. apply s_var2. assumption.
+    + apply s_app.
+      -- apply IHt1. reflexivity.
+      -- apply IHt2. reflexivity.
+    + destruct (x=?y)%string eqn:H0.
+      -- apply eqb_eq in H0; subst. apply s_func1.
+      -- apply eqb_neq in H0. apply s_func2.
+        ++ assumption.
+        ++ apply IHt. reflexivity.
+    + apply s_true.
+    + apply s_false.
+    + apply s_if.
+      -- apply IHt1. reflexivity.
+      -- apply IHt2. reflexivity.
+      -- apply IHt3. reflexivity.
+  - intros H. induction H; subst; simpl; try(reflexivity).
+    + rewrite eqb_refl. reflexivity.
+    + apply eqb_neq in H. rewrite H. reflexivity.
+    + rewrite eqb_refl. reflexivity.
+    + apply eqb_neq in H. rewrite H. reflexivity.
+Qed.
+
 (** [] *)
 
 (* ================================================================= *)
@@ -724,13 +763,14 @@ Lemma step_example5 :
        <{idBBBB idBB idB}>
   -->* idB.
 Proof.
-  (* FILL IN HERE *) Admitted.
+normalize. Qed.
 
 Lemma step_example5_with_normalize :
        <{idBBBB idBB idB}>
   -->* idB.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  normalize.
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -894,7 +934,12 @@ Example typing_example_2_full :
           (y (y x)) \in
     Bool -> (Bool -> Bool) -> Bool }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  apply T_Abs. apply T_Abs. apply T_App with <{{Bool}}>.
+  - apply T_Var. apply t_update_eq.
+  - apply T_App with Ty_Bool.
+    + apply T_Var. apply t_update_eq.
+    + apply T_Var. apply t_update_neq. discriminate.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (typing_example_3)
@@ -916,7 +961,13 @@ Example typing_example_3 :
                (y (x z)) \in
       T }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists <{{(Bool -> Bool) -> (Bool -> Bool) -> Bool -> Bool}}>.
+  repeat(apply T_Abs). apply T_App with <{{Bool}}>.
+  - apply T_Var. apply t_update_neq. discriminate.
+  - apply T_App with <{{Bool}}>.
+    + apply T_Var. apply t_update_neq. discriminate.
+    + apply T_Var. apply t_update_eq.
+Qed.
 (** [] *)
 
 (** We can also show that some terms are _not_ typable.  For example,
@@ -953,12 +1004,27 @@ Qed.
           empty |-- \x:S, x x \in T).
 *)
 
+
+Lemma not_self: forall A B, A <> <{{A->B}}>.
+Proof.
+  intros A. induction A as [|A1 IH1 A2 IH2]; intros B H.
+  - discriminate H.
+  - inversion H. apply IH1 in H1. apply H1.
+Qed.
+
 Example typing_nonexample_3 :
   ~ (exists S T,
       <{ empty |--
           \x:S, x x \in T }>).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros H. destruct H as [S [T H]].
+  inversion H; subst; clear H.
+  inversion H5; subst; clear H5.
+  inversion H4; subst; clear H4.
+  inversion H2; subst; clear H2.
+  rewrite H3 in H1. inversion H1; subst; clear H1.
+  exfalso. eapply not_self. symmetry in H0. apply H0.
+Qed.
 (** [] *)
 
 End STLC.

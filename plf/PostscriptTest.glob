@@ -1,0 +1,17 @@
+DIGEST 997391693941b26651be9ca711e28579
+FPLF.PostscriptTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:114 PLF.Postscript <> <> lib
+ax 128:134 <> MISSING
+mod 151:155 <> Check
+R221:227 PLF.PostscriptTest <> MISSING defax
+R221:227 PLF.PostscriptTest <> MISSING defax
+R420:423 Corelib.Init.Datatypes <> Some constr
+R420:423 Corelib.Init.Datatypes <> Some constr
+R603:606 Corelib.Init.Datatypes <> None constr
+R603:606 Corelib.Init.Datatypes <> None constr
+R688:692 PLF.PostscriptTest Check <> mod
+R720:729 PLF.Postscript <> <> lib
+R739:743 PLF.PostscriptTest Check <> mod
+def 747:755 <> Unnamed_thm
+R752:755 Corelib.Init.Logic <> True ind

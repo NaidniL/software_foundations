@@ -1,0 +1,17 @@
+DIGEST 0aa61ddc9da9c5af7168adbac2ef0005
+FPLF.PrefaceTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:111 PLF.Preface <> <> lib
+ax 125:131 <> MISSING
+mod 148:152 <> Check
+R218:224 PLF.PrefaceTest <> MISSING defax
+R218:224 PLF.PrefaceTest <> MISSING defax
+R417:420 Corelib.Init.Datatypes <> Some constr
+R417:420 Corelib.Init.Datatypes <> Some constr
+R600:603 Corelib.Init.Datatypes <> None constr
+R600:603 Corelib.Init.Datatypes <> None constr
+R685:689 PLF.PrefaceTest Check <> mod
+R717:723 PLF.Preface <> <> lib
+R733:737 PLF.PrefaceTest Check <> mod
+def 741:749 <> Unnamed_thm
+R746:749 Corelib.Init.Logic <> True ind

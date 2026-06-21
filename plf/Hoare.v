@@ -403,7 +403,11 @@ Theorem hoare_post_true : forall (P Q : Assertion) c,
   (forall st, Q st) ->
   {{P}} c {{Q}}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros P Q c H.
+  unfold valid_hoare_triple.
+  intros st st' Hst Hp.
+  apply H.
+Qed.
 (** [] *)
 
 (** **** Exercise: 1 star, standard, optional (hoare_pre_false) *)
@@ -415,7 +419,11 @@ Theorem hoare_pre_false : forall (P Q : Assertion) c,
   (forall st, ~ (P st)) ->
   {{P}} c {{Q}}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros P Q c H.
+  unfold valid_hoare_triple.
+  intros st st' Hst Hp.
+  apply H in Hp. exfalso. apply Hp.
+Qed.
 (** [] *)
 
 (* ################################################################# *)
@@ -718,7 +726,9 @@ Example hoare_asgn_examples1 :
       X := 2 * X
     {{ X <= 10 }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists {{ (X <= 10) [X |-> 2 * X] }}.
+  apply hoare_asgn.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (hoare_asgn_examples2) *)
@@ -727,7 +737,10 @@ Example hoare_asgn_examples2 :
     {{ P }}
       X := 3
     {{ 0 <=  X /\ X <= 5 }}.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  exists {{ ( 0<= X /\ X <= 5) [X |-> 3] }}.
+  apply hoare_asgn.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, especially useful (hoare_asgn_wrong) *)
@@ -749,7 +762,15 @@ Proof. (* FILL IN HERE *) Admitted.
 Theorem hoare_asgn_wrong : exists a:aexp,
   ~ {{ True }} X := a {{ X = a }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists <{ X+1 }>.
+  unfold not.
+  intros contra.
+  unfold valid_hoare_triple in contra. simpl in contra.
+  assert (H : empty_st =[X := X+1]=>(X!->1)).
+  { apply E_Asgn. reflexivity. }
+  specialize (contra empty_st (X!->1) H I).
+  simpl in contra. rewrite t_update_eq in contra. discriminate contra.
+Qed.
 (* FILL IN HERE
 
     [] *)
@@ -780,7 +801,18 @@ Theorem hoare_asgn_fwd :
   {{ $(fun st => (P (X !-> m ; st)
              /\ st X = aeval (X !-> m ; st) a)) }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros m a P.
+  unfold valid_hoare_triple.
+  intros st st' Hst Hpx.
+  inversion Hst; subst. destruct Hpx as [HP HX].
+  simpl in HX.
+  assert (H : (X !-> m ; X !-> aeval st a ; st) = st).
+  { rewrite <- HX. rewrite t_update_shadow.
+    rewrite t_update_same. reflexivity. }
+  split.
+  - rewrite H. assumption.
+  - rewrite H. apply t_update_eq.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, advanced, optional (hoare_asgn_fwd_exists)
@@ -803,7 +835,17 @@ Theorem hoare_asgn_fwd_exists :
   {{ $(fun st => exists m, P (X !-> m ; st) /\
                 st X = aeval (X !-> m ; st) a) }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros a P.
+  unfold valid_hoare_triple. intros st st' Hst HP.
+  inversion Hst; subst.
+  exists (st X).
+  assert (H : (X !-> st X ; X !-> aeval st a ; st) = st).
+  { rewrite t_update_shadow. rewrite t_update_same. reflexivity. }
+  split.
+  - rewrite H. assumption.
+  - rewrite H. apply t_update_eq.
+Qed.
+
 (** [] *)
 
 (* ================================================================= *)
@@ -1134,14 +1176,20 @@ Example assertion_sub_ex1' :
     X := 2 * X
   {{ X <= 10 }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  eapply hoare_consequence_pre.
+  - apply hoare_asgn.
+  - assertion_auto.
+Qed.
 
 Example assertion_sub_ex2' :
   {{ 0 <= 3 /\ 3 <= 5 }}
     X := 3
   {{ 0 <= X /\ X <= 5 }}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  eapply hoare_consequence_pre.
+  - apply hoare_asgn.
+  - assertion_auto.
+Qed.
 
 (** [] *)
 
@@ -1205,7 +1253,13 @@ Example hoare_asgn_example4 :
   {{ X = 1 /\ Y = 2 }}.
 Proof.
   eapply hoare_seq with (Q := {{ X = 1 }}).
-  (* FILL IN HERE *) Admitted.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, standard (swap_exercise)
@@ -1226,15 +1280,28 @@ Proof.
          and work back to the beginning of your program.
        - Remember that [eapply] is your friend.)  *)
 
-Definition swap_program : com
-  (* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Definition swap_program : com :=
+  <{Z := X; X := Y; Y := Z}>.
 
 Theorem swap_exercise :
   {{X <= Y}}
     swap_program
   {{Y <= X}}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold swap_program.
+  eapply hoare_seq with (Q := {{ Z <= Y }}).
+  - eapply hoare_seq with (Q := {{ Z <= X }}).
+    + eapply hoare_consequence_pre.
+      -- apply hoare_asgn.
+      -- assertion_auto.
+    + eapply hoare_consequence_pre.
+      -- apply hoare_asgn.
+      -- assertion_auto.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto.
+Qed.
+
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced (invalid_triple)
@@ -1275,7 +1342,17 @@ Theorem invalid_triple : ~ forall (a : aexp) (n : nat),
 Proof.
   unfold valid_hoare_triple.
   intros H.
-  (* FILL IN HERE *) Admitted.
+  specialize (H (AId X) 0 empty_st (Y !-> 3; X !-> 3)).
+  assert (Heval :
+    empty_st =[ X := 3; Y := X ]=> (Y !-> 3; X !-> 3)).
+  { apply E_Seq with (st' := (X !-> 3)).
+    - apply E_Asgn. reflexivity.
+    - apply E_Asgn. simpl. rewrite t_update_eq. reflexivity. }
+  assert (Hpre : empty_st X = 0).
+  { reflexivity. }
+  specialize (H Heval Hpre).
+  simpl in H. rewrite t_update_eq in H. discriminate H.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1469,7 +1546,14 @@ Theorem if_minus_plus :
     end
   {{Y = X + Z}}.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  apply hoare_if.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto''.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto''.
+Qed.
 (** [] *)
 
 (* ----------------------------------------------------------------- *)
@@ -1555,7 +1639,13 @@ Inductive ceval : com -> state -> state -> Prop :=
       st  =[ c ]=> st' ->
       st' =[ while b do c end ]=> st'' ->
       st  =[ while b do c end ]=> st''
-(* FILL IN HERE *)
+  | E_If1True : forall st st' b c,
+      beval st b = true ->
+      st =[ c ]=> st' ->
+      st =[ if1 b then c end ]=> st'
+  | E_If1False : forall st b c,
+      beval st b = false ->
+      st =[ if1 b then c end ]=> st
 
 where "st '=[' c ']=>' st'" := (ceval c st st').
 
@@ -1566,11 +1656,11 @@ Hint Constructors ceval : core.
 
 Example if1true_test :
   empty_st =[ if1 X = 0 then X := 1 end ]=> (X !-> 1).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. eauto. Qed.
 
 Example if1false_test :
   (X !-> 2) =[ if1 X = 0 then X := 1 end ]=> (X !-> 2).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. eauto. Qed.
 
 (** [] *)
 
@@ -1607,7 +1697,17 @@ Notation "{{ P }} c {{ Q }}" :=
     be in the assertion scope.  For example, if you want [e] to be
     parsed as an assertion, write it as [(e)%assertion]. *)
 
-(* FILL IN HERE *)
+Theorem hoare_if1 : forall P Q (b:bexp) c,
+  {{ P /\ b }} c {{ Q }} ->
+  {{ P /\ ~ b }} ->> {{ Q }} ->
+  {{ P }} if1 b then c end {{ Q }}.
+Proof.
+  unfold valid_hoare_triple, "->>".
+  intros P Q b c Htrue Hfalse st st' Heval HP.
+  inversion Heval; subst.
+  - eapply Htrue; eauto.
+  - apply Hfalse. split; auto.
+Qed.
 
 (** For example ([hoare_if1_good]) your rule should be strong
     enough to show the following Hoare triple is valid:
@@ -1661,7 +1761,18 @@ Lemma hoare_if1_good :
       X := X + Y
     end
   {{ X = Z }}.
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  apply hoare_if1.
+  - eapply hoare_consequence_pre.
+    + apply hoare_asgn.
+    + assertion_auto''.
+  - unfold "->>", bassertion.
+    intros st [Heq Hneq].
+    simpl in *.
+    destruct (st Y).
+    + lia.
+    + exfalso. apply Hneq. simpl. reflexivity.
+Qed.
 (** [] *)
 
 End If1.

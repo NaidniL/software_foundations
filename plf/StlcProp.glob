@@ -1,0 +1,1083 @@
+DIGEST 00b48b30081e805ecb687f2fc4e67a0f
+FPLF.StlcProp
+R143:146 PLF.Maps <> <> lib
+R173:177 PLF.Types <> <> lib
+R204:207 PLF.Stlc <> <> lib
+R234:242 PLF.Smallstep <> <> lib
+mod 283:290 <> STLCProp
+R300:303 PLF.Stlc STLC <> mod
+prf 1081:1100 STLCProp canonical_forms_bool
+binder 1111:1111 <> t:1
+R1142:1147 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1116:1118 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1124:1128 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1130:1134 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1139:1141 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1119:1123 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R1129:1129 PLF.StlcProp <> t:1 var
+R1135:1138 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R1155:1160 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1148:1152 PLF.Stlc STLC value ind
+R1154:1154 PLF.StlcProp <> t:1 var
+R1161:1161 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R1174:1179 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R1193:1193 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R1163:1165 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1162:1162 PLF.StlcProp <> t:1 var
+R1166:1167 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1172:1173 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1168:1171 PLF.Stlc STLC :stlc_tm::'true' not
+R1181:1183 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1180:1180 PLF.StlcProp <> t:1 var
+R1184:1185 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1191:1192 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1186:1190 PLF.Stlc STLC :stlc_tm::'false' not
+prf 1274:1292 STLCProp canonical_forms_fun
+binder 1303:1303 <> t:2
+binder 1305:1306 <> T1:3
+binder 1308:1309 <> T2:4
+R1344:1349 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1314:1316 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1322:1326 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1328:1332 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1341:1343 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1317:1321 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R1327:1327 PLF.StlcProp <> t:2 var
+R1335:1338 PLF.Stlc STLC :stlc_ty:stlc_scope:x_'->'_x not
+R1333:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:1334 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R1333:1334 PLF.StlcProp <> T1:3 var
+R1339:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:1340 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R1339:1340 PLF.StlcProp <> T2:4 var
+R1357:1362 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1350:1354 PLF.Stlc STLC value ind
+R1356:1356 PLF.StlcProp <> t:2 var
+R1363:1369 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1373:1374 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 1370:1370 <> x:5
+binder 1372:1372 <> u:6
+R1376:1378 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1375:1375 PLF.StlcProp <> t:2 var
+R1379:1380 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1389:1390 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R1381:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:1383 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R1386:1387 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R1382:1382 PLF.StlcProp <> x:5 var
+R1384:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:1385 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R1384:1385 PLF.StlcProp <> T1:3 var
+R1388:1388 PLF.StlcProp <> u:6 var
+prf 1957:1964 STLCProp progress
+binder 1975:1975 <> t:7
+binder 1977:1977 <> T:8
+R2005:2010 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1982:1984 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1990:1994 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1996:2000 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R2002:2004 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R1985:1989 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R1995:1995 PLF.StlcProp <> t:7 var
+R2001:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:2001 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R2001:2001 PLF.StlcProp <> T:8 var
+R2018:2021 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R2011:2015 PLF.Stlc STLC value ind
+R2017:2017 PLF.StlcProp <> t:7 var
+R2022:2028 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R2031:2032 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 2029:2030 <> t':9
+R2034:2038 PLF.Stlc STLC :::x_'-->'_x not
+R2033:2033 PLF.StlcProp <> t:7 var
+R2039:2040 PLF.StlcProp <> t':9 var
+R3769:3773 PLF.Maps <> empty def
+R3769:3773 PLF.Maps <> empty def
+R4225:4243 PLF.StlcProp STLCProp canonical_forms_fun thm
+R4225:4243 PLF.StlcProp STLCProp canonical_forms_fun thm
+R4328:4330 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4340:4342 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4331:-1 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R0:4334 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R4337:4337 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R4328:4330 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4340:4342 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4331:-1 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R0:4334 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R4337:4337 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R4414:4415 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4422:4423 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4418:4418 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R4414:4415 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4422:4423 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4418:4418 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R4491:4492 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4499:4500 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4496:4496 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R4491:4492 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4499:4500 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4496:4496 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R4594:4613 PLF.StlcProp STLCProp canonical_forms_bool thm
+R4594:4613 PLF.StlcProp STLCProp canonical_forms_bool thm
+R4700:4701 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4724:4725 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4702:4704 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R4708:4713 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R4716:4721 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R4700:4701 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4724:4725 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R4702:4704 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R4708:4713 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R4716:4721 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+prf 4923:4931 STLCProp progress'
+binder 4942:4942 <> t:10
+binder 4944:4944 <> T:11
+R4975:4983 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4952:4954 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R4960:4964 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R4966:4970 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R4972:4974 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R4955:4959 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R4965:4965 PLF.StlcProp <> t:10 var
+R4971:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:4971 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R4971:4971 PLF.StlcProp <> T:11 var
+R4991:4994 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R4984:4988 PLF.Stlc STLC value ind
+R4990:4990 PLF.StlcProp <> t:10 var
+R4995:5001 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R5004:5005 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 5002:5003 <> t':12
+R5007:5011 PLF.Stlc STLC :::x_'-->'_x not
+R5006:5006 PLF.StlcProp <> t:10 var
+R5012:5013 PLF.StlcProp <> t':12 var
+R5228:5246 PLF.StlcProp STLCProp canonical_forms_fun thm
+R5228:5246 PLF.StlcProp STLCProp canonical_forms_fun thm
+R5396:5415 PLF.StlcProp STLCProp canonical_forms_bool thm
+R5396:5415 PLF.StlcProp STLCProp canonical_forms_bool thm
+prf 7523:7531 STLCProp weakening
+binder 7542:7546 <> Gamma:13
+binder 7548:7553 <> Gamma':14
+binder 7555:7555 <> t:15
+binder 7557:7557 <> T:16
+R7588:7596 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7565:7574 PLF.Maps <> includedin def
+R7582:7587 PLF.StlcProp <> Gamma':14 var
+R7576:7580 PLF.StlcProp <> Gamma:13 var
+R7621:7630 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7597:7599 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7605:7610 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7612:7616 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7618:7620 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7600:7604 PLF.StlcProp <> Gamma:13 var
+R7611:7611 PLF.StlcProp <> t:15 var
+R7617:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:7617 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R7617:7617 PLF.StlcProp <> T:16 var
+R7631:7633 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7640:7644 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7646:7650 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7652:7654 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7634:7639 PLF.StlcProp <> Gamma':14 var
+R7645:7645 PLF.StlcProp <> t:15 var
+R7651:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:7651 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R7651:7651 PLF.StlcProp <> T:16 var
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+R7755:7771 PLF.Maps <> includedin_update thm
+prf 7857:7871 STLCProp weakening_empty
+binder 7882:7886 <> Gamma:17
+binder 7888:7888 <> t:18
+binder 7890:7890 <> T:19
+R7921:7929 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7898:7900 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7906:7910 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7912:7916 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7918:7920 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7901:7905 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R7911:7911 PLF.StlcProp <> t:18 var
+R7917:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:7917 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R7917:7917 PLF.StlcProp <> T:19 var
+R7930:7932 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7938:7942 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7944:7948 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7950:7952 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R7933:7937 PLF.StlcProp <> Gamma:17 var
+R7943:7943 PLF.StlcProp <> t:18 var
+R7949:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:7949 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R7949:7949 PLF.StlcProp <> T:19 var
+R7991:7999 PLF.StlcProp STLCProp weakening thm
+R7991:7999 PLF.StlcProp STLCProp weakening thm
+prf 8815:8843 STLCProp substitution_preserves_typing
+binder 8854:8858 <> Gamma:20
+binder 8860:8860 <> x:21
+binder 8862:8862 <> U:22
+binder 8864:8864 <> t:23
+binder 8866:8866 <> v:24
+binder 8868:8868 <> T:25
+R8906:8911 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8873:8875 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8891:8895 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8897:8901 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8903:8905 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8877:8881 PLF.Maps <> :::x_'|->'_x_';'_x not
+R8883:8885 PLF.Maps <> :::x_'|->'_x_';'_x not
+R8886:8890 PLF.StlcProp <> Gamma:20 var
+R8876:8876 PLF.StlcProp <> x:21 var
+R8882:8882 PLF.StlcProp <> U:22 var
+R8896:8896 PLF.StlcProp <> t:23 var
+R8902:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:8902 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R8902:8902 PLF.StlcProp <> T:25 var
+R8935:8941 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8912:8914 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8920:8924 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8926:8930 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8932:8934 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8915:8919 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R8925:8925 PLF.StlcProp <> v:24 var
+R8931:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:8931 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R8931:8931 PLF.StlcProp <> U:22 var
+R8942:8944 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8950:8954 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8962:8966 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8968:8970 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R8945:8949 PLF.StlcProp <> Gamma:20 var
+R8955:-1 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R0:8958 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R8960:8960 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R8956:8956 PLF.StlcProp <> x:21 var
+R8959:8959 PLF.StlcProp <> v:24 var
+R8961:8961 PLF.StlcProp <> t:23 var
+R8967:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:8967 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R8967:8967 PLF.StlcProp <> T:25 var
+R11867:11874 Stdlib.Strings.String <> eqb_spec thm
+R11867:11874 Stdlib.Strings.String <> eqb_spec thm
+R11919:11927 PLF.Maps <> update_eq thm
+R11919:11927 PLF.Maps <> update_eq thm
+R11919:11927 PLF.Maps <> update_eq thm
+R11981:11995 PLF.StlcProp STLCProp weakening_empty thm
+R11981:11995 PLF.StlcProp STLCProp weakening_empty thm
+R12039:12043 PLF.Stlc STLC T_Var constr
+R12039:12043 PLF.Stlc STLC T_Var constr
+R12054:12063 PLF.Maps <> update_neq thm
+R12054:12063 PLF.Maps <> update_neq thm
+R12054:12063 PLF.Maps <> update_neq thm
+R12054:12063 PLF.Maps <> update_neq thm
+R12137:12144 Stdlib.Strings.String <> eqb_spec thm
+R12165:12169 PLF.Stlc STLC T_Abs constr
+R12137:12144 Stdlib.Strings.String <> eqb_spec thm
+R12165:12169 PLF.Stlc STLC T_Abs constr
+R12165:12169 PLF.Stlc STLC T_Abs constr
+R12202:12214 PLF.Maps <> update_shadow thm
+R12202:12214 PLF.Maps <> update_shadow thm
+R12202:12214 PLF.Maps <> update_shadow thm
+R12283:12296 PLF.Maps <> update_permute thm
+R12283:12296 PLF.Maps <> update_permute thm
+R12283:12296 PLF.Maps <> update_permute thm
+R12283:12296 PLF.Maps <> update_permute thm
+prf 12933:12977 STLCProp substitution_preserves_typing_from_typing_ind
+binder 12988:12992 <> Gamma:26
+binder 12994:12994 <> x:27
+binder 12996:12996 <> U:28
+binder 12998:12998 <> t:29
+binder 13000:13000 <> v:30
+binder 13002:13002 <> T:31
+R13040:13045 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13007:13009 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13025:13029 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13031:13035 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13037:13039 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13011:13015 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13017:13019 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13020:13024 PLF.StlcProp <> Gamma:26 var
+R13010:13010 PLF.StlcProp <> x:27 var
+R13016:13016 PLF.StlcProp <> U:28 var
+R13030:13030 PLF.StlcProp <> t:29 var
+R13036:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:13036 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R13036:13036 PLF.StlcProp <> T:31 var
+R13069:13076 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13046:13048 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13054:13058 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13060:13064 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13066:13068 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13049:13053 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R13059:13059 PLF.StlcProp <> v:30 var
+R13065:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:13065 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R13065:13065 PLF.StlcProp <> U:28 var
+R13077:13079 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13085:13089 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13097:13101 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13103:13105 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R13080:13084 PLF.StlcProp <> Gamma:26 var
+R13090:-1 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R0:13093 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R13095:13095 PLF.Stlc STLC :stlc_tm::'['_x_':='_x_']'_x not
+R13091:13091 PLF.StlcProp <> x:27 var
+R13094:13094 PLF.StlcProp <> v:30 var
+R13096:13096 PLF.StlcProp <> t:29 var
+R13102:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:13102 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R13102:13102 PLF.StlcProp <> T:31 var
+R13160:13164 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13166:13167 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13160:13164 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13166:13167 PLF.Maps <> :::x_'|->'_x_';'_x not
+R13277:13284 Stdlib.Strings.String <> eqb_spec thm
+R13277:13284 Stdlib.Strings.String <> eqb_spec thm
+R13314:13322 PLF.Maps <> update_eq thm
+R13314:13322 PLF.Maps <> update_eq thm
+R13314:13322 PLF.Maps <> update_eq thm
+R13373:13387 PLF.StlcProp STLCProp weakening_empty thm
+R13373:13387 PLF.StlcProp STLCProp weakening_empty thm
+R13414:13418 PLF.Stlc STLC T_Var constr
+R13414:13418 PLF.Stlc STLC T_Var constr
+R13435:13444 PLF.Maps <> update_neq thm
+R13435:13444 PLF.Maps <> update_neq thm
+R13435:13444 PLF.Maps <> update_neq thm
+R13435:13444 PLF.Maps <> update_neq thm
+R13472:13479 Stdlib.Strings.String <> eqb_spec thm
+R13501:13505 PLF.Stlc STLC T_Abs constr
+R13472:13479 Stdlib.Strings.String <> eqb_spec thm
+R13501:13505 PLF.Stlc STLC T_Abs constr
+R13501:13505 PLF.Stlc STLC T_Abs constr
+R13522:13534 PLF.Maps <> update_shadow thm
+R13522:13534 PLF.Maps <> update_shadow thm
+R13522:13534 PLF.Maps <> update_shadow thm
+R13587:13600 PLF.Maps <> update_permute thm
+R13587:13600 PLF.Maps <> update_permute thm
+R13587:13600 PLF.Maps <> update_permute thm
+R13587:13600 PLF.Maps <> update_permute thm
+prf 13995:14006 STLCProp preservation
+binder 14017:14017 <> t:32
+binder 14019:14020 <> t':33
+binder 14022:14022 <> T:34
+R14050:14055 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14027:14029 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14035:14039 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14041:14045 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14047:14049 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14030:14034 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R14040:14040 PLF.StlcProp <> t:32 var
+R14046:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:14046 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R14046:14046 PLF.StlcProp <> T:34 var
+R14064:14070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14057:14061 PLF.Stlc STLC :::x_'-->'_x not
+R14056:14056 PLF.StlcProp <> t:32 var
+R14062:14063 PLF.StlcProp <> t':33 var
+R14071:14073 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14079:14083 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14086:14090 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14092:14094 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R14074:14078 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R14084:14085 PLF.StlcProp <> t':33 var
+R14091:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:14091 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R14091:14091 PLF.StlcProp <> T:34 var
+R16068:16072 PLF.Maps <> empty def
+R16068:16072 PLF.Maps <> empty def
+R16345:16373 PLF.StlcProp STLCProp substitution_preserves_typing thm
+R16345:16373 PLF.StlcProp STLCProp substitution_preserves_typing thm
+prf 16959:16979 STLCProp not_subject_expansion
+R16984:16990 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16997:16998 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16991:16991 <> t:35
+binder 16993:16994 <> t':36
+binder 16996:16996 <> T:37
+R17007:17010 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17000:17004 PLF.Stlc STLC :::x_'-->'_x not
+R16999:16999 PLF.StlcProp <> t:35 var
+R17005:17006 PLF.StlcProp <> t':36 var
+R17035:17038 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17011:17013 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17019:17023 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17026:17030 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17032:17034 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17014:17018 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R17024:17025 PLF.StlcProp <> t':36 var
+R17031:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:17031 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R17031:17031 PLF.StlcProp <> T:37 var
+R17039:17040 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R17041:17043 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17049:17053 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17055:17059 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17061:17063 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17044:17048 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R17054:17054 PLF.StlcProp <> t:35 var
+R17060:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:17060 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R17060:17060 PLF.StlcProp <> T:37 var
+R17082:17083 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17109:17110 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17096:17096 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R17084:17084 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17095:17095 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17085:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17087 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17092:17093 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17086:17086 PLF.Stlc STLC x def
+R17088:17091 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17094:17094 PLF.Stlc STLC x def
+R17097:17097 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17108:17108 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17098:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17100 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17105:17106 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17099:17099 PLF.Stlc STLC x def
+R17101:17104 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17107:17107 PLF.Stlc STLC x def
+R17082:17083 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17109:17110 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17096:17096 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R17084:17084 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17095:17095 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17085:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17087 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17092:17093 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17086:17086 PLF.Stlc STLC x def
+R17088:17091 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17094:17094 PLF.Stlc STLC x def
+R17097:17097 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17108:17108 PLF.Stlc STLC :stlc_tm:stlc_scope:'('_x_')' not
+R17098:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17100 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17105:17106 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17099:17099 PLF.Stlc STLC x def
+R17101:17104 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17107:17107 PLF.Stlc STLC x def
+R17120:17121 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17132:17133 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17122:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17124 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17129:17130 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17123:17123 PLF.Stlc STLC x def
+R17125:17128 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17131:17131 PLF.Stlc STLC x def
+R17120:17121 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17132:17133 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R17122:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:17124 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17129:17130 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R17123:17123 PLF.Stlc STLC x def
+R17125:17128 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17131:17131 PLF.Stlc STLC x def
+R17143:17145 PLF.Stlc STLC :::'<{{'_x_'}}>' not
+R17158:17160 PLF.Stlc STLC :::'<{{'_x_'}}>' not
+R17150:17153 PLF.Stlc STLC :stlc_ty:stlc_scope:x_'->'_x not
+R17146:17149 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17154:17157 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17143:17145 PLF.Stlc STLC :::'<{{'_x_'}}>' not
+R17158:17160 PLF.Stlc STLC :::'<{{'_x_'}}>' not
+R17150:17153 PLF.Stlc STLC :stlc_ty:stlc_scope:x_'->'_x not
+R17146:17149 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17154:17157 PLF.Stlc STLC :stlc_ty:stlc_scope:'Bool' not
+R17182:17190 PLF.Stlc STLC ST_AppAbs constr
+R17182:17190 PLF.Stlc STLC ST_AppAbs constr
+R17199:17203 PLF.Stlc STLC v_abs constr
+R17199:17203 PLF.Stlc STLC v_abs constr
+R17229:17233 PLF.Stlc STLC T_Abs constr
+R17229:17233 PLF.Stlc STLC T_Abs constr
+R17242:17246 PLF.Stlc STLC T_Var constr
+R17242:17246 PLF.Stlc STLC T_Var constr
+R17255:17263 PLF.Maps <> update_eq thm
+R17255:17263 PLF.Maps <> update_eq thm
+def 17436:17474 STLCProp manual_grade_for_subject_expansion_stlc
+R17478:17483 Corelib.Init.Datatypes <> option ind
+R17489:17489 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R17486:17488 Corelib.Init.Datatypes <> nat ind
+R17490:17495 Stdlib.Strings.String <> string ind
+R17501:17504 Corelib.Init.Datatypes <> None constr
+def 17808:17812 STLCProp stuck
+R17817:17818 PLF.Stlc STLC tm ind
+binder 17815:17815 <> t:38
+R17853:17856 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17834:17844 PLF.Smallstep <> normal_form def
+R17846:17849 PLF.Stlc STLC step ind
+R17852:17852 PLF.StlcProp <> t:38 var
+R17857:17858 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R17859:17863 PLF.Stlc STLC value ind
+R17865:17865 PLF.StlcProp <> t:38 var
+prf 17879:17892 STLCProp type_soundness
+binder 17903:17903 <> t:39
+binder 17905:17906 <> t':40
+binder 17908:17908 <> T:41
+R17936:17941 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17913:17915 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17921:17925 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17927:17931 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17933:17935 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R17916:17920 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R17926:17926 PLF.StlcProp <> t:39 var
+R17932:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:17932 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R17932:17932 PLF.StlcProp <> T:41 var
+R17951:17956 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17943:17948 PLF.Stlc STLC :::x_'-->*'_x not
+R17942:17942 PLF.StlcProp <> t:39 var
+R17949:17950 PLF.StlcProp <> t':40 var
+R17957:17958 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R17967:17967 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R17959:17963 PLF.StlcProp STLCProp stuck def
+R17965:17966 PLF.StlcProp <> t':40 var
+R18095:18099 PLF.StlcProp STLCProp stuck def
+R18162:18172 PLF.Smallstep <> normal_form def
+R18196:18203 PLF.StlcProp STLCProp progress thm
+R18196:18203 PLF.StlcProp STLCProp progress thm
+R18341:18352 PLF.StlcProp STLCProp preservation thm
+R18341:18352 PLF.StlcProp STLCProp preservation thm
+prf 18689:18700 STLCProp unique_types
+binder 18711:18715 <> Gamma:42
+binder 18717:18717 <> e:43
+binder 18719:18719 <> T:44
+binder 18721:18722 <> T':45
+R18750:18755 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18727:18729 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18735:18739 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18741:18745 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18747:18749 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18730:18734 PLF.StlcProp <> Gamma:42 var
+R18740:18740 PLF.StlcProp <> e:43 var
+R18746:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:18746 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R18746:18746 PLF.StlcProp <> T:44 var
+R18780:18785 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18756:18758 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18764:18768 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18770:18774 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18777:18779 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R18759:18763 PLF.StlcProp <> Gamma:42 var
+R18769:18769 PLF.StlcProp <> e:43 var
+R18775:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:18776 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R18775:18776 PLF.StlcProp <> T':45 var
+R18787:18789 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18786:18786 PLF.StlcProp <> T:44 var
+R18790:18791 PLF.StlcProp <> T':45 var
+ind 20188:20202 STLCProp appears_free_in
+constr 20237:20243 STLCProp afi_var
+constr 20275:20282 STLCProp afi_app1
+constr 20368:20375 STLCProp afi_app2
+constr 20461:20467 STLCProp afi_abs
+constr 20576:20582 STLCProp afi_if1
+constr 20687:20693 STLCProp afi_if2
+constr 20798:20804 STLCProp afi_if3
+R20209:20214 Stdlib.Strings.String <> string ind
+binder 20205:20205 <> x:46
+R20221:20224 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20219:20220 PLF.Stlc STLC tm ind
+R20247:20261 PLF.StlcProp <> appears_free_in:47 ind
+R20265:20266 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20268:20269 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20267:20267 PLF.StlcProp <> x:46 var
+R20263:20263 PLF.StlcProp <> x:46 var
+binder 20293:20294 <> t1:49
+binder 20296:20297 <> t2:50
+R20326:20335 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20306:20320 PLF.StlcProp <> appears_free_in:47 ind
+R20324:20325 PLF.StlcProp <> t1:49 var
+R20322:20322 PLF.StlcProp <> x:46 var
+R20336:20350 PLF.StlcProp <> appears_free_in:47 ind
+R20354:20355 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20361:20362 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20358:20358 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R20356:20357 PLF.StlcProp <> t1:49 var
+R20359:20360 PLF.StlcProp <> t2:50 var
+R20352:20352 PLF.StlcProp <> x:46 var
+binder 20386:20387 <> t1:51
+binder 20389:20390 <> t2:52
+R20419:20428 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20399:20413 PLF.StlcProp <> appears_free_in:47 ind
+R20417:20418 PLF.StlcProp <> t2:52 var
+R20415:20415 PLF.StlcProp <> x:46 var
+R20429:20443 PLF.StlcProp <> appears_free_in:47 ind
+R20447:20448 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20454:20455 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20451:20451 PLF.Stlc STLC :stlc_tm:stlc_scope:x_x not
+R20449:20450 PLF.StlcProp <> t1:51 var
+R20452:20453 PLF.StlcProp <> t2:52 var
+R20445:20445 PLF.StlcProp <> x:46 var
+binder 20478:20478 <> y:53
+binder 20480:20481 <> T1:54
+binder 20483:20484 <> t1:55
+R20499:20509 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20494:20497 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R20493:20493 PLF.StlcProp <> y:53 var
+R20498:20498 PLF.StlcProp <> x:46 var
+R20530:20539 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20510:20524 PLF.StlcProp <> appears_free_in:47 ind
+R20528:20529 PLF.StlcProp <> t1:55 var
+R20526:20526 PLF.StlcProp <> x:46 var
+R20540:20554 PLF.StlcProp <> appears_free_in:47 ind
+R20558:20559 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20569:20570 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20560:-1 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R0:20562 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R20565:20566 PLF.Stlc STLC :stlc_tm::'\'_x_':'_x_','_x not
+R20561:20561 PLF.StlcProp <> y:53 var
+R20563:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:20564 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R20563:20564 PLF.StlcProp <> T1:54 var
+R20567:20568 PLF.StlcProp <> t1:55 var
+R20556:20556 PLF.StlcProp <> x:46 var
+binder 20593:20594 <> t1:56
+binder 20596:20597 <> t2:57
+binder 20599:20600 <> t3:58
+R20629:20638 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20609:20623 PLF.StlcProp <> appears_free_in:47 ind
+R20627:20628 PLF.StlcProp <> t1:56 var
+R20625:20625 PLF.StlcProp <> x:46 var
+R20639:20653 PLF.StlcProp <> appears_free_in:47 ind
+R20657:20658 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20680:20681 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20659:20661 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20664:20669 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20672:20677 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20662:20663 PLF.StlcProp <> t1:56 var
+R20670:20671 PLF.StlcProp <> t2:57 var
+R20678:20679 PLF.StlcProp <> t3:58 var
+R20655:20655 PLF.StlcProp <> x:46 var
+binder 20704:20705 <> t1:59
+binder 20707:20708 <> t2:60
+binder 20710:20711 <> t3:61
+R20740:20749 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20720:20734 PLF.StlcProp <> appears_free_in:47 ind
+R20738:20739 PLF.StlcProp <> t2:60 var
+R20736:20736 PLF.StlcProp <> x:46 var
+R20750:20764 PLF.StlcProp <> appears_free_in:47 ind
+R20768:20769 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20791:20792 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20770:20772 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20775:20780 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20783:20788 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20773:20774 PLF.StlcProp <> t1:59 var
+R20781:20782 PLF.StlcProp <> t2:60 var
+R20789:20790 PLF.StlcProp <> t3:61 var
+R20766:20766 PLF.StlcProp <> x:46 var
+binder 20815:20816 <> t1:62
+binder 20818:20819 <> t2:63
+binder 20821:20822 <> t3:64
+R20851:20860 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20831:20845 PLF.StlcProp <> appears_free_in:47 ind
+R20849:20850 PLF.StlcProp <> t3:64 var
+R20847:20847 PLF.StlcProp <> x:46 var
+R20861:20875 PLF.StlcProp <> appears_free_in:47 ind
+R20879:20880 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20902:20903 PLF.Stlc STLC ::stlc_scope:'<{'_x_'}>' not
+R20881:20883 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20886:20891 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20894:20899 PLF.Stlc STLC :stlc_tm::'if'_x_'then'_x_'else'_x not
+R20884:20885 PLF.StlcProp <> t1:62 var
+R20892:20893 PLF.StlcProp <> t2:63 var
+R20900:20901 PLF.StlcProp <> t3:64 var
+R20877:20877 PLF.StlcProp <> x:46 var
+scheme 20188:20202 STLCProp appears_free_in_ind
+scheme 20188:20202 STLCProp appears_free_in_sind
+R20925:20939 PLF.StlcProp <> appears_free_in ind
+def 21246:21251 STLCProp closed
+R21256:21257 PLF.Stlc STLC tm ind
+binder 21254:21254 <> t:65
+binder 21272:21272 <> x:66
+R21275:21276 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R21277:21291 PLF.StlcProp STLCProp appears_free_in ind
+R21293:21293 PLF.StlcProp <> x:66 var
+R21295:21295 PLF.StlcProp <> t:65 var
+def 22181:22200 STLCProp manual_grade_for_afi
+R22204:22209 Corelib.Init.Datatypes <> option ind
+R22215:22215 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R22212:22214 Corelib.Init.Datatypes <> nat ind
+R22216:22221 Stdlib.Strings.String <> string ind
+R22227:22230 Corelib.Init.Datatypes <> None constr
+prf 22445:22459 STLCProp free_in_context
+binder 22470:22470 <> x:67
+binder 22472:22472 <> t:68
+binder 22474:22474 <> T:69
+binder 22476:22480 <> Gamma:70
+R22505:22511 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22486:22500 PLF.StlcProp STLCProp appears_free_in ind
+R22502:22502 PLF.StlcProp <> x:67 var
+R22504:22504 PLF.StlcProp <> t:68 var
+R22535:22541 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22512:22514 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22520:22524 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22526:22530 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22532:22534 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R22515:22519 PLF.StlcProp <> Gamma:70 var
+R22525:22525 PLF.StlcProp <> t:68 var
+R22531:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:22531 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R22531:22531 PLF.StlcProp <> T:69 var
+R22542:22548 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R22551:22552 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 22549:22550 <> T':71
+R22560:22562 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22553:22557 PLF.StlcProp <> Gamma:70 var
+R22559:22559 PLF.StlcProp <> x:67 var
+R22563:22566 Corelib.Init.Datatypes <> Some constr
+R22568:22569 PLF.StlcProp <> T':71 var
+prf 24674:24694 STLCProp typable_empty__closed
+binder 24705:24705 <> t:72
+binder 24707:24707 <> T:73
+R24737:24744 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24714:24716 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24722:24726 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24728:24732 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24734:24736 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R24717:24721 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R24727:24727 PLF.StlcProp <> t:72 var
+R24733:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:24733 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R24733:24733 PLF.StlcProp <> T:73 var
+R24745:24750 PLF.StlcProp STLCProp closed def
+R24752:24752 PLF.StlcProp <> t:72 var
+prf 25256:25273 STLCProp context_invariance
+binder 25284:25288 <> Gamma:74
+binder 25290:25295 <> Gamma':75
+binder 25297:25297 <> t:76
+binder 25299:25299 <> T:77
+R25330:25338 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25307:25309 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25315:25319 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25321:25325 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25327:25329 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25310:25314 PLF.StlcProp <> Gamma:74 var
+R25320:25320 PLF.StlcProp <> t:76 var
+R25326:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:25326 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R25326:25326 PLF.StlcProp <> T:77 var
+R25339:25339 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25391:25400 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 25347:25347 <> x:78
+R25369:25372 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25350:25364 PLF.StlcProp STLCProp appears_free_in ind
+R25366:25366 PLF.StlcProp <> x:78 var
+R25368:25368 PLF.StlcProp <> t:76 var
+R25380:25382 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25373:25377 PLF.StlcProp <> Gamma:74 var
+R25379:25379 PLF.StlcProp <> x:78 var
+R25383:25388 PLF.StlcProp <> Gamma':75 var
+R25390:25390 PLF.StlcProp <> x:78 var
+R25401:25403 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25410:25414 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25416:25420 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25422:25424 PLF.Stlc STLC ::stlc_scope:'<{'_x_'|--'_x_'\in'_x_'}>' not
+R25404:25409 PLF.StlcProp <> Gamma':75 var
+R25415:25415 PLF.StlcProp <> t:76 var
+R25421:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:25421 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R25421:25421 PLF.StlcProp <> T:77 var
+def 28535:28582 STLCProp manual_grade_for_progress_preservation_statement
+R28586:28591 Corelib.Init.Datatypes <> option ind
+R28597:28597 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R28594:28596 Corelib.Init.Datatypes <> nat ind
+R28598:28603 Stdlib.Strings.String <> string ind
+R28609:28612 Corelib.Init.Datatypes <> None constr
+def 29392:29423 STLCProp manual_grade_for_stlc_variation1
+R29427:29432 Corelib.Init.Datatypes <> option ind
+R29438:29438 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R29435:29437 Corelib.Init.Datatypes <> nat ind
+R29439:29444 Stdlib.Strings.String <> string ind
+R29450:29453 Corelib.Init.Datatypes <> None constr
+def 30231:30262 STLCProp manual_grade_for_stlc_variation2
+R30266:30271 Corelib.Init.Datatypes <> option ind
+R30277:30277 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R30274:30276 Corelib.Init.Datatypes <> nat ind
+R30278:30283 Stdlib.Strings.String <> string ind
+R30289:30292 Corelib.Init.Datatypes <> None constr
+def 30847:30878 STLCProp manual_grade_for_stlc_variation3
+R30882:30887 Corelib.Init.Datatypes <> option ind
+R30893:30893 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R30890:30892 Corelib.Init.Datatypes <> nat ind
+R30894:30899 Stdlib.Strings.String <> string ind
+R30905:30908 Corelib.Init.Datatypes <> None constr
+R33623:33630 PLF.StlcProp STLCProp <> mod
+mod 33951:33959 <> STLCArith
+R33969:33972 PLF.Stlc STLC <> mod
+ind 34082:34083 STLCArith ty
+constr 34099:34106 STLCArith Ty_Arrow
+constr 34129:34134 STLCArith Ty_Nat
+R34112:34115 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34110:34111 PLF.StlcProp <> ty:79 ind
+R34118:34121 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34116:34117 PLF.StlcProp <> ty:79 ind
+R34122:34123 PLF.StlcProp <> ty:79 ind
+R34139:34140 PLF.StlcProp <> ty:79 ind
+scheme 34082:34083 STLCArith ty_rect
+scheme 34082:34083 STLCArith ty_ind
+scheme 34082:34083 STLCArith ty_rec
+scheme 34082:34083 STLCArith ty_sind
+ind 34278:34279 STLCArith tm
+constr 34295:34300 STLCArith tm_var
+constr 34321:34326 STLCArith tm_app
+constr 34349:34354 STLCArith tm_abs
+constr 34387:34394 STLCArith tm_const
+constr 34413:34419 STLCArith tm_succ
+constr 34436:34442 STLCArith tm_pred
+constr 34459:34465 STLCArith tm_mult
+constr 34488:34493 STLCArith tm_if0
+R34310:34313 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34304:34309 Stdlib.Strings.String <> string ind
+R34314:34315 PLF.StlcProp <> tm:81 ind
+R34332:34335 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34330:34331 PLF.StlcProp <> tm:81 ind
+R34338:34341 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34336:34337 PLF.StlcProp <> tm:81 ind
+R34342:34343 PLF.StlcProp <> tm:81 ind
+R34364:34367 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34358:34363 Stdlib.Strings.String <> string ind
+R34370:34373 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34368:34369 PLF.StlcProp STLCArith ty ind
+R34376:34379 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34374:34375 PLF.StlcProp <> tm:81 ind
+R34380:34381 PLF.StlcProp <> tm:81 ind
+R34402:34405 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34399:34401 Corelib.Init.Datatypes <> nat ind
+R34406:34407 PLF.StlcProp <> tm:81 ind
+R34425:34428 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34423:34424 PLF.StlcProp <> tm:81 ind
+R34429:34430 PLF.StlcProp <> tm:81 ind
+R34448:34451 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34446:34447 PLF.StlcProp <> tm:81 ind
+R34452:34453 PLF.StlcProp <> tm:81 ind
+R34471:34474 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34469:34470 PLF.StlcProp <> tm:81 ind
+R34477:34480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34475:34476 PLF.StlcProp <> tm:81 ind
+R34481:34482 PLF.StlcProp <> tm:81 ind
+R34499:34502 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34497:34498 PLF.StlcProp <> tm:81 ind
+R34505:34508 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34503:34504 PLF.StlcProp <> tm:81 ind
+R34511:34514 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34509:34510 PLF.StlcProp <> tm:81 ind
+R34515:34516 PLF.StlcProp <> tm:81 ind
+scheme 34278:34279 STLCArith tm_rect
+scheme 34278:34279 STLCArith tm_ind
+scheme 34278:34279 STLCArith tm_rec
+scheme 34278:34279 STLCArith tm_sind
+not 34529:34529 STLCArith :::'<{{'_x_'}}>'
+not 34576:34576 STLCArith :stlc_ty:stlc_scope:'('_x_')'
+R34674:34681 PLF.StlcProp STLCArith Ty_Arrow constr
+not 34661:34661 STLCArith :stlc_ty:stlc_scope:x_'->'_x
+not 34765:34765 STLCArith :stlc_ty:stlc_scope:'$('_x_')'
+not 34844:34844 STLCArith :stlc_tm:stlc_scope:'$('_x_')'
+not 34936:34936 STLCArith :stlc_tm:stlc_scope:x
+not 35020:35020 STLCArith ::stlc_scope:'<{'_x_'}>'
+not 35090:35090 STLCArith :stlc_tm:stlc_scope:'('_x_')'
+R35186:35191 PLF.StlcProp STLCArith tm_app constr
+not 35176:35176 STLCArith :stlc_tm:stlc_scope:x_x
+R35293:35298 PLF.StlcProp STLCArith tm_abs constr
+not 35273:35273 STLCArith :stlc_tm::'\'_x_':'_x_','_x
+R35483:35513 PLF.StlcProp STLCArith tm_var constr
+R35526:35531 PLF.StlcProp STLCArith tm_var constr
+R35526:35531 PLF.StlcProp STLCArith tm_var constr
+R35565:35570 PLF.StlcProp STLCArith Ty_Nat constr
+not 35554:35554 STLCArith :stlc_ty::'Nat'
+R35628:35634 PLF.StlcProp STLCArith tm_succ constr
+not 35613:35613 STLCArith :stlc_tm:stlc_scope:'succ'_x
+R35775:35781 PLF.StlcProp STLCArith tm_pred constr
+not 35760:35760 STLCArith :stlc_tm:stlc_scope:'pred'_x
+R35919:35925 PLF.StlcProp STLCArith tm_mult constr
+not 35907:35907 STLCArith :stlc_tm:stlc_scope:x_'*'_x
+R36080:36085 PLF.StlcProp STLCArith tm_if0 constr
+not 36046:36046 STLCArith :stlc_tm:stlc_scope:'if0'_x_'then'_x_'else'_x
+R36287:36316 PLF.StlcProp STLCArith tm_const constr
+def 37203:37207 STLCArith subst
+R37214:37219 Stdlib.Strings.String <> string ind
+binder 37210:37210 <> x:83
+R37227:37228 PLF.StlcProp STLCArith tm ind
+binder 37223:37223 <> s:84
+R37236:37237 PLF.StlcProp STLCArith tm ind
+binder 37232:37232 <> t:85
+R37242:37243 PLF.StlcProp STLCArith tm ind
+ind 37504:37508 STLCArith value
+R37514:37517 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R37512:37513 PLF.StlcProp STLCArith tm ind
+scheme 37504:37508 STLCArith value_rect
+scheme 37504:37508 STLCArith value_ind
+scheme 37504:37508 STLCArith value_rec
+scheme 37504:37508 STLCArith value_sind
+R37568:37572 PLF.StlcProp <> value ind
+ind 37640:37643 STLCArith step
+R37649:37652 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R37647:37648 PLF.StlcProp STLCArith tm ind
+R37655:37658 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R37653:37654 PLF.StlcProp STLCArith tm ind
+R37711:37714 PLF.StlcProp <> step:90 ind
+scheme 37640:37643 STLCArith step_rect
+scheme 37640:37643 STLCArith step_ind
+scheme 37640:37643 STLCArith step_rec
+scheme 37640:37643 STLCArith step_sind
+R37711:37714 PLF.StlcProp STLCArith step ind
+not 37694:37694 STLCArith :::x_'-->'_x
+abbrev 37733:37741 STLCArith multistep
+R37747:37751 PLF.Smallstep <> multi ind
+R37753:37756 PLF.StlcProp STLCArith step ind
+R37788:37796 PLF.StlcProp STLCArith multistep abbrev
+not 37769:37769 STLCArith :::x_'-->*'_x
+R37839:37842 PLF.StlcProp <> step ind
+def 37879:37894 STLCArith Nat_step_example
+R37898:37904 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R37906:37907 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 37905:37905 <> t:91
+R37949:37954 PLF.StlcProp STLCArith :::x_'-->*'_x not
+R37908:37909 PLF.StlcProp STLCArith ::stlc_scope:'<{'_x_'}>' not
+R37946:37948 PLF.StlcProp STLCArith ::stlc_scope:'<{'_x_'}>' not
+R37941:37941 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_x not
+R37936:37936 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_x not
+R37910:37910 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'('_x_')' not
+R37934:37935 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'('_x_')' not
+R37911:-1 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R0:37914 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R37918:37919 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R37912:37912 PLF.Stlc STLC x def
+R37915:37917 PLF.StlcProp STLCArith :stlc_ty::'Nat' not
+R37920:-1 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R0:37923 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R37927:37928 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R37921:37921 PLF.Stlc STLC y def
+R37924:37926 PLF.StlcProp STLCArith :stlc_ty::'Nat' not
+R37930:37932 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_'*'_x not
+R37929:37929 PLF.Stlc STLC x def
+R37933:37933 PLF.Stlc STLC y def
+R37937:37938 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R37940:37940 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R37942:37943 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R37945:37945 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R37955:37955 PLF.StlcProp <> t:91 var
+def 38020:38026 STLCArith context
+R38031:38041 PLF.Maps <> partial_map def
+R38043:38044 PLF.StlcProp STLCArith ty ind
+ind 38058:38065 STLCArith has_type
+R38076:38079 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R38069:38075 PLF.StlcProp STLCArith context def
+R38082:38085 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R38080:38081 PLF.StlcProp STLCArith tm ind
+R38088:38091 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R38086:38087 PLF.StlcProp STLCArith ty ind
+R38161:38168 PLF.StlcProp <> has_type:93 ind
+scheme 38058:38065 STLCArith has_type_rect
+scheme 38058:38065 STLCArith has_type_ind
+scheme 38058:38065 STLCArith has_type_rec
+scheme 38058:38065 STLCArith has_type_sind
+R38161:38168 PLF.StlcProp STLCArith has_type ind
+not 38127:38127 STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>'
+R38201:38208 PLF.StlcProp <> has_type ind
+def 38245:38262 STLCArith Nat_typing_example
+R38269:38271 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38277:38281 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38319:38323 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38327:38329 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38272:38276 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R38314:38314 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_x not
+R38309:38309 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_x not
+R38282:38283 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'('_x_')' not
+R38307:38308 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'('_x_')' not
+R38284:-1 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R0:38287 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R38291:38292 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R38285:38285 PLF.Stlc STLC x def
+R38288:38290 PLF.StlcProp STLCArith :stlc_ty::'Nat' not
+R38293:-1 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R0:38296 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R38300:38301 PLF.StlcProp STLCArith :stlc_tm::'\'_x_':'_x_','_x not
+R38294:38294 PLF.Stlc STLC y def
+R38297:38299 PLF.StlcProp STLCArith :stlc_ty::'Nat' not
+R38303:38305 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:x_'*'_x not
+R38302:38302 PLF.Stlc STLC x def
+R38306:38306 PLF.Stlc STLC y def
+R38310:38311 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R38313:38313 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R38315:38316 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R38318:38318 PLF.StlcProp STLCArith :stlc_tm:stlc_scope:'$('_x_')' not
+R38324:38326 PLF.StlcProp STLCArith :stlc_ty::'Nat' not
+prf 38612:38620 STLCArith weakening
+binder 38631:38635 <> Gamma:94
+binder 38637:38642 <> Gamma':95
+binder 38644:38644 <> t:96
+binder 38646:38646 <> T:97
+R38677:38685 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R38654:38663 PLF.Maps <> includedin def
+R38671:38676 PLF.StlcProp <> Gamma':95 var
+R38665:38669 PLF.StlcProp <> Gamma:94 var
+R38710:38718 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R38686:38688 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38694:38699 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38701:38705 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38707:38709 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38689:38693 PLF.StlcProp <> Gamma:94 var
+R38700:38700 PLF.StlcProp <> t:96 var
+R38706:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:38706 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R38706:38706 PLF.StlcProp <> T:97 var
+R38719:38721 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38728:38732 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38734:38738 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38740:38742 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R38722:38727 PLF.StlcProp <> Gamma':95 var
+R38733:38733 PLF.StlcProp <> t:96 var
+R38739:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:38739 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R38739:38739 PLF.StlcProp <> T:97 var
+prf 38990:39001 STLCArith preservation
+binder 39012:39012 <> t:98
+binder 39014:39015 <> t':99
+binder 39017:39017 <> T:100
+R39045:39050 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R39022:39024 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39030:39034 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39036:39040 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39042:39044 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39025:39029 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R39035:39035 PLF.StlcProp <> t:98 var
+R39041:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:39041 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R39041:39041 PLF.StlcProp <> T:100 var
+R39059:39065 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R39052:39056 PLF.StlcProp STLCArith :::x_'-->'_x not
+R39051:39051 PLF.StlcProp <> t:98 var
+R39057:39058 PLF.StlcProp <> t':99 var
+R39066:39068 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39074:39078 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39081:39085 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39087:39089 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39069:39073 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R39079:39080 PLF.StlcProp <> t':99 var
+R39086:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:39086 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R39086:39086 PLF.StlcProp <> T:100 var
+prf 39236:39243 STLCArith progress
+binder 39254:39254 <> t:101
+binder 39256:39256 <> T:102
+R39284:39289 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R39261:39263 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39269:39273 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39275:39279 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39281:39283 PLF.StlcProp STLCArith :::'<{'_x_'|--'_x_'\in'_x_'}>' not
+R39264:39268 PLF.Stlc STLC :stlc_tm:stlc_scope:'empty' not
+R39274:39274 PLF.StlcProp <> t:101 var
+R39280:-1 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R0:39280 PLF.Stlc STLC :stlc_ty:stlc_scope:x not
+R39280:39280 PLF.StlcProp <> T:102 var
+R39297:39300 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R39290:39294 PLF.StlcProp STLCArith value ind
+R39296:39296 PLF.StlcProp <> t:101 var
+R39301:39307 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R39310:39311 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 39308:39309 <> t':103
+R39313:39317 PLF.StlcProp STLCArith :::x_'-->'_x not
+R39312:39312 PLF.StlcProp <> t:101 var
+R39318:39319 PLF.StlcProp <> t':103 var
+R39384:39392 PLF.StlcProp STLCArith <> mod

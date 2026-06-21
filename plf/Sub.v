@@ -482,27 +482,33 @@ Definition manual_grade_for_subtype_order : option (nat*string) := None.
       forall S T,
           S <: T  ->
           S->S   <:  T->T
+          false
 
       forall S,
            S <: A->A ->
            exists T,
               S = T->T  /\  T <: A
+          false
 
       forall S T1 T2,
            (S <: T1 -> T2) ->
            exists S1 S2,
               S = S1 -> S2  /\  T1 <: S1  /\  S2 <: T2
+          true
 
       exists S,
            S <: S->S
+          false
 
       exists S,
            S->S <: S
+          true
 
       forall S T1 T2,
            S <: T1*T2 ->
            exists S1 S2,
               S = S1*S2  /\  S1 <: T1  /\  S2 <: T2
+          true
 *)
 
 (* Do not modify the following line: *)
@@ -513,30 +519,38 @@ Definition manual_grade_for_subtype_instances_tf_2 : option (nat*string) := None
 
     Which of the following statements are true, and which are false?
     - There exists a type that is a supertype of every other type.
+      true
 
     - There exists a type that is a subtype of every other type.
+      false
 
     - There exists a pair type that is a supertype of every other
       pair type.
+      true
 
     - There exists a pair type that is a subtype of every other
       pair type.
+      false
 
     - There exists an arrow type that is a supertype of every other
       arrow type.
+      false
 
     - There exists an arrow type that is a subtype of every other
       arrow type.
+      false
 
     - There is an infinite descending chain of distinct types in the
       subtype relation---that is, an infinite sequence of types
       [S0], [S1], etc., such that all the [Si]'s are different and
       each [S(i+1)] is a subtype of [Si].
+      true
 
     - There is an infinite _ascending_ chain of distinct types in
       the subtype relation---that is, an infinite sequence of types
       [S0], [S1], etc., such that all the [Si]'s are different and
       each [S(i+1)] is a supertype of [Si].
+      true
 
 *)
 
@@ -613,6 +627,11 @@ Definition manual_grade_for_small_large_2 : option (nat*string) := None.
    - What is the _largest_ type [T] that makes the same
      assertion true?
 
+   There is no smallest such [T].  For example, both [A->A] and
+   [A->B] work, but they have no common subtype that is also an arrow
+   type in this system.
+
+   The largest such [T] is [A->Top].
 *)
 
 (* Do not modify the following line: *)
@@ -1098,7 +1117,21 @@ Proof with eauto.
   intros U V1 V2 Hs.
   remember <{{ V1->V2 }}> as V.
   generalize dependent V2. generalize dependent V1.
-  (* FILL IN HERE *) Admitted.
+  induction Hs; intros V1 V2 HeqV; subst.
+  - exists V1, V2. repeat split...
+  - destruct (IHHs2 V1 V2 eq_refl) as
+        [U1 [U2 [HU [HV1U1 HU2V2]]]].
+    subst.
+    destruct (IHHs1 U1 U2 eq_refl) as
+        [S1 [S2 [HS [HU1S1 HS2U2]]]].
+    subst.
+    exists S1, S2.
+    split; [reflexivity|].
+    split; eapply S_Trans...
+  - discriminate.
+  - inversion HeqV; subst.
+    exists S1, S2. repeat split...
+Qed.
 (** [] *)
 
 (** There are additional _inversion lemmas_ for the other types:
@@ -1549,25 +1582,39 @@ Qed.
                     -----------------------------------     (T_Funny1)
                            <{ Gamma |-- t \in T1->T2
 
+      No change: both Progress and Preservation still hold.  This
+      rule is derivable from ordinary subsumption and [S_Arrow].
+
     - Suppose we add the following reduction rule:
 
                              --------------------          (ST_Funny2)
                              unit --> (\x:Top. x)
+
+      Preservation becomes false: [unit] has type [Unit], but it
+      steps to [\x:Top,x], which does not have type [Unit].
 
     - Suppose we add the following subtyping rule:
 
                                ----------------            (S_Funny3)
                                Unit <: Top->Top
 
+      Progress becomes false: [unit unit] can be typed, but it is
+      not a value and cannot step.
+
     - Suppose we add the following subtyping rule:
 
                                ----------------            (S_Funny4)
                                Top->Top <: Unit
 
+      No change: both Progress and Preservation still hold.
+
     - Suppose we add the following reduction rule:
 
                              ---------------------        (ST_Funny5)
                              (unit t) --> (t unit)
+
+      No change: both Progress and Preservation still hold, since
+      [unit t] is not typable in the original system.
 
     - Suppose we add the same reduction rule _and_ a new typing rule:
 
@@ -1577,11 +1624,18 @@ Qed.
                            ---------------------------     (T_Funny6)
                            empty |-- unit \in Top->Top
 
+      Preservation becomes false: [unit true] has type [Top], and
+      steps to [true unit], which is not typable.
+
     - Suppose we _change_ the arrow subtyping rule to:
 
                           S1 <: T1   S2 <: T2
                           -------------------              (S_Arrow')
                           S1->S2 <: T1->T2
+
+      Preservation becomes false.  If [A <: Top], then under this
+      rule [A->A <: Top->A].  Thus [(\x:A,x) unit] can be typed as
+      [A], but it steps to [unit], which does not have type [A].
 
 *)
 

@@ -239,7 +239,24 @@ Qed.
 Theorem provable_true_post : forall c P,
     derivable P c True.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  induction c; intros P.
+  - eapply H_Consequence_post.
+    + apply H_Skip.
+    + intros st H. apply I.
+  - eapply H_Consequence_pre.
+    + apply H_Asgn.
+    + intros st H. apply I.
+  - eapply H_Seq.
+    + apply IHc2.
+    + apply IHc1.
+  - apply H_If.
+    + apply IHc1.
+    + apply IHc2.
+  - eapply H_Consequence.
+    + apply H_While. apply IHc.
+    + intros st H. apply I.
+    + intros st H. apply I.
+Qed.
 
 (** [] *)
 
@@ -251,7 +268,30 @@ Proof.
 Theorem provable_false_pre : forall c Q,
     derivable False c Q.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  induction c; intros Q.
+  - eapply H_Consequence_post.
+    + apply H_Skip.
+    + intros st H. simpl in H. exfalso. apply H.
+  - eapply H_Consequence_pre.
+    + apply H_Asgn.
+    + intros st H. simpl in H. exfalso. apply H.
+  - eapply H_Seq.
+    + apply IHc2.
+    + apply IHc1.
+  - apply H_If.
+    + eapply H_Consequence_pre.
+      -- apply IHc1.
+      -- intros st H. destruct H. simpl in H. exfalso. apply H.
+    + eapply H_Consequence_pre.
+      -- apply IHc2.
+      -- intros st H. destruct H. simpl in H. exfalso. apply H.
+  - eapply H_Consequence.
+    + apply H_While. eapply H_Consequence_pre.
+      -- apply IHc.
+      -- intros st H. destruct H. apply H.
+    + intros st H. apply H.
+    + intros st H. simpl in H. destruct H. exfalso. apply H.
+Qed.
 
 (** [] *)
 
@@ -289,7 +329,23 @@ Proof.
 Theorem hoare_sound : forall P c Q,
   derivable P c Q -> valid P c Q.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros P c Q H.
+  induction H.
+  - apply hoare_skip.
+  - apply hoare_asgn.
+  - eapply hoare_seq.
+    + apply IHderivable1.
+    + apply IHderivable2.
+  - apply hoare_if.
+    + apply IHderivable1.
+    + apply IHderivable2.
+  - apply hoare_while. apply IHderivable.
+  - eapply hoare_consequence.
+    + apply IHderivable.
+    + unfold "->>". apply p.
+    + unfold "->>". apply q.
+Qed.
+
 (** [] *)
 
 (** The proof of completeness is more challenging.  To carry out the
@@ -334,7 +390,11 @@ Proof. eauto. Qed.
 Lemma wp_seq : forall P Q c1 c2,
     derivable P c1 (wp c2 Q) -> derivable (wp c2 Q) c2 Q -> derivable P <{c1; c2}> Q.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros P Q c1 c2 H1 H2.
+  eapply H_Seq.
+  - apply H2.
+  - apply H1.
+Qed.
 
 (** [] *)
 
@@ -347,7 +407,16 @@ Proof.
 Lemma wp_invariant : forall b c Q,
     valid ({{$(wp <{while b do c end}> Q) /\ b}}) c (wp <{while b do c end}> Q).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros b c Q. unfold valid.
+  intros st st' Hst Hwp.
+  unfold wp. unfold wp in Hwp.
+  destruct Hwp.
+  intros s' Hs. apply H.
+  eapply E_WhileTrue.
+  - apply H0.
+  - apply Hst.
+  - apply Hs.
+Qed.
 
 (** [] *)
 
@@ -369,7 +438,46 @@ Theorem hoare_complete: forall P c Q,
 Proof.
   unfold valid. intros P c. generalize dependent P.
   induction c; intros P Q HT.
-  (* FILL IN HERE *) Admitted.
+  - eapply H_Consequence_post.
+    + apply H_Skip.
+    + intros st H. eapply HT.
+      -- apply E_Skip.
+      -- apply H.
+  - eapply H_Consequence_pre.
+    + apply H_Asgn.
+    + intros st H. eapply HT.
+      -- apply E_Asgn. reflexivity.
+      -- apply H.
+  - apply wp_seq.
+    + apply IHc1. intros st st' H1 Hp.
+      unfold wp. intros s' H2. eapply HT.
+      eapply E_Seq.
+      -- apply H1.
+      -- apply H2.
+      -- apply Hp.
+    + apply IHc2. intros st st' H2 Hq.
+      apply Hq. apply H2.
+  - apply H_If.
+    + apply IHc1. intros st st' H1 [Hp Hb]. eapply HT. apply E_IfTrue.
+      -- apply Hb.
+      -- apply H1.
+      -- apply Hp.
+    + apply IHc2. intros st st' H2 [Hp Hb]. eapply HT. apply E_IfFalse.
+      -- destruct (beval st b) eqn:HB.
+        ++ exfalso. apply Hb. apply HB.
+        ++ apply HB.
+      -- apply H2.
+      -- apply Hp.
+  - eapply H_Consequence.
+    + apply H_While. apply IHc. apply wp_invariant.
+    + intros st Hp. unfold wp. intros s' Hs. eapply HT.
+      -- apply Hs.
+      -- apply Hp.
+    + intros st H. simpl in H. destruct H as [Hwp Hb]. apply Hwp. apply E_WhileFalse.
+      destruct (beval st b) eqn:HB.
+      -- exfalso. apply Hb. reflexivity.
+      -- reflexivity.
+Qed.
 
 (** [] *)
 

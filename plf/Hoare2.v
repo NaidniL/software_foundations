@@ -1022,22 +1022,23 @@ Definition if_minus_plus_dec :=
   <{
   {{True}}
   if (X <= Y) then
-              {{ FILL_IN_HERE }} ->>
-              {{ FILL_IN_HERE }}
+              {{ True /\ X<=Y }} ->>
+              {{ Y = X + (Y-X) }}
     Z := Y - X
-              {{ FILL_IN_HERE }}
+              {{ Y = X + Z }}
   else
-              {{ FILL_IN_HERE }} ->>
-              {{ FILL_IN_HERE }}
+              {{ True /\ ~(X<=Y) }} ->>
+              {{ X + Z = X + Z }}
     Y := X + Z
-              {{ FILL_IN_HERE }}
+              {{ Y = X + Z }}
   end
   {{ Y = X + Z}} }>.
 
 Theorem if_minus_plus_correct :
   outer_triple_valid if_minus_plus_dec.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard, optional (div_mod_outer_triple_valid)
@@ -1047,26 +1048,28 @@ Proof.
 Definition div_mod_dec (a b : nat) : decorated :=
   <{
   {{ True }} ->>
-  {{ FILL_IN_HERE }}
+  {{ b * 0 + a = a  }}
     X := a
-             {{ FILL_IN_HERE }};
+             {{ b * 0 + X = a  }};
     Y := 0
-             {{ FILL_IN_HERE }};
+             {{ b * Y + X = a  }};
     while b <= X do
-             {{ FILL_IN_HERE }} ->>
-             {{ FILL_IN_HERE }}
+             {{ b * Y + X = a /\ b <= X }} ->>
+             {{ b * (Y + 1) + (X - b) = a  }}
       X := X - b
-             {{ FILL_IN_HERE }};
+             {{ b * (Y + 1) + X = a  }};
       Y := Y + 1
-             {{ FILL_IN_HERE }}
+             {{ b * Y + X = a  }}
     end
-  {{ FILL_IN_HERE }} ->>
-  {{ FILL_IN_HERE }} }>.
+  {{ b * Y + X = a /\ ~(b <= X) }} ->>
+  {{ b * Y + X = a /\ X < b }} }>.
 
 Theorem div_mod_outer_triple_valid : forall a b,
   outer_triple_valid (div_mod_dec a b).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify.
+Qed.
+
 (** [] *)
 
 (* ################################################################# *)
@@ -1274,23 +1277,26 @@ Example slow_assignment_dec (m : nat) : decorated :=
   <{
     {{ X = m }}
       Y := 0
-                    {{ FILL_IN_HERE }} ->>
-                    {{ FILL_IN_HERE }} ;
+                    {{ X = m /\ Y = 0 }} ->>
+                    {{ X + Y = m}} ;
       while X <> 0 do
-                    {{ FILL_IN_HERE }} ->>
-                    {{ FILL_IN_HERE }}
+                    {{ X + Y = m /\ X <> 0 }} ->>
+                    {{ (X - 1) + (Y + 1) = m }}
          X := X - 1
-                    {{ FILL_IN_HERE }} ;
+                    {{ X + (Y + 1) = m }} ;
          Y := Y + 1
-                    {{ FILL_IN_HERE }}
+                    {{ X + Y = m }}
       end
-    {{ FILL_IN_HERE }} ->>
+    {{ X + Y = m /\ ~(X <> 0) }} ->>
     {{ Y = m }}
   }>.
 
 Theorem slow_assignment : forall m,
   outer_triple_valid (slow_assignment_dec m).
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  verify.
+Qed.
+
 (** [] *)
 
 (* ================================================================= *)
@@ -1356,14 +1362,14 @@ Fixpoint parity x :=
 Definition parity_dec (m:nat) : decorated :=
   <{
   {{ X = m }} ->>
-  {{ FILL_IN_HERE }}
+  {{ #parity X = #parity m }}
     while 2 <= X do
-                  {{ FILL_IN_HERE }} ->>
-                  {{ FILL_IN_HERE }}
+                  {{ #parity X = #parity m /\ 2 <= X }} ->>
+                  {{ #parity (X-2) = #parity m }}
       X := X - 2
-                  {{ FILL_IN_HERE }}
+                  {{ #parity X = #parity m }}
     end
-  {{ FILL_IN_HERE }} ->>
+  {{ #parity X = #parity m /\ X < 2 }} ->>
   {{ X = #parity m }} }>.
 
 (** If you use the suggested loop invariant, you may find the following
@@ -1394,7 +1400,14 @@ Qed.
 Theorem parity_outer_triple_valid : forall m,
   outer_triple_valid (parity_dec m).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify.
+  - destruct (st X) as [| [|n]]; try(discriminate); lia.
+  - destruct (st X) as [| [|n]]; try(discriminate); lia.
+  - rewrite <- H. apply parity_ge_2. assumption.
+  - rewrite <- H. symmetry. apply parity_lt_2. lia.
+Qed.
+
+
 
 (** [] *)
 
@@ -1476,22 +1489,22 @@ Proof.
 Definition sqrt_dec (m:nat) : decorated :=
   <{
     {{ X = m }} ->>
-    {{ FILL_IN_HERE }}
+    {{ X = m /\ 0 * 0 <= m }}
       Z := 0
-                   {{ FILL_IN_HERE }};
+                   {{ X = m /\ Z * Z <= m  }};
       while ((Z+1)*(Z+1) <= X) do
-                   {{ FILL_IN_HERE }} ->>
-                   {{ FILL_IN_HERE }}
+                   {{ X = m /\ Z * Z <= m /\ (Z+1)*(Z+1) <= X }} ->>
+                   {{ X = m /\ (Z+1)*(Z+1) <= m }}
         Z := Z + 1
-                   {{ FILL_IN_HERE }}
+                   {{ X = m /\ Z * Z <= m }}
       end
-    {{ FILL_IN_HERE }} ->>
+    {{ X = m /\ Z * Z <= m /\ X < (Z+1)*(Z+1) }} ->>
     {{ Z*Z<=m /\ m<(Z+1)*(Z+1) }}
   }>.
 
 Theorem sqrt_correct : forall m,
   outer_triple_valid (sqrt_dec m).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. verify. Qed.
 
 (* ================================================================= *)
 (** ** Example: Squaring *)
@@ -1613,14 +1626,34 @@ Compute fact 5. (* ==> 120 *)
     For example, recall that [1 + ...] is easier to work with than
     [... + 1]. *)
 
-Example factorial_dec (m:nat) : decorated
-(* REPLACE THIS LINE WITH ":= _your_definition_ ." *). Admitted.
+Example factorial_dec (m:nat) : decorated :=
+<{
+    {{ X = m }} ->>
+    {{ X = m /\ 1 = (#fact 0) }}
+      Z := 1
+                   {{ X = m /\ Z = (#fact 0) }};
+      Y := 0
+                   {{ X = m /\ Z = (#fact Y) }};
+      while (Y <> X) do
+                   {{ X = m /\ Z = (#fact Y) /\ Y <> X }} ->>
+                   {{ X = m /\ Z * (Y+1)= (#fact (Y+1)) }}
+        Y := Y + 1
+                   {{ X = m /\ Z * Y = (#fact Y) }};
+        Z := Z * Y
+                   {{ X = m /\ Z = (#fact Y) }}
+      end
+    {{ X = m /\ Z = (#fact Y) /\ Y = X }} ->>
+    {{ Z = (#fact m) }}
+}>.
 
-(* FILL IN HERE *)
+Lemma fact_S: forall m:nat, (fact m) * (m+1) = fact(m+1).
+Proof.
+  intros m. rewrite add_1_r. simpl. lia.
+Qed.
 
 Theorem factorial_correct: forall m,
   outer_triple_valid (factorial_dec m).
-Proof. (* FILL IN HERE *) Admitted.
+Proof. verify. apply fact_S. Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1642,30 +1675,37 @@ Proof. (* FILL IN HERE *) Admitted.
 Definition minimum_dec (a b : nat) : decorated :=
   <{
     {{ True }} ->>
-    {{ FILL_IN_HERE }}
+    {{ a + 0 = a /\ b + 0 = b  }}
       X := a
-             {{ FILL_IN_HERE }};
+             {{ X + 0 = a /\ b + 0 = b }};
       Y := b
-             {{ FILL_IN_HERE }};
+             {{ X + 0 = a /\ Y + 0 = b }};
       Z := 0
-             {{ FILL_IN_HERE }};
+             {{ X + Z = a /\ Y + Z = b }};
       while X <> 0 && Y <> 0 do
-             {{ FILL_IN_HERE }} ->>
-             {{ FILL_IN_HERE }}
+             {{ X + Z = a /\ Y + Z = b /\ X <> 0 /\ Y <> 0 }} ->>
+             {{ (X-1) + (Z+1) = a /\ (Y-1) + (Z+1) = b }}
         X := X - 1
-             {{ FILL_IN_HERE }};
+             {{ X + (Z+1) = a /\ (Y-1) + (Z+1) = b }};
         Y := Y - 1
-             {{ FILL_IN_HERE }};
+             {{ X + (Z+1) = a /\ Y + (Z+1) = b }};
         Z := Z + 1
-             {{ FILL_IN_HERE }}
+             {{ X + Z = a /\ Y + Z = b }}
       end
-    {{ FILL_IN_HERE }} ->>
+    {{ X + Z = a /\ Y + Z = b /\ ~ (X <> 0 /\ Y <> 0)}} ->>
     {{ Z = #min a b }}
   }>.
 
 Theorem minimum_correct : forall a b,
   outer_triple_valid (minimum_dec a b).
-Proof. (* FILL IN HERE *) Admitted.
+Proof.
+  verify; try (symmetry in H0; apply andb_true_eq in H0; destruct H0 as [HX HY];
+  symmetry in HX, HY; rewrite negb_true_iff in HX, HY; rewrite eqb_neq in HX, HY; assumption).
+  unfold not. intros contra. destruct contra as [conx cony].
+  apply andb_false_iff in H0. destruct H0 as [HX | HY].
+  - rewrite negb_false_iff in HX. rewrite eqb_eq in HX. apply conx. apply HX.
+  - rewrite negb_false_iff in HY. rewrite eqb_eq in HY. apply cony. apply HY.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -1693,39 +1733,40 @@ Proof. (* FILL IN HERE *) Admitted.
 Definition two_loops_dec (a b c : nat) : decorated :=
   <{
     {{ True }} ->>
-    {{ FILL_IN_HERE }}
+    {{ c = 0 + c }}
       X := 0
-                   {{ FILL_IN_HERE }};
+                   {{ c = X + c }};
       Y := 0
-                   {{ FILL_IN_HERE }};
+                   {{ c = X + c /\ Y = 0 }};
       Z := c
-                   {{ FILL_IN_HERE }};
+                   {{ Z = X + c /\ Y = 0 }};
       while X <> a do
-                   {{ FILL_IN_HERE }} ->>
-                   {{ FILL_IN_HERE }}
+                   {{ Z = X + c /\ Y = 0 /\ X <> a }} ->>
+                   {{ (Z+1) = (X+1) + c /\ Y = 0 }}
         X := X + 1
-                   {{ FILL_IN_HERE }};
+                   {{ (Z+1) = X + c /\ Y = 0 }};
         Z := Z + 1
-                   {{ FILL_IN_HERE }}
+                   {{ Z = X + c /\ Y = 0 }}
       end
-                   {{ FILL_IN_HERE }} ->>
-                   {{ FILL_IN_HERE }};
+                   {{ Z = X + c /\ Y = 0 /\ ~( X <> a )}} ->>
+                   {{ Z = a + Y + c }};
       while Y <> b do
-                   {{ FILL_IN_HERE }} ->>
-                   {{ FILL_IN_HERE }}
+                   {{ Z = a + Y + c /\ Y <> b}} ->>
+                   {{ (Z+1) = a + (Y+1) + c }}
         Y := Y + 1
-                   {{ FILL_IN_HERE }};
+                   {{ (Z+1) = a + Y + c }};
         Z := Z + 1
-                   {{ FILL_IN_HERE }}
+                   {{ Z = a + Y + c  }}
       end
-    {{ FILL_IN_HERE }} ->>
+    {{ Z = a + Y + c /\ ~(Y <> b) }} ->>
     {{ Z = a + b + c }}
   }>.
 
 Theorem two_loops : forall a b c,
   outer_triple_valid (two_loops_dec a b c).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify.
+Qed.
 
 (** [] *)
 
@@ -1757,24 +1798,24 @@ Fixpoint pow2 n :=
 Definition dpow2_dec (n : nat) :=
   <{
     {{ True }} ->>
-    {{ FILL_IN_HERE }}
+    {{ 1 = #pow2 (0 + 1) -1 /\ 1 = #pow2 0 }}
       X := 0
-               {{ FILL_IN_HERE }};
+               {{ 1 = #pow2 (X + 1) -1 /\ 1 = #pow2 X }};
       Y := 1
-               {{ FILL_IN_HERE }};
+               {{ Y = #pow2 (X + 1) -1 /\ 1 = #pow2 X }};
       Z := 1
-               {{ FILL_IN_HERE }};
+               {{ Y = #pow2 (X + 1) -1 /\ Z = #pow2 X }};
       while X <> n do
-               {{ FILL_IN_HERE }} ->>
-               {{ FILL_IN_HERE }}
+               {{ Y = #pow2 (X + 1) -1 /\ Z = #pow2 X /\ X <> n }} ->>
+               {{ Y + 2*Z = #pow2 (X + 1 + 1) -1 /\ 2 * Z = #pow2 (X+1) }}
         Z := 2 * Z
-               {{ FILL_IN_HERE }};
+               {{ Y + Z = #pow2 (X + 1 + 1) -1 /\ Z = #pow2 (X+1) }};
         Y := Y + Z
-               {{ FILL_IN_HERE }};
+               {{ Y = #pow2 (X + 1 + 1) -1 /\ Z = #pow2 (X+1)}};
         X := X + 1
-               {{ FILL_IN_HERE }}
+               {{ Y = #pow2 (X + 1) -1 /\ Z = #pow2 X }}
       end
-    {{ FILL_IN_HERE }} ->>
+    {{ Y = #pow2 (X + 1) -1 /\ Z = #pow2 X /\ ~(X <> n)}} ->>
     {{ Y = #pow2 (n+1) - 1 }}
   }>.
 
@@ -1798,7 +1839,10 @@ Qed.
 Theorem dpow2_down_correct : forall n,
   outer_triple_valid (dpow2_dec n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify; try (repeat (rewrite pow2_plus_1); lia).
+  assert (st X = n) by lia.
+  subst. reflexivity.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, advanced, optional (fib_eqn)
@@ -1831,7 +1875,11 @@ Lemma fib_eqn : forall n,
   n > 0 ->
   fib n + fib (pred n) = fib (1 + n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros n H.
+  destruct n as [|n'].
+  - lia.
+  - simpl. reflexivity.
+Qed.
 (** [] *)
 
 (** **** Exercise: 4 stars, advanced, optional (fib)
@@ -1863,33 +1911,38 @@ Definition T : string := "T".
 Definition dfib (n : nat) : decorated :=
   <{
     {{ True }} ->>
-    {{ FILL_IN_HERE }}
+    {{ 1 = #fib 0 /\ 1 = #fib 1 /\ 1 > 0}}
     X := 1
-                {{ FILL_IN_HERE }} ;
+                {{ 1 = #fib (#pred X) /\ 1 = #fib X /\ X > 0 }} ;
     Y := 1
-                {{ FILL_IN_HERE }} ;
+                {{ Y = #fib (#pred X) /\ 1 = #fib X /\ X > 0 }} ;
     Z := 1
-                {{ FILL_IN_HERE }} ;
+                {{ Y = #fib (#pred X) /\ Z = #fib X /\ X > 0 }} ;
     while X <> 1 + n do
-                  {{ FILL_IN_HERE }} ->>
-                  {{ FILL_IN_HERE }}
+                  {{ Y = #fib (#pred X) /\ Z = #fib X /\ X <> 1+n /\ X > 0 }} ->>
+                  {{ Z = #fib (#pred (1+X)) /\ Z + Y = #fib (1+X) /\ 1 + X > 0 }}
       T := Z
-                  {{ FILL_IN_HERE }};
+                  {{ T = #fib (#pred (1+X)) /\ Z + Y = #fib (1+X) /\ 1 + X > 0 }};
       Z := Z + Y
-                  {{ FILL_IN_HERE }};
+                  {{ T = #fib (#pred (1+X)) /\ Z = #fib (1+X) /\ 1 + X > 0 }};
       Y := T
-                  {{ FILL_IN_HERE }};
+                  {{ Y = #fib (#pred (1+X)) /\ Z = #fib (1+X) /\ 1 + X > 0 }};
       X := 1 + X
-                  {{ FILL_IN_HERE }}
+                  {{ Y = #fib (#pred X) /\ Z = #fib X /\ X > 0 }}
     end
-    {{ FILL_IN_HERE }} ->>
+    {{ Y = #fib (#pred X) /\ Z = #fib X /\ X > 0 /\ ~(X <> 1+n)}} ->>
     {{ Y = #fib n }}
    }>.
 
 Theorem dfib_correct : forall n,
   outer_triple_valid (dfib n).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  verify.
+  - destruct (st X) as [|x].
+    + lia.
+    + rewrite pred_succ. reflexivity.
+  - assert (st X = S n) by lia. rewrite H. rewrite pred_succ. reflexivity.
+Qed.
 (** [] *)
 
 (** **** Exercise: 5 stars, advanced, optional (improve_dcom)
@@ -2003,7 +2056,22 @@ Definition is_wp P c Q :=
 Theorem is_wp_example :
   is_wp ({{ Y <= 4 }}) (<{X := Y + 1}>) ({{ X <= 5 }}).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  unfold is_wp. split.
+  - eapply hoare_consequence_pre.
+   + apply hoare_asgn.
+   + assertion_auto''.
+  - intros P' H. unfold "->>". intros st HP.
+    unfold valid_hoare_triple in H.
+    specialize (H st (X !-> st Y + 1; st)).
+    assert (Heval : st =[ X := Y + 1 ]=> (X !-> st Y + 1; st)).
+    {
+      apply E_Asgn.
+      reflexivity.
+    }
+    specialize (H Heval HP). simpl in H.
+    rewrite t_update_eq in H. simpl. lia.
+Qed.
+
 (** [] *)
 
 (** **** Exercise: 2 stars, advanced, optional (hoare_asgn_weakest)
@@ -2014,7 +2082,14 @@ Proof.
 Theorem hoare_asgn_weakest : forall Q X a,
   is_wp ({{ Q [X |-> a] }}) <{ X := a }> Q.
 Proof.
-(* FILL IN HERE *) Admitted.
+  unfold is_wp. intros Q X a . split.
+  - apply hoare_asgn.
+  - intros P' Hasgn. unfold "->>". intros st' HP.
+    unfold valid_hoare_triple in Hasgn.
+    apply Hasgn with st'.
+    + apply E_Asgn. reflexivity.
+    + assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, advanced, optional (hoare_havoc_weakest)
@@ -2028,7 +2103,10 @@ Lemma hoare_havoc_weakest : forall (P Q : Assertion) (X : string),
   {{ P }} havoc X {{ Q }} ->
   P ->> havoc_pre X Q.
 Proof.
-(* FILL IN HERE *) Admitted.
+  intros P Q X Hhavoc. unfold "->>". intros st'.
+  unfold valid_hoare_triple in Hhavoc.
+Abort.
+
 End Himp2.
 (** [] *)
 

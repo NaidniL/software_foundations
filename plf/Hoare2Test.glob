@@ -1,0 +1,103 @@
+DIGEST 3abe9d9f941608260f98a90c3a07b23e
+FPLF.Hoare2Test
+R73:78 Stdlib.Strings.String <> <> lib
+R105:110 PLF.Hoare2 <> <> lib
+ax 124:130 <> MISSING
+mod 147:151 <> Check
+R217:223 PLF.Hoare2Test <> MISSING defax
+R217:223 PLF.Hoare2Test <> MISSING defax
+R416:419 Corelib.Init.Datatypes <> Some constr
+R416:419 Corelib.Init.Datatypes <> Some constr
+R599:602 Corelib.Init.Datatypes <> None constr
+R599:602 Corelib.Init.Datatypes <> None constr
+R684:688 PLF.Hoare2Test Check <> mod
+R716:721 PLF.Hoare2 <> <> lib
+R731:735 PLF.Hoare2Test Check <> mod
+def 739:747 <> Unnamed_thm
+R744:747 Corelib.Init.Logic <> True ind
+R911:931 PLF.Hoare2 <> if_minus_plus_correct thm
+R935:952 PLF.Hoare2 <> outer_triple_valid def
+R954:970 PLF.Hoare2 <> if_minus_plus_dec def
+R911:931 PLF.Hoare2 <> if_minus_plus_correct thm
+R935:952 PLF.Hoare2 <> outer_triple_valid def
+R954:970 PLF.Hoare2 <> if_minus_plus_dec def
+R1022:1042 PLF.Hoare2 <> if_minus_plus_correct thm
+def 1045:1053 <> Unnamed_thm
+R1050:1053 Corelib.Init.Logic <> True ind
+R1216:1230 PLF.Hoare2 <> slow_assignment thm
+R1246:1248 Corelib.Init.Datatypes <> nat ind
+binder 1242:1242 <> m:3
+R1251:1268 PLF.Hoare2 <> outer_triple_valid def
+R1271:1289 PLF.Hoare2 <> slow_assignment_dec ex
+R1291:1291 PLF.Hoare2Test <> m:3 var
+R1216:1230 PLF.Hoare2 <> slow_assignment thm
+R1246:1248 Corelib.Init.Datatypes <> nat ind
+binder 1242:1242 <> m:4
+R1251:1268 PLF.Hoare2 <> outer_triple_valid def
+R1271:1289 PLF.Hoare2 <> slow_assignment_dec ex
+R1291:1291 PLF.Hoare2Test <> m:4 var
+R1344:1358 PLF.Hoare2 <> slow_assignment thm
+def 1361:1369 <> Unnamed_thm
+R1366:1369 Corelib.Init.Logic <> True ind
+R1554:1570 PLF.Hoare2 <> factorial_correct thm
+R1585:1587 Corelib.Init.Datatypes <> nat ind
+binder 1581:1581 <> m:5
+R1590:1607 PLF.Hoare2 <> outer_triple_valid def
+R1610:1622 PLF.Hoare2 <> factorial_dec ex
+R1624:1624 PLF.Hoare2Test <> m:5 var
+R1554:1570 PLF.Hoare2 <> factorial_correct thm
+R1585:1587 Corelib.Init.Datatypes <> nat ind
+binder 1581:1581 <> m:6
+R1590:1607 PLF.Hoare2 <> outer_triple_valid def
+R1610:1622 PLF.Hoare2 <> factorial_dec ex
+R1624:1624 PLF.Hoare2Test <> m:6 var
+R1677:1693 PLF.Hoare2 <> factorial_correct thm
+def 1696:1704 <> Unnamed_thm
+R1701:1704 Corelib.Init.Logic <> True ind
+R1885:1899 PLF.Hoare2 <> minimum_correct thm
+R1916:1918 Corelib.Init.Datatypes <> nat ind
+binder 1910:1910 <> a:7
+binder 1912:1912 <> b:8
+R1921:1938 PLF.Hoare2 <> outer_triple_valid def
+R1941:1951 PLF.Hoare2 <> minimum_dec def
+R1953:1953 PLF.Hoare2Test <> a:7 var
+R1955:1955 PLF.Hoare2Test <> b:8 var
+R1885:1899 PLF.Hoare2 <> minimum_correct thm
+R1916:1918 Corelib.Init.Datatypes <> nat ind
+binder 1910:1910 <> a:9
+binder 1912:1912 <> b:10
+R1921:1938 PLF.Hoare2 <> outer_triple_valid def
+R1941:1951 PLF.Hoare2 <> minimum_dec def
+R1953:1953 PLF.Hoare2Test <> a:9 var
+R1955:1955 PLF.Hoare2Test <> b:10 var
+R2008:2022 PLF.Hoare2 <> minimum_correct thm
+def 2025:2033 <> Unnamed_thm
+R2030:2033 Corelib.Init.Logic <> True ind
+R2184:2192 PLF.Hoare2 <> two_loops thm
+R2211:2213 Corelib.Init.Datatypes <> nat ind
+binder 2203:2203 <> a:11
+binder 2205:2205 <> b:12
+binder 2207:2207 <> c:13
+R2216:2233 PLF.Hoare2 <> outer_triple_valid def
+R2236:2248 PLF.Hoare2 <> two_loops_dec def
+R2250:2250 PLF.Hoare2Test <> a:11 var
+R2252:2252 PLF.Hoare2Test <> b:12 var
+R2254:2254 PLF.Hoare2Test <> c:13 var
+R2184:2192 PLF.Hoare2 <> two_loops thm
+R2211:2213 Corelib.Init.Datatypes <> nat ind
+binder 2203:2203 <> a:14
+binder 2205:2205 <> b:15
+binder 2207:2207 <> c:16
+R2216:2233 PLF.Hoare2 <> outer_triple_valid def
+R2236:2248 PLF.Hoare2 <> two_loops_dec def
+R2250:2250 PLF.Hoare2Test <> a:14 var
+R2252:2252 PLF.Hoare2Test <> b:15 var
+R2254:2254 PLF.Hoare2Test <> c:16 var
+R2307:2315 PLF.Hoare2 <> two_loops thm
+def 2318:2326 <> Unnamed_thm
+R2323:2326 Corelib.Init.Logic <> True ind
+R3288:3308 PLF.Hoare2 <> if_minus_plus_correct thm
+R3375:3389 PLF.Hoare2 <> slow_assignment thm
+R3450:3458 PLF.Hoare2 <> two_loops thm
+R3577:3593 PLF.Hoare2 <> factorial_correct thm
+R3660:3674 PLF.Hoare2 <> minimum_correct thm

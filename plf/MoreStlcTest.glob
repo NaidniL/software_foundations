@@ -1,0 +1,209 @@
+DIGEST a874fdda120f524f4610dce7541522fb
+FPLF.MoreStlcTest
+R73:78 Stdlib.Strings.String <> <> lib
+R105:112 PLF.MoreStlc <> <> lib
+ax 126:132 <> MISSING
+mod 149:153 <> Check
+R219:225 PLF.MoreStlcTest <> MISSING defax
+R219:225 PLF.MoreStlcTest <> MISSING defax
+R418:421 Corelib.Init.Datatypes <> Some constr
+R418:421 Corelib.Init.Datatypes <> Some constr
+R601:604 Corelib.Init.Datatypes <> None constr
+R601:604 Corelib.Init.Datatypes <> None constr
+R686:690 PLF.MoreStlcTest Check <> mod
+R718:725 PLF.MoreStlc <> <> lib
+R735:739 PLF.MoreStlcTest Check <> mod
+def 743:751 <> Unnamed_thm
+R748:751 Corelib.Init.Logic <> True ind
+R909:926 PLF.MoreStlc STLCExtended subst def
+R943:955 Stdlib.Strings.String <> string ind
+R963:977 PLF.MoreStlc STLCExtended tm ind
+R985:999 PLF.MoreStlc STLCExtended tm ind
+R1004:1018 PLF.MoreStlc STLCExtended tm ind
+R909:926 PLF.MoreStlc STLCExtended subst def
+R943:955 Stdlib.Strings.String <> string ind
+R963:977 PLF.MoreStlc STLCExtended tm ind
+R985:999 PLF.MoreStlc STLCExtended tm ind
+R1004:1018 PLF.MoreStlc STLCExtended tm ind
+R1070:1087 PLF.MoreStlc STLCExtended subst def
+def 1090:1098 <> Unnamed_thm
+R1095:1098 Corelib.Init.Logic <> True ind
+R1265:1281 PLF.MoreStlc STLCExtended step ind
+R1298:1312 PLF.MoreStlc STLCExtended tm ind
+R1320:1334 PLF.MoreStlc STLCExtended tm ind
+R1265:1281 PLF.MoreStlc STLCExtended step ind
+R1298:1312 PLF.MoreStlc STLCExtended tm ind
+R1320:1334 PLF.MoreStlc STLCExtended tm ind
+R1393:1409 PLF.MoreStlc STLCExtended step ind
+def 1412:1420 <> Unnamed_thm
+R1417:1420 Corelib.Init.Logic <> True ind
+R1595:1615 PLF.MoreStlc STLCExtended has_type ind
+R1632:1651 PLF.MoreStlc STLCExtended context def
+R1659:1673 PLF.MoreStlc STLCExtended tm ind
+R1684:1698 PLF.MoreStlc STLCExtended ty ind
+R1595:1615 PLF.MoreStlc STLCExtended has_type ind
+R1632:1651 PLF.MoreStlc STLCExtended context def
+R1659:1673 PLF.MoreStlc STLCExtended tm ind
+R1684:1698 PLF.MoreStlc STLCExtended ty ind
+R1758:1778 PLF.MoreStlc STLCExtended has_type ind
+def 1781:1789 <> Unnamed_thm
+R1786:1789 Corelib.Init.Logic <> True ind
+R1964:1984 PLF.MoreStlc STLCExtended progress prfax
+R2001:2015 PLF.MoreStlc STLCExtended tm ind
+binder 1997:1997 <> t:3
+R2023:2037 PLF.MoreStlc STLCExtended ty ind
+binder 2019:2019 <> T:4
+R2048:2068 PLF.MoreStlc STLCExtended has_type ind
+R2072:2081 PLF.Maps <> empty def
+R2083:2097 PLF.MoreStlc STLCExtended ty ind
+R2100:2100 PLF.MoreStlcTest <> t:3 var
+R2102:2102 PLF.MoreStlcTest <> T:4 var
+R2107:2108 Corelib.Init.Logic <> or ind
+R2138:2139 Corelib.Init.Logic <> ex ind
+R2141:2155 PLF.MoreStlc STLCExtended tm ind
+R2167:2181 PLF.MoreStlc STLCExtended tm ind
+binder 2162:2163 <> t':5
+R2186:2202 PLF.MoreStlc STLCExtended step ind
+R2204:2204 PLF.MoreStlcTest <> t:3 var
+R2206:2207 PLF.MoreStlcTest <> t':5 var
+R2111:2128 PLF.MoreStlc STLCExtended value ind
+R2130:2130 PLF.MoreStlcTest <> t:3 var
+R1964:1984 PLF.MoreStlc STLCExtended progress prfax
+R2001:2015 PLF.MoreStlc STLCExtended tm ind
+binder 1997:1997 <> t:6
+R2023:2037 PLF.MoreStlc STLCExtended ty ind
+binder 2019:2019 <> T:7
+R2048:2068 PLF.MoreStlc STLCExtended has_type ind
+R2072:2081 PLF.Maps <> empty def
+R2083:2097 PLF.MoreStlc STLCExtended ty ind
+R2100:2100 PLF.MoreStlcTest <> t:6 var
+R2102:2102 PLF.MoreStlcTest <> T:7 var
+R2107:2108 Corelib.Init.Logic <> or ind
+R2138:2139 Corelib.Init.Logic <> ex ind
+R2141:2155 PLF.MoreStlc STLCExtended tm ind
+R2167:2181 PLF.MoreStlc STLCExtended tm ind
+binder 2162:2163 <> t':8
+R2186:2202 PLF.MoreStlc STLCExtended step ind
+R2204:2204 PLF.MoreStlcTest <> t:6 var
+R2206:2207 PLF.MoreStlcTest <> t':8 var
+R2111:2128 PLF.MoreStlc STLCExtended value ind
+R2130:2130 PLF.MoreStlcTest <> t:6 var
+R2261:2281 PLF.MoreStlc STLCExtended progress prfax
+def 2284:2292 <> Unnamed_thm
+R2289:2292 Corelib.Init.Logic <> True ind
+R2509:2550 PLF.MoreStlc STLCExtended substitution_preserves_typing prfax
+R2571:2586 PLF.Maps <> partial_map def
+R2588:2602 PLF.MoreStlc STLCExtended ty ind
+binder 2563:2567 <> Gamma:9
+R2613:2625 Stdlib.Strings.String <> string ind
+binder 2609:2609 <> x:10
+R2633:2647 PLF.MoreStlc STLCExtended ty ind
+binder 2629:2629 <> U:11
+R2657:2671 PLF.MoreStlc STLCExtended tm ind
+binder 2651:2651 <> t:12
+binder 2653:2653 <> v:13
+R2682:2696 PLF.MoreStlc STLCExtended ty ind
+binder 2678:2678 <> T:14
+R2707:2727 PLF.MoreStlc STLCExtended has_type ind
+R2731:2741 PLF.Maps <> update def
+R2743:2757 PLF.MoreStlc STLCExtended ty ind
+R2759:2763 PLF.MoreStlcTest <> Gamma:9 var
+R2765:2765 PLF.MoreStlcTest <> x:10 var
+R2767:2767 PLF.MoreStlcTest <> U:11 var
+R2770:2770 PLF.MoreStlcTest <> t:12 var
+R2772:2772 PLF.MoreStlcTest <> T:14 var
+R2783:2803 PLF.MoreStlc STLCExtended has_type ind
+R2807:2816 PLF.Maps <> empty def
+R2818:2832 PLF.MoreStlc STLCExtended ty ind
+R2835:2835 PLF.MoreStlcTest <> v:13 var
+R2837:2837 PLF.MoreStlcTest <> U:11 var
+R2842:2862 PLF.MoreStlc STLCExtended has_type ind
+R2864:2868 PLF.MoreStlcTest <> Gamma:9 var
+R2871:2888 PLF.MoreStlc STLCExtended subst def
+R2890:2890 PLF.MoreStlcTest <> x:10 var
+R2892:2892 PLF.MoreStlcTest <> v:13 var
+R2894:2894 PLF.MoreStlcTest <> t:12 var
+R2897:2897 PLF.MoreStlcTest <> T:14 var
+R2509:2550 PLF.MoreStlc STLCExtended substitution_preserves_typing prfax
+R2571:2586 PLF.Maps <> partial_map def
+R2588:2602 PLF.MoreStlc STLCExtended ty ind
+binder 2563:2567 <> Gamma:15
+R2613:2625 Stdlib.Strings.String <> string ind
+binder 2609:2609 <> x:16
+R2633:2647 PLF.MoreStlc STLCExtended ty ind
+binder 2629:2629 <> U:17
+R2657:2671 PLF.MoreStlc STLCExtended tm ind
+binder 2651:2651 <> t:18
+binder 2653:2653 <> v:19
+R2682:2696 PLF.MoreStlc STLCExtended ty ind
+binder 2678:2678 <> T:20
+R2707:2727 PLF.MoreStlc STLCExtended has_type ind
+R2731:2741 PLF.Maps <> update def
+R2743:2757 PLF.MoreStlc STLCExtended ty ind
+R2759:2763 PLF.MoreStlcTest <> Gamma:15 var
+R2765:2765 PLF.MoreStlcTest <> x:16 var
+R2767:2767 PLF.MoreStlcTest <> U:17 var
+R2770:2770 PLF.MoreStlcTest <> t:18 var
+R2772:2772 PLF.MoreStlcTest <> T:20 var
+R2783:2803 PLF.MoreStlc STLCExtended has_type ind
+R2807:2816 PLF.Maps <> empty def
+R2818:2832 PLF.MoreStlc STLCExtended ty ind
+R2835:2835 PLF.MoreStlcTest <> v:19 var
+R2837:2837 PLF.MoreStlcTest <> U:17 var
+R2842:2862 PLF.MoreStlc STLCExtended has_type ind
+R2864:2868 PLF.MoreStlcTest <> Gamma:15 var
+R2871:2888 PLF.MoreStlc STLCExtended subst def
+R2890:2890 PLF.MoreStlcTest <> x:16 var
+R2892:2892 PLF.MoreStlcTest <> v:19 var
+R2894:2894 PLF.MoreStlcTest <> t:18 var
+R2897:2897 PLF.MoreStlcTest <> T:20 var
+R2949:2990 PLF.MoreStlc STLCExtended substitution_preserves_typing prfax
+def 2993:3001 <> Unnamed_thm
+R2998:3001 Corelib.Init.Logic <> True ind
+R3184:3208 PLF.MoreStlc STLCExtended preservation prfax
+R3228:3242 PLF.MoreStlc STLCExtended tm ind
+binder 3221:3221 <> t:21
+binder 3223:3224 <> t':22
+R3250:3264 PLF.MoreStlc STLCExtended ty ind
+binder 3246:3246 <> T:23
+R3275:3295 PLF.MoreStlc STLCExtended has_type ind
+R3299:3308 PLF.Maps <> empty def
+R3310:3324 PLF.MoreStlc STLCExtended ty ind
+R3327:3327 PLF.MoreStlcTest <> t:21 var
+R3329:3329 PLF.MoreStlcTest <> T:23 var
+R3340:3356 PLF.MoreStlc STLCExtended step ind
+R3358:3358 PLF.MoreStlcTest <> t:21 var
+R3360:3361 PLF.MoreStlcTest <> t':22 var
+R3366:3386 PLF.MoreStlc STLCExtended has_type ind
+R3390:3399 PLF.Maps <> empty def
+R3401:3415 PLF.MoreStlc STLCExtended ty ind
+R3418:3419 PLF.MoreStlcTest <> t':22 var
+R3421:3421 PLF.MoreStlcTest <> T:23 var
+R3184:3208 PLF.MoreStlc STLCExtended preservation prfax
+R3228:3242 PLF.MoreStlc STLCExtended tm ind
+binder 3221:3221 <> t:24
+binder 3223:3224 <> t':25
+R3250:3264 PLF.MoreStlc STLCExtended ty ind
+binder 3246:3246 <> T:26
+R3275:3295 PLF.MoreStlc STLCExtended has_type ind
+R3299:3308 PLF.Maps <> empty def
+R3310:3324 PLF.MoreStlc STLCExtended ty ind
+R3327:3327 PLF.MoreStlcTest <> t:24 var
+R3329:3329 PLF.MoreStlcTest <> T:26 var
+R3340:3356 PLF.MoreStlc STLCExtended step ind
+R3358:3358 PLF.MoreStlcTest <> t:24 var
+R3360:3361 PLF.MoreStlcTest <> t':25 var
+R3366:3386 PLF.MoreStlc STLCExtended has_type ind
+R3390:3399 PLF.Maps <> empty def
+R3401:3415 PLF.MoreStlc STLCExtended ty ind
+R3418:3419 PLF.MoreStlcTest <> t':25 var
+R3421:3421 PLF.MoreStlcTest <> T:26 var
+R3473:3497 PLF.MoreStlc STLCExtended preservation prfax
+def 3500:3508 <> Unnamed_thm
+R3505:3508 Corelib.Init.Logic <> True ind
+R4468:4485 PLF.MoreStlc STLCExtended subst def
+R4554:4570 PLF.MoreStlc STLCExtended step ind
+R4643:4663 PLF.MoreStlc STLCExtended has_type ind
+R4736:4756 PLF.MoreStlc STLCExtended progress prfax
+R4850:4891 PLF.MoreStlc STLCExtended substitution_preserves_typing prfax
+R4968:4992 PLF.MoreStlc STLCExtended preservation prfax

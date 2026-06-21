@@ -203,7 +203,12 @@ Hint Unfold stuck : core.
 Example some_term_is_stuck :
   exists t, stuck t.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  exists (scc tru).
+  unfold stuck. split.
+  - unfold step_normal_form. intros H. inversion H. inversion H0. inversion H2.
+  - intros H. inversion H; inversion H0. inversion H2.
+Qed.
+
 (** [] *)
 
 (** However, although values and normal forms are _not_ the same in this
@@ -216,7 +221,15 @@ Proof.
 Lemma value_is_nf : forall t,
   value t -> step_normal_form t.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t H. unfold step_normal_form. intros H0.
+  inversion H; subst.
+  - inversion H1; subst; inversion H0; inversion H2; subst.
+  - induction H1.
+    + inversion H0. inversion H1.
+    + apply IHnvalue.
+      -- right. apply H1.
+      -- inversion H0; subst. inversion H2; subst. exists t1'. assumption.
+Qed.
 
 (** (Hint: You will reach a point in this proof where you need to
     use an induction to reason about a term that is known to be a
@@ -236,7 +249,33 @@ Proof.
 Theorem step_deterministic:
   deterministic step.
 Proof with eauto.
-  (* FILL IN HERE *) Admitted.
+  unfold deterministic.
+  intros x y1 y2 H1. generalize dependent y2.
+  induction H1; intros y2 H2; inversion H2; subst; try(solve_by_invert); try(auto).
+
+  - apply IHstep in H5. rewrite H5. reflexivity.
+  - apply IHstep in H0. rewrite H0. reflexivity.
+
+  - exfalso. assert (Hv : value v). { right. apply H. }
+    apply value_is_nf in Hv. unfold step_normal_form, normal_form in Hv.
+    apply Hv. inversion H1; subst. exists t1'0. assumption.
+
+  - exfalso. assert (Hy : value y2). { right. apply H0. }
+    apply value_is_nf in Hy. unfold step_normal_form, normal_form in Hy.
+    apply Hy. inversion H1; subst. exists t1'0. assumption.
+
+  - apply IHstep in H0. rewrite H0. reflexivity.
+
+  - exfalso. assert (Hv : value v). { right. apply H. }
+    apply value_is_nf in Hv. unfold step_normal_form, normal_form in Hv.
+    apply Hv. inversion H1; subst. exists t1'0. assumption.
+
+  - exfalso. assert (Hv : value v). { right. apply H0. }
+    apply value_is_nf in Hv. unfold step_normal_form, normal_form in Hv.
+    apply Hv. inversion H1; subst. exists t1'0. assumption.
+
+  - apply IHstep in H0. rewrite H0. reflexivity.
+Qed.
 (** [] *)
 
 (* ================================================================= *)
@@ -353,7 +392,9 @@ Example succ_hastype_nat__hastype_nat : forall t,
   <{ |--  succ t \in Nat }> ->
   <{ |-- t \in Nat }>.
 Proof.
-  (* FILL IN HERE *) Admitted.
+  intros t Hs.
+  inversion Hs; subst. assumption.
+Qed.
 (** [] *)
 
 (* ----------------------------------------------------------------- *)
@@ -414,7 +455,26 @@ Proof.
     + (* t1 can take a step *)
       destruct H as [t1' H1].
       exists <{ if t1' then t2 else t3 }>. auto.
-  (* FILL IN HERE *) Admitted.
+
+  - destruct IHHT.
+    + left. right. inversion H.
+      -- inversion H0; subst; try( solve_by_invert).
+      -- apply nv_succ. apply H0.
+    + right. inversion H. exists <{succ x}>. apply ST_Succ. assumption.
+
+   - destruct IHHT.
+    + right. inversion H; inversion H0; subst; try( solve_by_invert).
+      -- exists <{0}>. apply ST_Pred0.
+      -- exists t. apply ST_PredSucc. assumption.
+    + right. inversion H. exists <{pred x}>. apply ST_Pred. assumption.
+
+  - destruct IHHT.
+    + right. inversion H; inversion H0; subst; try( solve_by_invert).
+      -- exists tru. apply ST_IsZero0.
+      -- exists fls. apply ST_IsZeroSucc. assumption.
+    + inversion H. right. exists <{iszero x}>. apply ST_IsZero. assumption.
+Qed.
+
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced, optional (finish_progress_informal)
@@ -459,6 +519,15 @@ Definition manual_grade_for_finish_progress_informal : option (nat*string) := No
 (** The second critical property of typing is that, when a well-typed
     term takes a step, the result is a well-typed term (of the same type). *)
 
+Lemma nvalue2nat: forall n, nvalue n -> <{ |-- n \in Nat }>.
+Proof.
+  intros n H.
+  induction H.
+  - apply T_0.
+  - apply T_Succ. assumption.
+Qed.
+
+
 (** **** Exercise: 2 stars, standard (finish_preservation) *)
 Theorem preservation : forall t t' T,
   <{ |-- t \in T }> ->
@@ -482,7 +551,19 @@ Proof.
       + (* ST_IfFalse *) assumption.
       + (* ST_If *) apply T_If; try assumption.
         apply IHHT1; assumption.
-    (* FILL IN HERE *) Admitted.
+
+    - inversion HE; subst. apply IHHT in H0. apply T_Succ in H0. assumption.
+
+    - inversion HE; subst.
+      + assumption.
+      + apply nvalue2nat. assumption.
+      + apply T_Pred. apply IHHT. assumption.
+
+    - inversion HE; subst.
+      + apply T_True.
+      + apply T_False.
+      + apply T_Iszero. apply IHHT. assumption.
+Qed.
 (** [] *)
 
 (** **** Exercise: 3 stars, advanced, optional (finish_preservation_informal)
@@ -533,7 +614,9 @@ Theorem preservation' : forall t t' T,
   t --> t' ->
   <{ |-- t' \in T }>.
 Proof with eauto.
-  (* FILL IN HERE *) Admitted.
+  intros t t' T Ht H. generalize dependent T. induction H; intros T HT; inversion HT; subst; eauto.
+  - apply nvalue2nat. assumption.
+Qed.
 (** [] *)
 
 (** The preservation theorem is often called _subject reduction_,
@@ -582,7 +665,11 @@ Theorem subject_expansion:
   \/
   ~ (forall t t' T, t --> t' /\ <{ |-- t' \in T }> -> <{ |-- t \in T }>).
 Proof.
-  (* FILL IN HERE *) Admitted.
+  right. intros H. specialize H with <{if false then 0 else true}> <{true}> Bool.
+  apply not_has_type. apply H. split.
+  - apply ST_IfFalse.
+  - apply T_True.
+Qed.
 (** [] *)
 
 (** **** Exercise: 2 stars, standard (variation1)

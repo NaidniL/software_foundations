@@ -1168,12 +1168,19 @@ Fixpoint subst (x : string) (s : tm) (t : tm) : tm :=
   (* Complete the following cases. *)
 
   (* pairs *)
-  (* FILL IN HERE *)
+  | <{(t1, t2)}> =>
+      <{([x:=s] t1, [x:=s] t2)}>
+  | <{t1.fst}> =>
+      <{([x:=s] t1).fst}>
+  | <{t1.snd}> =>
+      <{([x:=s] t1).snd}>
   (* let *)
-  (* FILL IN HERE *)
+  | <{let y = t1 in t2}> =>
+      <{let y = [x:=s] t1 in
+        $(if String.eqb x y then t2 else <{ [x:=s] t2 }>)}>
   (* fix *)
-  (* FILL IN HERE *)
-  | _ => t  (* ... and delete this line when you finish the exercise *)
+  | <{fix t1}> =>
+      <{fix ([x:=s] t1)}>
   end
 
 where "'[' x ':=' s ']' t" := (subst x s t) (in custom stlc_tm) : stlc_scope.
@@ -1182,26 +1189,20 @@ where "'[' x ':=' s ']' t" := (subst x s t) (in custom stlc_tm) : stlc_scope.
 Example substeg1 :
   <{ [z:=$0] (let w = z in z) }> = <{ let w = $0 in $0 }>.
 Proof.
-(*
   reflexivity.
-*)
-(* FILL IN HERE *) Admitted.
+Qed.
 
 Example substeg2 :
   <{ [z:=$0] (let w = z in w) }> = <{ let w = $0 in w }>.
 Proof.
-(*
   reflexivity.
-*)
-(* FILL IN HERE *) Admitted.
+Qed.
 
 Example substeg3 :
   <{ [z:=$0] (let y = succ $0 in z) }> = <{ let y = succ $0 in $0 }>.
 Proof.
-(*
   reflexivity.
-*)
-(* FILL IN HERE *) Admitted.
+Qed.
 
 (** [] *)
 
@@ -1322,11 +1323,40 @@ Inductive step : tm -> tm -> Prop :=
   (* Add rules for the following extensions. *)
 
   (* pairs *)
-  (* FILL IN HERE *)
+  | ST_Pair1 : forall t1 t1' t2,
+       t1 --> t1' ->
+       <{(t1, t2)}> --> <{(t1', t2)}>
+  | ST_Pair2 : forall v1 t2 t2',
+       value v1 ->
+       t2 --> t2' ->
+       <{(v1, t2)}> --> <{(v1, t2')}>
+  | ST_Fst1 : forall t1 t1',
+       t1 --> t1' ->
+       <{t1.fst}> --> <{t1'.fst}>
+  | ST_FstPair : forall v1 v2,
+       value v1 ->
+       value v2 ->
+       <{(v1, v2).fst}> --> v1
+  | ST_Snd1 : forall t1 t1',
+       t1 --> t1' ->
+       <{t1.snd}> --> <{t1'.snd}>
+  | ST_SndPair : forall v1 v2,
+       value v1 ->
+       value v2 ->
+       <{(v1, v2).snd}> --> v2
   (* let *)
-  (* FILL IN HERE *)
+  | ST_Let1 : forall x t1 t1' t2,
+       t1 --> t1' ->
+       <{let x = t1 in t2}> --> <{let x = t1' in t2}>
+  | ST_LetValue : forall x v1 t2,
+       value v1 ->
+       <{let x = v1 in t2}> --> <{[x:=v1]t2}>
   (* fix *)
-  (* FILL IN HERE *)
+  | ST_Fix1 : forall t1 t1',
+       t1 --> t1' ->
+       <{fix t1}> --> <{fix t1'}>
+  | ST_FixAbs : forall x T1 t1,
+       <{fix (\x:T1, t1)}> --> <{[x:=fix (\x:T1, t1)]t1}>
 
   where "t '-->' t'" := (step t t').
 
@@ -1418,11 +1448,25 @@ Inductive has_type : context -> tm -> ty -> Prop :=
   (* Add rules for the following extensions. *)
 
   (* pairs *)
-  (* FILL IN HERE *)
+  | T_Pair : forall Gamma t1 t2 T1 T2,
+      <{ Gamma |-- t1 \in T1 }> ->
+      <{ Gamma |-- t2 \in T2 }> ->
+      <{ Gamma |-- (t1, t2) \in T1 * T2 }>
+  | T_Fst : forall Gamma t1 T1 T2,
+      <{ Gamma |-- t1 \in T1 * T2 }> ->
+      <{ Gamma |-- t1.fst \in T1 }>
+  | T_Snd : forall Gamma t1 T1 T2,
+      <{ Gamma |-- t1 \in T1 * T2 }> ->
+      <{ Gamma |-- t1.snd \in T2 }>
   (* let *)
-  (* FILL IN HERE *)
+  | T_Let : forall Gamma x t1 t2 T1 T2,
+      <{ Gamma |-- t1 \in T1 }> ->
+      <{ x |-> T1 ; Gamma |-- t2 \in T2 }> ->
+      <{ Gamma |-- let x = t1 in t2 \in T2 }>
   (* fix *)
-  (* FILL IN HERE *)
+  | T_Fix : forall Gamma t1 T1,
+      <{ Gamma |-- t1 \in T1 -> T1 }> ->
+      <{ Gamma |-- fix t1 \in T1 }>
 
 where "<{ Gamma '|--' t '\in' T }>" := (has_type Gamma t T).
 
@@ -1963,12 +2007,38 @@ Proof with eauto.
   (* Complete the proof. *)
 
   (* pairs *)
-  (* FILL IN HERE *)
+  - (* T_Pair *)
+    destruct (IHHt1 eq_refl) as [Hv1 | [t1' Hstp1]].
+    + destruct (IHHt2 eq_refl) as [Hv2 | [t2' Hstp2]].
+      * left. apply v_pair; assumption.
+      * right. exists <{(t1, t2')}>...
+    + right. exists <{(t1', t2)}>...
+  - (* T_Fst *)
+    right.
+    destruct (IHHt eq_refl) as [Hv | [t1' Hstp]].
+    + destruct Hv; try solve_by_invert.
+      exists v1...
+    + exists <{t1'.fst}>...
+  - (* T_Snd *)
+    right.
+    destruct (IHHt eq_refl) as [Hv | [t1' Hstp]].
+    + destruct Hv; try solve_by_invert.
+      exists v2...
+    + exists <{t1'.snd}>...
   (* let *)
-  (* FILL IN HERE *)
+  - (* T_Let *)
+    right.
+    destruct (IHHt1 eq_refl) as [Hv1 | [t1' Hstp]].
+    + exists <{[x0:=t1]t2}>. apply ST_LetValue. assumption.
+    + exists <{let x0 = t1' in t2}>. apply ST_Let1. assumption.
   (* fix *)
-  (* FILL IN HERE *)
-(* FILL IN HERE *) Admitted.
+  - (* T_Fix *)
+    right.
+    destruct (IHHt eq_refl) as [Hv | [t1' Hstp]].
+    + destruct Hv; try solve_by_invert.
+      eexists. apply ST_FixAbs.
+    + eexists. apply ST_Fix1. exact Hstp.
+Qed.
 
 (** [] *)
 
@@ -2081,7 +2151,17 @@ Proof with eauto.
 
   (* Complete the proof. *)
 
-  (* FILL IN HERE *) Admitted.
+  - (* tm_let *)
+    rename s into y.
+    eapply T_Let...
+    destruct (eqb_spec x y); subst.
+    + match goal with
+      | Hbody : has_type (update (update Gamma y _) y _) t2 T |- _ =>
+          rewrite update_shadow in Hbody; assumption
+      end.
+    + apply IHt2.
+      rewrite update_permute; auto.
+Qed.
 
 (** [] *)
 
@@ -2126,12 +2206,18 @@ Proof with eauto.
   (* Complete the proof. *)
 
   (* fst and snd *)
-  (* FILL IN HERE *)
+  - (* T_Fst *)
+    inversion HT; subst...
+  - (* T_Snd *)
+    inversion HT; subst...
   (* let *)
-  (* FILL IN HERE *)
+  - (* T_Let *)
+    eapply substitution_preserves_typing...
   (* fix *)
-  (* FILL IN HERE *)
-(* FILL IN HERE *) Admitted.
+  - (* T_Fix *)
+    inversion HT; subst.
+    eapply substitution_preserves_typing...
+Qed.
 
 (** [] *)
 
